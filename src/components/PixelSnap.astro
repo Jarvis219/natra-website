@@ -1,0 +1,48 @@
+---
+// Pixel art (img.px) is drawn at an integer number of *device* pixels per art pixel. A plain CSS x2 / x3 turns into
+// x2.5 / x3.75 on a Windows PC at 125 % or 150 % display scaling (or with browser zoom), which makes some pixel
+// rows thicker than others and the sprites look broken. This resizes each sprite to the nearest whole multiple
+// for the current devicePixelRatio, keeps absolutely placed ones centred, and re-runs on resize / zoom.
+---
+<script is:inline>
+(() => {
+  const ORIG = 'pxOrig';
+  function snap() {
+    const dpr = window.devicePixelRatio || 1;
+    const imgs = Array.from(document.querySelectorAll('img.px'));
+    // 1. undo the previous pass so CSS (media queries included) decides the intended size again
+    for (const img of imgs) {
+      if (img.dataset[ORIG] === undefined) img.dataset[ORIG] = JSON.stringify([img.style.width, img.style.height, img.style.marginLeft]);
+      const [w, h, ml] = JSON.parse(img.dataset[ORIG]);
+      img.style.width = w; img.style.height = h; img.style.marginLeft = ml;
+    }
+    // 2. measure everything, then write (one layout pass)
+    const plan = [];
+    for (const img of imgs) {
+      if (!img.complete || !img.naturalWidth) { img.addEventListener('load', schedule, { once: true }); continue; }
+      const r = img.getBoundingClientRect();
+      if (!r.width) continue;
+      const k = (r.width / img.naturalWidth) * dpr;          // device pixels per art pixel right now
+      if (Math.abs(k - Math.round(k)) < 0.02) continue;      // already whole
+      const n = Math.max(1, Math.round(k - 0.01));           // ties go down: never grow past the box by a half step
+      const w = (img.naturalWidth * n) / dpr, h = (img.naturalHeight * n) / dpr;
+      plan.push([img, w, h, getComputedStyle(img).position === 'absolute' ? (r.width - w) / 2 : 0]);
+    }
+    for (const [img, w, h, dx] of plan) {
+      img.style.width = w + 'px';
+      img.style.height = h + 'px';
+      if (dx) img.style.marginLeft = `calc(${dx}px + ${getComputedStyle(img).marginLeft})`;
+    }
+  }
+  let t = 0;
+  function schedule() { cancelAnimationFrame(t); t = requestAnimationFrame(snap); }
+  addEventListener('resize', schedule);
+  addEventListener('load', schedule);
+  document.addEventListener('DOMContentLoaded', schedule);
+  // fires when the window moves to a screen with another scale, or on browser zoom
+  (function watch() {
+    matchMedia(`(resolution: ${devicePixelRatio}dppx)`).addEventListener('change', () => { schedule(); watch(); }, { once: true });
+  })();
+  schedule();
+})();
+</script>

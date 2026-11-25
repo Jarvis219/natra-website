@@ -1,0 +1,254 @@
+---
+import StoreBadge from '../../components/StoreBadge.astro';
+import Base from '../../layouts/Base.astro';
+import { webPage } from '../../lib/schema';
+import { abs } from '../../config';
+const meta0 = {
+  title: 'Na Tra (Nezha): Story, Weapons and Moves — Na Tra: Defy Fate',
+  description: 'Na Tra, the child who carries the Demon Orb: his role in the story, his Fire-Tipped Spear, Qiankun Ring, Huntian Sash and Wind Fire Wheels, and his Demon Form.',
+};
+const person = {
+  '@type': 'Person',
+  name: 'Na Tra',
+  alternateName: ['Nezha', 'Ne Zha', 'Nazha'],
+  description: 'The child who carries the Demon Orb, hero of Na Tra: Defy Fate.',
+  image: abs('/assets/spr/portrait-natra.png'),
+};
+const meta = { ...meta0, active: 'characters', image: '/og/characters.jpg', breadcrumbs: [{ name: 'Characters', path: '/characters/' }, { name: 'Na Tra', path: '/characters/na-tra/' }], jsonld: [{ ...webPage('ProfilePage', meta0.title, meta0.description, '/characters/na-tra/'), mainEntity: person }] };
+---
+<Base {...meta}>
+<main id="main" style="flex: none">
+<section class="tex-ink drift" style="padding: 40px 24px 72px; border-bottom: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><a href="/characters/">Characters</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><span aria-current="page" style="color: #C4B5A2">Na Tra</span></nav>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px 56px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="position: relative; height: 480px; overflow: hidden; background-color: #241B17; border: 1px solid #4A382E; border-top: 6px solid #C8231E">
+<span class="breathe" aria-hidden="true" style="position: absolute; left: calc(50% - 170px); top: 70px; width: 340px; height: 340px; border-radius: 50%; background-color: #7A1512; border: 2px solid #C8231E"></span>
+<div data-anim-view="Idle" style="display: contents">
+<img class="px swap" src="/assets/spr/spr-natra-idle.webp" alt="Animated: Na Tra idles with his spear" width="149" height="162" style="position: absolute; left: calc(50% - 149px); bottom: 44px; width: 298px; height: 324px">
+</div>
+<div data-anim-view="Run" style="display: none">
+<img loading="lazy" class="px swap" src="/assets/spr/spr-natra-run.webp" alt="Animated: Na Tra runs" width="172" height="158" style="position: absolute; left: calc(50% - 172px); bottom: 44px; width: 344px; height: 316px">
+</div>
+<div data-anim-view="Attack" style="display: none">
+<img loading="lazy" class="px swap" src="/assets/spr/spr-natra-light-chain.webp" alt="Animated: Na Tra strings a fast spear combo" width="260" height="174" style="position: absolute; left: calc(50% - 260px); bottom: 44px; width: 520px; height: 348px">
+</div>
+<div data-anim-view="Skill" style="display: none">
+<img loading="lazy" class="px swap" src="/assets/spr/spr-natra-ultimate.webp" alt="Animated: Na Tra unleashes a three-headed, six-armed skill" width="258" height="197" style="position: absolute; left: calc(50% - 258px); bottom: 44px; width: 516px; height: 394px">
+</div>
+<span style="position: absolute; left: 14px; bottom: 12px; font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2"><span data-anim-label>IDLE</span> · PIXEL ×2</span>
+</div>
+<div role="group" aria-label="Animation" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="seg on" data-anim="Idle" aria-pressed="true" style="flex: 1 1 100px; min-height: 48px; padding: 0 16px; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer">Idle</button>
+<button type="button" class="seg" data-anim="Run" aria-pressed="false" style="flex: 1 1 100px; min-height: 48px; padding: 0 16px; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer">Run</button>
+<button type="button" class="seg" data-anim="Attack" aria-pressed="false" style="flex: 1 1 100px; min-height: 48px; padding: 0 16px; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer">Attack</button>
+<button type="button" class="seg" data-anim="Skill" aria-pressed="false" style="flex: 1 1 100px; min-height: 48px; padding: 0 16px; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer">Skill</button>
+</div>
+</div>
+<div class="enter" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #F0553A">FIRE · THE HERO</span>
+<h1 style="margin: 0; font-size: clamp(40px, 4.4vw, 60px); line-height: 1.05; font-weight: 800">Na Tra</h1>
+<p style="margin: 0; font-size: 21px; font-weight: 700; color: #E8B23A">The child who carries the Demon Orb</p>
+<p style="margin: 0; font-size: 18px">Born at Chentang Pass carrying the Demon Orb, and feared for it ever since. He answers the whole town with a grin, a temper and a flame-tipped spear.</p>
+<dl style="margin: 6px 0 0; border-bottom: 1px solid #4A382E">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Weapon</dt><dd style="margin: 0; font-weight: 700; text-align: right">Fire-Tipped Spear</dd></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Also carries</dt><dd style="margin: 0; font-weight: 700; text-align: right">Qiankun Ring · Huntian Sash · Wind Fire Wheels</dd></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 11px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Playable</dt><dd style="margin: 0; font-weight: 700; text-align: right">From the Prologue</dd></div>
+</dl>
+<h2 style="margin: 14px 0 0; font-size: 24px; line-height: 1.25; font-weight: 800">Role in the story</h2>
+<p style="margin: 0; color: #C4B5A2">The hero. You play Na Tra from the Prologue on. In Chapter 8 the story hands the controls to Li Jing for a while.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
+<div class="rv" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">MOVES</span>
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">Signature moves</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<a class="go" href="/guide/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700">
+<span>All moves and controls</span>
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px">
+<li class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-fire-palm.png" alt="Na Tra blasts a fireball from his palm at a purple imp" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px"><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Fire-Tipped Spear</h3><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 2px 8px; border: 1px solid #E8B23A; color: #E8B23A">KEY R</span></div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Hurls a fireball. At level 3 it explodes on impact. Unlocked by finishing Chapter 3.</p>
+</div>
+</li>
+<li class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-sash.png" alt="Na Tra's red sash wraps around a fish demon" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px"><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Huntian Sash</h3><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 2px 8px; border: 1px solid #E8B23A; color: #E8B23A">KEY E</span></div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Lashes out and binds what it hits. Press again to pull the enemy in.</p>
+</div>
+</li>
+<li class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-ring-toss.png" alt="Na Tra throws a golden ring at a crab demon" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px"><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Qiankun Ring</h3><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 2px 8px; border: 1px solid #E8B23A; color: #E8B23A">KEY Q</span></div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">A thrown ring. At level 3 it bounces to a second enemy.</p>
+</div>
+</li>
+<li class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-heavy.png" alt="Na Tra slams his spear down, breaking a soldier's shield" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px"><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Heavy strike</h3><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 2px 8px; border: 1px solid #E8B23A; color: #E8B23A">KEY W</span></div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Breaks guards and sends out a shockwave.</p>
+</div>
+</li>
+<li class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-wheels.png" alt="Na Tra skims over the sea on two flaming wheels" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px"><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Wind Fire Wheels</h3><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 2px 8px; border: 1px solid #E8B23A; color: #E8B23A">KEY G</span></div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Take off and steer in any direction. Flight runs on the flame bar.</p>
+</div>
+</li>
+<li class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-ma-hoa.png" alt="Na Tra, skin darkened and hair ablaze, stands in a ring of demon fire" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px"><h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Demon Form</h3><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 2px 8px; border: 1px solid #E8B23A; color: #E8B23A">KEY T</span></div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">With a full flame bar, become the Demon Orb for 8 seconds: ×1.5 damage and a trail of demon fire. Unlocks after Chapter 9.</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+
+<section style="padding: 72px 24px; background-color: #241B17; border-top: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div class="rv" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">IN THE GAME</span>
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">Na Tra in action</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div class="t-grid3" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px">
+<figure class="rv" style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/shot-skill-sash.webp" alt="Na Tra's red sash strikes a crab demon at the sunset harbour" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: auto; border: 1px solid #4A382E">
+<figcaption style="font-size: 15px; color: #C4B5A2">The Huntian Sash catches a harbour demon</figcaption>
+</figure>
+<figure class="rv" style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/shot-skill-ring-toss.webp" alt="A golden ring hits a crab demon in front of Na Tra" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: auto; border: 1px solid #4A382E">
+<figcaption style="font-size: 15px; color: #C4B5A2">The Qiankun Ring finds its mark</figcaption>
+</figure>
+<figure class="rv" style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/shot-mahoa-burst.webp" alt="Na Tra bursts into Demon Form in a blaze of fire" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: auto; border: 1px solid #4A382E">
+<figcaption style="font-size: 15px; color: #C4B5A2">Demon Form ignites</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section style="padding: 72px 24px; border-top: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
+<div class="rv" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">RELATED</span>
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">Who he meets</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<a class="go" href="/characters/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700">
+<span>All characters</span>
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px">
+<a class="card-hover rv" href="/characters/" style="display: flex; align-items: center; gap: 16px; padding: 16px 20px; background-color: #241B17; border: 1px solid #4A382E; border-top: 6px solid #2F97A3; color: #F3E6CC; text-decoration: none">
+<span style="position: relative; flex: none; width: 96px; height: 96px; border-radius: 50%; background-color: #134A50; border: 2px solid #2F97A3; overflow: hidden"><img class="px" src="/assets/spr/portrait-aobing.png" alt="" width="128" height="144" loading="lazy" style="position: absolute; left: calc(50% - 64px); top: 2px; width: 128px; height: 144px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 20px">Ao Bing</strong><span style="font-size: 15px; color: #C4B5A2">Prince of the dragon clan</span></span>
+</a>
+<a class="card-hover rv" href="/characters/" style="display: flex; align-items: center; gap: 16px; padding: 16px 20px; background-color: #241B17; border: 1px solid #4A382E; border-top: 6px solid #8C7B6E; color: #F3E6CC; text-decoration: none">
+<span style="position: relative; flex: none; width: 96px; height: 96px; border-radius: 50%; background-color: #3D3530; border: 2px solid #8C7B6E; overflow: hidden"><img class="px" src="/assets/spr/portrait-lijing.png" alt="" width="120" height="136" loading="lazy" style="position: absolute; left: calc(50% - 60px); top: 2px; width: 120px; height: 136px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 20px">Li Jing</strong><span style="font-size: 15px; color: #C4B5A2">Playable in Chapter 8</span></span>
+</a>
+<a class="card-hover rv" href="/characters/" style="display: flex; align-items: center; gap: 16px; padding: 16px 20px; background-color: #241B17; border: 1px solid #4A382E; border-top: 6px solid #E8B23A; color: #F3E6CC; text-decoration: none">
+<span style="position: relative; flex: none; width: 96px; height: 96px; border-radius: 50%; background-color: #6B4E10; border: 2px solid #E8B23A; overflow: hidden"><img class="px" src="/assets/spr/portrait-taiyi.png" alt="" width="128" height="144" loading="lazy" style="position: absolute; left: calc(50% - 64px); top: 2px; width: 128px; height: 144px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 20px">Taiyi</strong><span style="font-size: 15px; color: #C4B5A2">Na Tra’s immortal teacher</span></span>
+</a>
+</div>
+</div>
+</section>
+<section aria-label="Download" style="background-color: #120E0C; border-top: 2px solid #E8B23A; padding: 56px 24px; color: #F3E6CC">
+<div class="rv" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; align-items: center; gap: 20px">
+<img src="/assets/orn/lotus-medallion-gold.svg" alt="" width="64" height="64" loading="lazy" style="display: block; flex: none; width: 56px; height: 56px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Decide your own fate.</h2>
+<p style="margin: 0; color: #C4B5A2">On iOS and Android. No account, no connection needed.</p>
+</div>
+</div>
+<div style="flex: 1 1 380px; max-width: 520px; display: flex; flex-wrap: wrap; gap: 12px">
+<StoreBadge store="appStore" />
+<StoreBadge store="googlePlay" />
+</div>
+</div>
+</section>
+</main>
+<script>
+  // Animation switcher on the hero sprite (Idle / Run / Attack / Skill).
+  const labels: Record<string, string> = { Idle: 'IDLE', Run: 'RUN', Attack: 'ATTACK', Skill: 'SKILL' };
+  const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-anim]'));
+  const views = Array.from(document.querySelectorAll<HTMLElement>('[data-anim-view]'));
+  const label = document.querySelector<HTMLElement>('[data-anim-label]');
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    const k = b.dataset.anim!;
+    buttons.forEach((x) => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); });
+    views.forEach((v) => { v.style.display = v.dataset.animView === k ? 'contents' : 'none'; });
+    if (label) label.textContent = labels[k];
+  }));
+</script>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+.cc .anim{opacity:0}
+.cc:hover .anim,.cc:focus-visible .anim{opacity:1}
+.cc:hover .still,.cc:focus-visible .still{opacity:0}
+.cc .disc{transition:box-shadow .3s ease}
+.cc:hover .disc,.cc:focus-visible .disc{box-shadow:0 0 0 8px rgba(232,178,58,.14),0 0 60px 8px rgba(240,85,58,.35)}
+.seg{background-color:#241B17;color:#F3E6CC;border:2px solid #4A382E;transition:background-color .15s ease,border-color .15s ease}
+.seg:hover{border-color:#E8B23A}
+.seg.on{background-color:#C8231E;color:#FFF8EA;border-color:#E8B23A}
+.swap{animation:riseIn .28s ease both}
+@keyframes breathe{
+0%,100%{scale:1}
+50%{scale:1.05}
+}
+.breathe{animation:breathe 4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+.swap,.breathe{animation:none}
+}
+</style>

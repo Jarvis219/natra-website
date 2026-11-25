@@ -1,0 +1,1108 @@
+{
+ "Settings": {
+  "vi": "Cài đặt",
+  "zh": "设置",
+  "ko": "설정",
+  "es": "Ajustes",
+  "ru": "Настройки"
+ },
+ "SETTINGS": {
+  "vi": "CÀI ĐẶT",
+  "zh": "设置",
+  "ko": "설정",
+  "es": "AJUSTES",
+  "ru": "НАСТРОЙКИ"
+ },
+ "Back": {
+  "vi": "Quay lại",
+  "zh": "返回",
+  "ko": "뒤로",
+  "es": "Atrás",
+  "ru": "Назад"
+ },
+ "Language": {
+  "vi": "Ngôn ngữ",
+  "zh": "语言",
+  "ko": "언어",
+  "es": "Idioma",
+  "ru": "Язык"
+ },
+ "Music": {
+  "vi": "Nhạc nền",
+  "zh": "音乐",
+  "ko": "배경 음악",
+  "es": "Música",
+  "ru": "Музыка"
+ },
+ "Screen shake": {
+  "vi": "Rung màn hình",
+  "zh": "屏幕震动",
+  "ko": "화면 흔들림",
+  "es": "Temblor de pantalla",
+  "ru": "Тряска экрана"
+ },
+ "Hit stop": {
+  "vi": "Đứng hình khi trúng đòn",
+  "zh": "打击顿帧",
+  "ko": "타격 정지",
+  "es": "Pausa de impacto",
+  "ru": "Стоп-кадр при ударе"
+ },
+ "NEZHA": {
+  "vi": "NA TRA",
+  "zh": "哪吒",
+  "ko": "나타",
+  "es": "NEZHA",
+  "ru": "НЭЧЖА"
+ },
+ "Interact": {
+  "vi": "Tương tác",
+  "zh": "互动",
+  "ko": "상호작용",
+  "es": "Interactuar",
+  "ru": "Действие"
+ },
+ "Carry": {
+  "vi": "Bế",
+  "zh": "抱起",
+  "ko": "안기",
+  "es": "Cargar",
+  "ru": "Взять на руки"
+ },
+ "Nezha": {
+  "vi": "Na Tra",
+  "zh": "哪吒",
+  "ko": "나타",
+  "es": "Nezha",
+  "ru": "Нэчжа"
+ },
+ "Ao Bing": {
+  "vi": "Ngao Bính",
+  "zh": "敖丙",
+  "ko": "오병",
+  "es": "Ao Bing",
+  "ru": "Ао Бин"
+ },
+ "Old Storyteller": {
+  "vi": "Lão Thuyết Thư",
+  "zh": "说书老人",
+  "ko": "이야기꾼 노인",
+  "es": "Viejo narrador",
+  "ru": "Старый сказитель"
+ },
+ "The Child": {
+  "vi": "Đứa bé",
+  "zh": "孩子",
+  "ko": "아이",
+  "es": "El niño",
+  "ru": "Малыш"
+ },
+ "SEA YAKSHA": {
+  "vi": "HẢI DẠ XOA",
+  "zh": "海夜叉",
+  "ko": "바다 야차",
+  "es": "YAKSHA DEL MAR",
+  "ru": "МОРСКОЙ ЯКША"
+ },
+ "PROLOGUE": {
+  "vi": "MỞ ĐẦU",
+  "zh": "序章",
+  "ko": "프롤로그",
+  "es": "PRÓLOGO",
+  "ru": "ПРОЛОГ"
+ },
+ "CHAPTER 1": {
+  "vi": "CHƯƠNG 1",
+  "zh": "第1章",
+  "ko": "제1장",
+  "es": "CAPÍTULO 1",
+  "ru": "ГЛАВА 1"
+ },
+ "CHAPTER 2": {
+  "vi": "CHƯƠNG 2",
+  "zh": "第2章",
+  "ko": "제2장",
+  "es": "CAPÍTULO 2",
+  "ru": "ГЛАВА 2"
+ },
+ "CHAPTER 3": {
+  "vi": "CHƯƠNG 3",
+  "zh": "第3章",
+  "ko": "제3장",
+  "es": "CAPÍTULO 3",
+  "ru": "ГЛАВА 3"
+ },
+ "CHAPTER 4": {
+  "vi": "CHƯƠNG 4",
+  "zh": "第4章",
+  "ko": "제4장",
+  "es": "CAPÍTULO 4",
+  "ru": "ГЛАВА 4"
+ },
+ "CHAPTER 5": {
+  "vi": "CHƯƠNG 5",
+  "zh": "第5章",
+  "ko": "제5장",
+  "es": "CAPÍTULO 5",
+  "ru": "ГЛАВА 5"
+ },
+ "CHAPTER 6": {
+  "vi": "CHƯƠNG 6",
+  "zh": "第6章",
+  "ko": "제6장",
+  "es": "CAPÍTULO 6",
+  "ru": "ГЛАВА 6"
+ },
+ "CHAPTER 7": {
+  "vi": "CHƯƠNG 7",
+  "zh": "第7章",
+  "ko": "제7장",
+  "es": "CAPÍTULO 7",
+  "ru": "ГЛАВА 7"
+ },
+ "CHAPTER 8": {
+  "vi": "CHƯƠNG 8",
+  "zh": "第8章",
+  "ko": "제8장",
+  "es": "CAPÍTULO 8",
+  "ru": "ГЛАВА 8"
+ },
+ "CHAPTER 9": {
+  "vi": "CHƯƠNG 9",
+  "zh": "第9章",
+  "ko": "제9장",
+  "es": "CAPÍTULO 9",
+  "ru": "ГЛАВА 9"
+ },
+ "CHAPTER 10": {
+  "vi": "CHƯƠNG 10",
+  "zh": "第10章",
+  "ko": "제10장",
+  "es": "CAPÍTULO 10",
+  "ru": "ГЛАВА 10"
+ },
+ "CHAPTER 11": {
+  "vi": "CHƯƠNG 11",
+  "zh": "第11章",
+  "ko": "제11장",
+  "es": "CAPÍTULO 11",
+  "ru": "ГЛАВА 11"
+ },
+ "CHAPTER 12": {
+  "vi": "CHƯƠNG 12",
+  "zh": "第12章",
+  "ko": "제12장",
+  "es": "CAPÍTULO 12",
+  "ru": "ГЛАВА 12"
+ },
+ "THE SPIRIT PEARL AND THE DEMON ORB": {
+  "vi": "LINH CHÂU VÀ MA HOÀN",
+  "zh": "灵珠与魔丸",
+  "ko": "영주와 마환",
+  "es": "LA PERLA ESPIRITUAL Y EL ORBE DEMONÍACO",
+  "ru": "ДУХОВНАЯ ЖЕМЧУЖИНА И ДЕМОНИЧЕСКАЯ ПИЛЮЛЯ"
+ },
+ "THE CURSED CHILD": {
+  "vi": "ĐỨA TRẺ BỊ NGUYỀN RỦA",
+  "zh": "被诅咒的孩子",
+  "ko": "저주받은 아이",
+  "es": "EL NIÑO MALDITO",
+  "ru": "ПРОКЛЯТОЕ ДИТЯ"
+ },
+ "THE HIGH WALLS OF CHENTANG PASS": {
+  "vi": "TƯỜNG CAO TRẦN ĐƯỜNG QUAN",
+  "zh": "陈塘关的高墙",
+  "ko": "진당관의 높은 성벽",
+  "es": "LAS ALTAS MURALLAS DEL PASO CHENTANG",
+  "ru": "ВЫСОКИЕ СТЕНЫ ЗАСТАВЫ ЧЭНЬТАН"
+ },
+ "TERROR OF THE SEA YAKSHA": {
+  "vi": "HẢI DẠ YÊU LOẠN",
+  "zh": "海夜叉之乱",
+  "ko": "바다 야차의 난",
+  "es": "EL TERROR DEL YAKSHA DEL MAR",
+  "ru": "СМУТА МОРСКОГО ЯКШИ"
+ },
+ "MOUNTAINS AND RIVERS IN THE PAINTING": {
+  "vi": "NÚI SÔNG TRONG HỌA",
+  "zh": "画中山河",
+  "ko": "그림 속 산하",
+  "es": "MONTAÑAS Y RÍOS EN LA PINTURA",
+  "ru": "ГОРЫ И РЕКИ В КАРТИНЕ"
+ },
+ "THE TRAIL OF SHEN GONGBAO": {
+  "vi": "DẤU VẾT THÂN CÔNG BÁO",
+  "zh": "申公豹的踪迹",
+  "ko": "신공표의 흔적",
+  "es": "EL RASTRO DE SHEN GONGBAO",
+  "ru": "СЛЕД ШЭНЬ ГУНБАО"
+ },
+ "SECRET OF THE DRAGON CLAN": {
+  "vi": "BÍ MẬT LONG TỘC",
+  "zh": "龙族的秘密",
+  "ko": "용족의 비밀",
+  "es": "EL SECRETO DEL CLAN DRAGÓN",
+  "ru": "ТАЙНА РОДА ДРАКОНОВ"
+ },
+ "FRIENDS ACROSS THE BATTLE LINE": {
+  "vi": "BẠN GIỮA HAI CHIẾN TUYẾN",
+  "zh": "两阵之间的朋友",
+  "ko": "두 진영 사이의 친구",
+  "es": "AMIGOS ENTRE DOS BANDOS",
+  "ru": "ДРУЗЬЯ ПО РАЗНЫЕ СТОРОНЫ"
+ },
+ "THE FATE-SWAP TALISMAN": {
+  "vi": "HOÁN MỆNH PHÙ",
+  "zh": "换命符",
+  "ko": "환명부",
+  "es": "EL TALISMÁN DEL CAMBIO DE DESTINO",
+  "ru": "ТАЛИСМАН ОБМЕНА СУДЕБ"
+ },
+ "A BIRTHDAY AND A LIE": {
+  "vi": "SINH NHẬT VÀ LỜI NÓI DỐI",
+  "zh": "生辰与谎言",
+  "ko": "생일과 거짓말",
+  "es": "UN CUMPLEAÑOS Y UNA MENTIRA",
+  "ru": "ДЕНЬ РОЖДЕНИЯ И ЛОЖЬ"
+ },
+ "CHENTANG PASS IN THE STORM": {
+  "vi": "TRẦN ĐƯỜNG QUAN DẬY SÓNG",
+  "zh": "陈塘关风浪起",
+  "ko": "풍랑이 이는 진당관",
+  "es": "EL PASO CHENTANG BAJO LA TORMENTA",
+  "ru": "ЗАСТАВА ЧЭНЬТАН В БУРЕ"
+ },
+ "THE HEAVENLY TRIBULATION": {
+  "vi": "THIÊN KIẾP GIÁNG LÂM",
+  "zh": "天劫降临",
+  "ko": "천겁강림",
+  "es": "LA TRIBULACIÓN CELESTIAL",
+  "ru": "НЕБЕСНАЯ КАРА"
+ },
+ "Painting": {
+  "vi": "Bức họa",
+  "zh": "画卷",
+  "ko": "그림",
+  "es": "Pintura",
+  "ru": "Картина"
+ },
+ "Journal": {
+  "vi": "Sổ tay",
+  "zh": "手札",
+  "ko": "수첩",
+  "es": "Diario",
+  "ru": "Дневник"
+ },
+ "Story": {
+  "vi": "Nghe Truyện",
+  "zh": "听书",
+  "ko": "이야기",
+  "es": "Historia",
+  "ru": "История"
+ },
+ "Demon Child": {
+  "vi": "Ma Đồng",
+  "zh": "魔童",
+  "ko": "마동",
+  "es": "Niño demonio",
+  "ru": "Дитя демона"
+ },
+ "Unlocked": {
+  "vi": "Đã mở",
+  "zh": "已解锁",
+  "ko": "해금됨",
+  "es": "Desbloqueado",
+  "ru": "Открыто"
+ },
+ "Locked": {
+  "vi": "Chưa mở",
+  "zh": "未解锁",
+  "ko": "잠김",
+  "es": "Bloqueado",
+  "ru": "Закрыто"
+ },
+ "Progress": {
+  "vi": "Tiến độ",
+  "zh": "进度",
+  "ko": "진행도",
+  "es": "Progreso",
+  "ru": "Прогресс"
+ },
+ "JOURNAL": {
+  "vi": "SỔ TAY",
+  "zh": "手札",
+  "ko": "수첩",
+  "es": "DIARIO",
+  "ru": "ДНЕВНИК"
+ },
+ "Chapter": {
+  "vi": "Chương",
+  "zh": "章节",
+  "ko": "챕터",
+  "es": "Capítulo",
+  "ru": "Глава"
+ },
+ "Status": {
+  "vi": "Trạng thái",
+  "zh": "状态",
+  "ko": "상태",
+  "es": "Estado",
+  "ru": "Статус"
+ },
+ "EPILOGUE": {
+  "vi": "VĨ THANH",
+  "zh": "尾声",
+  "ko": "에필로그",
+  "es": "EPÍLOGO",
+  "ru": "ЭПИЛОГ"
+ },
+ "I DECIDE WHO I AM": {
+  "vi": "TA TỰ QUYẾT ĐỊNH TA LÀ AI",
+  "zh": "我是谁，由我自己决定",
+  "ko": "내가 누구인지는 내가 정한다",
+  "es": "YO DECIDO QUIÉN SOY",
+  "ru": "Я САМ РЕШАЮ, КТО Я"
+ },
+ "“Some lessons can only be learned inside a painting.”": {
+  "vi": "“Có những bài học chỉ học được bên trong một bức tranh.”",
+  "zh": "“有些道理，只有在画里才学得会。”",
+  "ko": "“어떤 가르침은 그림 속에서만 배울 수 있습니다.”",
+  "es": "“Hay lecciones que solo se aprenden dentro de una pintura.”",
+  "ru": "“Есть уроки, которые можно выучить только внутри картины.”"
+ },
+ "“There was one summer when the demon child had a friend.”": {
+  "vi": "“Có một mùa hè, ma đồng có bạn.”",
+  "zh": "“有那么一个夏天，魔童有了朋友。”",
+  "ko": "“어느 여름, 마동에게 친구가 생겼습니다.”",
+  "es": "“Hubo un verano en que el niño demonio tuvo un amigo.”",
+  "ru": "“Было одно лето, когда у дитя демона появился друг.”"
+ },
+ "“His birthday was also the day of the Heavenly Tribulation.”": {
+  "vi": "“Ngày sinh nhật, cũng là ngày Thiên Kiếp.”",
+  "zh": "“生辰之日，也是天劫之日。”",
+  "ko": "“생일날은, 곧 천겁의 날이기도 했습니다.”",
+  "es": "“El día de su cumpleaños era también el día de la Tribulación Celestial.”",
+  "ru": "“День рождения был и днём Небесной кары.”"
+ },
+ "“Two friends, each on one side of the same wall.”": {
+  "vi": "“Hai người bạn, mỗi người một bờ của cùng một bức tường.”",
+  "zh": "“两个朋友，各站在同一堵墙的两边。”",
+  "ko": "“두 친구가, 같은 벽의 양쪽에 섰습니다.”",
+  "es": "“Dos amigos, cada uno a un lado del mismo muro.”",
+  "ru": "“Два друга — по разные стороны одной стены.”"
+ },
+ "“Then the sky came down. And this time, the whole town looked up.”": {
+  "vi": "“Rồi trời giáng xuống. Và lần này, cả thành ngẩng đầu.”",
+  "zh": "“然后，天降了下来。而这一次，全城都抬起了头。”",
+  "ko": "“그리고 하늘이 내려왔습니다. 이번에는 온 성이 고개를 들었지요.”",
+  "es": "“Entonces el cielo cayó. Y esta vez, toda la ciudad alzó la cabeza.”",
+  "ru": "“И тогда небо обрушилось. И на этот раз весь город поднял голову.”"
+ },
+ "Courtyard": {
+  "vi": "Sân nhà",
+  "zh": "庭院",
+  "ko": "안마당",
+  "es": "Patio",
+  "ru": "Двор"
+ },
+ "City Wall": {
+  "vi": "Tường thành",
+  "zh": "城墙",
+  "ko": "성벽",
+  "es": "Muralla",
+  "ru": "Городская стена"
+ },
+ "Rooftops": {
+  "vi": "Mái nhà",
+  "zh": "屋顶",
+  "ko": "지붕",
+  "es": "Tejados",
+  "ru": "Крыши"
+ },
+ "Harbour": {
+  "vi": "Bến cảng",
+  "zh": "港口",
+  "ko": "항구",
+  "es": "Puerto",
+  "ru": "Гавань"
+ },
+ "Tidal Cave": {
+  "vi": "Hang thủy triều",
+  "zh": "潮汐洞",
+  "ko": "조수 동굴",
+  "es": "Cueva de la marea",
+  "ru": "Приливная пещера"
+ },
+ "Sea Shrine": {
+  "vi": "Miếu biển",
+  "zh": "海神庙",
+  "ko": "바다 사당",
+  "es": "Santuario del mar",
+  "ru": "Морское святилище"
+ },
+ "Frozen Harbour": {
+  "vi": "Bến cảng đóng băng",
+  "zh": "冰封港口",
+  "ko": "얼어붙은 항구",
+  "es": "Puerto congelado",
+  "ru": "Замёрзшая гавань"
+ },
+ "Teahouse": {
+  "vi": "Quán trà",
+  "zh": "茶馆",
+  "ko": "찻집",
+  "es": "Casa de té",
+  "ru": "Чайная"
+ },
+ "Demon Fire": {
+  "vi": "Ma Hỏa",
+  "zh": "魔火",
+  "ko": "마화",
+  "es": "Fuego Demoníaco",
+  "ru": "Демонический огонь"
+ },
+ "PHANTOM OF THE DEMON ORB": {
+  "vi": "ẢO ẢNH MA HOÀN",
+  "zh": "魔丸幻影",
+  "ko": "마환의 환영",
+  "es": "FANTASMA DEL ORBE DEMONÍACO",
+  "ru": "ПРИЗРАК ДЕМОНИЧЕСКОЙ СФЕРЫ"
+ },
+ "STONE GUARDIAN OF THE SEA SHRINE": {
+  "vi": "HẢI MIẾU THẠCH VỆ",
+  "zh": "海庙石卫",
+  "ko": "바다 사당의 석상 수호자",
+  "es": "GUARDIÁN DE PIEDRA DEL SANTUARIO",
+  "ru": "КАМЕННЫЙ СТРАЖ МОРСКОГО ХРАМА"
+ },
+ "VENGEFUL ANCIENT TREE": {
+  "vi": "CỔ THỤ OÁN LINH",
+  "zh": "古树怨灵",
+  "ko": "원한의 고목",
+  "es": "ÁRBOL ANCESTRAL RENCOROSO",
+  "ru": "МСТИТЕЛЬНЫЙ ДРЕВНИЙ ДУБ"
+ },
+ "TAIYI'S DHARMA IMAGE": {
+  "vi": "PHÁP TƯỢNG THÁI ẤT",
+  "zh": "太乙法相",
+  "ko": "태을의 법상",
+  "es": "IMAGEN DHÁRMICA DE TAIYI",
+  "ru": "ДХАРМА-ОБРАЗ ТАЙИ"
+ },
+ "SHEN GONGBAO — SHADOW CHASE": {
+  "vi": "THÂN CÔNG BÁO — TRUY BÓNG",
+  "zh": "申公豹 — 追影",
+  "ko": "신공표 — 그림자 추격",
+  "es": "SHEN GONGBAO — PERSECUCIÓN DE SOMBRAS",
+  "ru": "ШЭНЬ ГУНБАО — ПОГОНЯ ЗА ТЕНЬЮ"
+ },
+ "WARDEN BEAST OF THE SEA PRISON": {
+  "vi": "NGỤC HẢI TRẤN THÚ",
+  "zh": "狱海镇兽",
+  "ko": "옥해의 진수",
+  "es": "BESTIA GUARDIANA DE LA PRISIÓN MARINA",
+  "ru": "ЗВЕРЬ-СТРАЖ МОРСКОЙ ТЕМНИЦЫ"
+ },
+ "WATER-SHADOW TWINS": {
+  "vi": "THỦY ẢNH SONG SINH",
+  "zh": "水影双生",
+  "ko": "수영 쌍둥이",
+  "es": "GEMELOS DE SOMBRA ACUÁTICA",
+  "ru": "БЛИЗНЕЦЫ ВОДЯНОЙ ТЕНИ"
+ },
+ "TRIAL OF THE YUXU GATE": {
+  "vi": "THỬ THÁCH CỔNG NGỌC HƯ",
+  "zh": "玉虚门试炼",
+  "ko": "옥허문의 시험",
+  "es": "PRUEBA DE LA PUERTA YUXU",
+  "ru": "ИСПЫТАНИЕ ВРАТ ЮЙСЮЙ"
+ },
+ "SHADOW OF THE DEMON ORB": {
+  "vi": "MA HOÀN CHI ẢNH",
+  "zh": "魔丸之影",
+  "ko": "마환의 그림자",
+  "es": "SOMBRA DEL ORBE DEMONÍACO",
+  "ru": "ТЕНЬ ДЕМОНИЧЕСКОЙ СФЕРЫ"
+ },
+ "ICE DRAGON FORMATION": {
+  "vi": "BĂNG LONG PHÁP TRẬN",
+  "zh": "冰龙法阵",
+  "ko": "빙룡 법진",
+  "es": "FORMACIÓN DEL DRAGÓN DE HIELO",
+  "ru": "ФОРМАЦИЯ ЛЕДЯНОГО ДРАКОНА"
+ },
+ "AO BING — TRUE FORM OF THE SPIRIT PEARL": {
+  "vi": "NGAO BÍNH — LINH CHÂU CHÂN THÂN",
+  "zh": "敖丙 — 灵珠真身",
+  "ko": "오병 — 영주의 진신",
+  "es": "AO BING — FORMA VERDADERA DE LA PERLA ESPIRITUAL",
+  "ru": "АО БИН — ИСТИННЫЙ ОБЛИК ДУХОВНОЙ ЖЕМЧУЖИНЫ"
+ },
+ "HEAVENLY TRIBULATION — NINEFOLD THUNDER FORMATION": {
+  "vi": "THIÊN KIẾP — CỬU TRÙNG LÔI TRẬN",
+  "zh": "天劫 — 九重雷阵",
+  "ko": "천겁 — 구중뢰진",
+  "es": "TRIBULACIÓN CELESTIAL — FORMACIÓN DE NUEVE TRUENOS",
+  "ru": "НЕБЕСНАЯ КАРА — ДЕВЯТИСЛОЙНАЯ ГРОМОВАЯ ФОРМАЦИЯ"
+ },
+ "Two Pearls": {
+  "vi": "Hai viên ngọc",
+  "zh": "两颗珠子",
+  "ko": "두 개의 구슬",
+  "es": "Dos perlas",
+  "ru": "Две жемчужины"
+ },
+ "Try again": {
+  "vi": "Thử lại",
+  "zh": "重试",
+  "ko": "다시 시도",
+  "es": "Reintentar",
+  "ru": "Заново"
+ },
+ "Unlock": {
+  "vi": "Mở khoá",
+  "zh": "开锁",
+  "ko": "잠금 해제",
+  "es": "Abrir cerradura",
+  "ru": "Отпереть"
+ },
+ "Jump": {
+  "vi": "Nhảy",
+  "zh": "跳",
+  "ko": "점프",
+  "es": "Saltar",
+  "ru": "Прыжок"
+ },
+ "Touch controls": {
+  "vi": "Điều khiển cảm ứng",
+  "zh": "触屏操作",
+  "ko": "터치 조작",
+  "es": "Controles táctiles",
+  "ru": "Сенсорное управление"
+ },
+ "Battery saver (30 FPS)": {
+  "vi": "Tiết kiệm pin (30 FPS)",
+  "zh": "省电模式 (30 FPS)",
+  "ko": "배터리 절약 (30 FPS)",
+  "es": "Ahorro de batería (30 FPS)",
+  "ru": "Экономия батареи (30 FPS)"
+ },
+ "Gameplay": {
+  "vi": "Lối chơi",
+  "zh": "玩法",
+  "ko": "게임플레이",
+  "es": "Jugabilidad",
+  "ru": "Игра"
+ },
+ "Skip": {
+  "vi": "Bỏ qua",
+  "zh": "跳过",
+  "ko": "건너뛰기",
+  "es": "Saltar",
+  "ru": "Пропустить"
+ },
+ "Design, programming and art": {
+  "vi": "Thiết kế, lập trình và hình ảnh",
+  "zh": "设计、程序与美术",
+  "ko": "디자인, 프로그래밍, 아트",
+  "es": "Diseño, programación y arte",
+  "ru": "Дизайн, программирование и графика"
+ },
+ "Music and sound": {
+  "vi": "Âm nhạc và âm thanh",
+  "zh": "音乐与音效",
+  "ko": "음악과 사운드",
+  "es": "Música y sonido",
+  "ru": "Музыка и звук"
+ },
+ "Main": {
+  "vi": "Chính",
+  "zh": "主线",
+  "ko": "메인",
+  "es": "Principal",
+  "ru": "Основное"
+ },
+ "Side": {
+  "vi": "Phụ",
+  "zh": "支线",
+  "ko": "사이드",
+  "es": "Secundaria",
+  "ru": "Побочное"
+ },
+ "Mountains and rivers in the painting": {
+  "vi": "Núi sông trong tranh",
+  "zh": "画中山河",
+  "ko": "그림 속의 산하",
+  "es": "Montañas y ríos en la pintura",
+  "ru": "Горы и реки в картине"
+ },
+ "Shen Gongbao": {
+  "vi": "Thân Công Báo",
+  "zh": "申公豹",
+  "ko": "신공표",
+  "es": "Shen Gongbao",
+  "ru": "Шэнь Гунбао"
+ },
+ "Vitality": {
+  "vi": "Sinh Lực",
+  "zh": "生命",
+  "ko": "생명력",
+  "es": "Vitalidad",
+  "ru": "Живучесть"
+ },
+ "Power": {
+  "vi": "Sức Mạnh",
+  "zh": "力量",
+  "ko": "힘",
+  "es": "Fuerza",
+  "ru": "Сила"
+ },
+ "Fortitude": {
+  "vi": "Kiên Cường",
+  "zh": "坚韧",
+  "ko": "강인함",
+  "es": "Fortaleza",
+  "ru": "Стойкость"
+ },
+ "Mastery": {
+  "vi": "Thần Thông",
+  "zh": "神通",
+  "ko": "신통",
+  "es": "Maestría",
+  "ru": "Мастерство"
+ },
+ "Spirit": {
+  "vi": "Linh Khí",
+  "zh": "灵气",
+  "ko": "영기",
+  "es": "Espíritu",
+  "ru": "Дух"
+ },
+ "TRAINING": {
+  "vi": "TU LUYỆN",
+  "zh": "修炼",
+  "ko": "수련",
+  "es": "ENTRENAMIENTO",
+  "ru": "ТРЕНИРОВКА"
+ },
+ "Training": {
+  "vi": "Tu luyện",
+  "zh": "修炼",
+  "ko": "수련",
+  "es": "Entrenamiento",
+  "ru": "Тренировка"
+ },
+ "Mortal Body": {
+  "vi": "Phàm Thể",
+  "zh": "凡体",
+  "ko": "범체",
+  "es": "Cuerpo mortal",
+  "ru": "Смертное тело"
+ },
+ "BOSS": {
+  "vi": "TRÙM",
+  "zh": "首领",
+  "ko": "보스",
+  "es": "JEFE",
+  "ru": "БОСС"
+ },
+ "Sea Yaksha": {
+  "vi": "Hải Dạ Xoa",
+  "zh": "海夜叉",
+  "ko": "바다 야차",
+  "es": "Yaksha del Mar",
+  "ru": "Морской якша"
+ },
+ "Jarvis Studio": {
+  "vi": "Jarvis Studio",
+  "zh": "Jarvis Studio",
+  "ko": "Jarvis Studio",
+  "es": "Jarvis Studio",
+  "ru": "Jarvis Studio"
+ },
+ "Guide": {
+  "vi": "Hướng dẫn",
+  "zh": "指南",
+  "ko": "가이드",
+  "es": "Guía",
+  "ru": "Руководство"
+ },
+ "GUIDE": {
+  "vi": "HƯỚNG DẪN",
+  "zh": "指南",
+  "ko": "가이드",
+  "es": "GUÍA",
+  "ru": "РУКОВОДСТВО"
+ },
+ "Moves": {
+  "vi": "Chiêu thức",
+  "zh": "招式",
+  "ko": "기술",
+  "es": "Técnicas",
+  "ru": "Приёмы"
+ },
+ "Controls": {
+  "vi": "Điều khiển",
+  "zh": "操作",
+  "ko": "조작",
+  "es": "Controles",
+  "ru": "Управление"
+ },
+ "Tips": {
+  "vi": "Mẹo",
+  "zh": "提示",
+  "ko": "팁",
+  "es": "Consejos",
+  "ru": "Советы"
+ },
+ "Basic attack": {
+  "vi": "Đánh thường",
+  "zh": "普通攻击",
+  "ko": "기본 공격",
+  "es": "Ataque básico",
+  "ru": "Обычная атака"
+ },
+ "Damage": {
+  "vi": "Sát thương",
+  "zh": "伤害",
+  "ko": "피해",
+  "es": "Daño",
+  "ru": "Урон"
+ },
+ "Cooldown": {
+  "vi": "Hồi chiêu",
+  "zh": "冷却",
+  "ko": "재사용 대기",
+  "es": "Enfriamiento",
+  "ru": "Перезарядка"
+ },
+ "Dash": {
+  "vi": "Lướt",
+  "zh": "冲刺",
+  "ko": "대시",
+  "es": "Esquivar",
+  "ru": "Рывок"
+ },
+ "Qiankun Ring": {
+  "vi": "Càn Khôn Quyển",
+  "zh": "乾坤圈",
+  "ko": "건곤권",
+  "es": "Aro Qiankun",
+  "ru": "Кольцо Цянькунь"
+ },
+ "Huntian Sash": {
+  "vi": "Hỗn Thiên Lăng",
+  "zh": "混天绫",
+  "ko": "혼천릉",
+  "es": "Faja Huntian",
+  "ru": "Лента Хуньтянь"
+ },
+ "Bind": {
+  "vi": "Trói",
+  "zh": "束缚",
+  "ko": "속박",
+  "es": "Atadura",
+  "ru": "Связывание"
+ },
+ "Heavy strike": {
+  "vi": "Đòn nặng",
+  "zh": "重击",
+  "ko": "강공격",
+  "es": "Golpe fuerte",
+  "ru": "Тяжёлый удар"
+ },
+ "Parry": {
+  "vi": "Đỡ đòn",
+  "zh": "格挡",
+  "ko": "패링",
+  "es": "Parada",
+  "ru": "Парирование"
+ },
+ "Fire-Tipped Spear": {
+  "vi": "Hỏa Tiêm Thương",
+  "zh": "火尖枪",
+  "ko": "화첨창",
+  "es": "Lanza de Punta Ígnea",
+  "ru": "Огненное копьё"
+ },
+ "Wind Fire Wheels": {
+  "vi": "Phong Hỏa Luân",
+  "zh": "风火轮",
+  "ko": "풍화륜",
+  "es": "Ruedas de Viento y Fuego",
+  "ru": "Колёса ветра и огня"
+ },
+ "Energy": {
+  "vi": "Năng lượng",
+  "zh": "能量",
+  "ko": "에너지",
+  "es": "Energía",
+  "ru": "Энергия"
+ },
+ "Demon Form": {
+  "vi": "Ma Hoá",
+  "zh": "魔化",
+  "ko": "마화",
+  "es": "Forma Demonio",
+  "ru": "Облик демона"
+ },
+ "Needs": {
+  "vi": "Cần",
+  "zh": "需要",
+  "ko": "필요",
+  "es": "Requiere",
+  "ru": "Нужно"
+ },
+ "Move": {
+  "vi": "Di chuyển",
+  "zh": "移动",
+  "ko": "이동",
+  "es": "Moverse",
+  "ru": "Движение"
+ },
+ "Fly up / down": {
+  "vi": "Bay lên / xuống",
+  "zh": "上升 / 下降",
+  "ko": "위 / 아래로 비행",
+  "es": "Subir / bajar volando",
+  "ru": "Вверх / вниз в полёте"
+ },
+ "Pause": {
+  "vi": "Tạm dừng",
+  "zh": "暂停",
+  "ko": "일시정지",
+  "es": "Pausa",
+  "ru": "Пауза"
+ },
+ "KEYBOARD": {
+  "vi": "BÀN PHÍM",
+  "zh": "键盘",
+  "ko": "키보드",
+  "es": "TECLADO",
+  "ru": "КЛАВИАТУРА"
+ },
+ "TOUCH": {
+  "vi": "CẢM ỨNG",
+  "zh": "触屏",
+  "ko": "터치",
+  "es": "TÁCTIL",
+  "ru": "СЕНСОР"
+ },
+ "Device": {
+  "vi": "Theo máy",
+  "zh": "跟随系统",
+  "ko": "기기 설정",
+  "es": "Del sistema",
+  "ru": "Как в системе"
+ },
+ "CHAPTER 14": {
+  "vi": "CHƯƠNG 14",
+  "zh": "第14章",
+  "ko": "제14장",
+  "es": "CAPÍTULO 14",
+  "ru": "ГЛАВА 14"
+ },
+ "CHAPTER 15": {
+  "vi": "CHƯƠNG 15",
+  "zh": "第15章",
+  "ko": "제15장",
+  "es": "CAPÍTULO 15",
+  "ru": "ГЛАВА 15"
+ },
+ "CHAPTER 16": {
+  "vi": "CHƯƠNG 16",
+  "zh": "第16章",
+  "ko": "제16장",
+  "es": "CAPÍTULO 16",
+  "ru": "ГЛАВА 16"
+ },
+ "CHAPTER 17": {
+  "vi": "CHƯƠNG 17",
+  "zh": "第17章",
+  "ko": "제17장",
+  "es": "CAPÍTULO 17",
+  "ru": "ГЛАВА 17"
+ },
+ "CHAPTER 19": {
+  "vi": "CHƯƠNG 19",
+  "zh": "第19章",
+  "ko": "제19장",
+  "es": "CAPÍTULO 19",
+  "ru": "ГЛАВА 19"
+ },
+ "CHAPTER 20": {
+  "vi": "CHƯƠNG 20",
+  "zh": "第20章",
+  "ko": "제20장",
+  "es": "CAPÍTULO 20",
+  "ru": "ГЛАВА 20"
+ },
+ "LOTUS REBORN": {
+  "vi": "SEN TÁI SINH",
+  "zh": "莲花重生",
+  "ko": "연꽃의 환생",
+  "es": "EL LOTO RENACIDO",
+  "ru": "ВОЗРОЖДЁННЫЙ ЛОТОС"
+ },
+ "THE JADE VOID GATE": {
+  "vi": "CỬA NGỌC HƯ",
+  "zh": "玉虚之门",
+  "ko": "옥허의 문",
+  "es": "LA PUERTA DEL VACÍO DE JADE",
+  "ru": "ВРАТА НЕФРИТОВОЙ ПУСТОТЫ"
+ },
+ "THE RAM CLAN VILLAGE": {
+  "vi": "BẢN DƯƠNG TỘC",
+  "zh": "羊族村寨",
+  "ko": "양족 마을",
+  "es": "LA ALDEA DEL CLAN CARNERO",
+  "ru": "ДЕРЕВНЯ КЛАНА БАРАНОВ"
+ },
+ "LADY STONE": {
+  "vi": "THẠCH CƠ",
+  "zh": "石矶",
+  "ko": "석기",
+  "es": "LA DAMA DE PIEDRA",
+  "ru": "КАМЕННАЯ ДЕВА"
+ },
+ "THE DRAGONS TRAPPED": {
+  "vi": "LONG TỘC MẮC BẪY",
+  "zh": "龙族中计",
+  "ko": "덫에 걸린 용족",
+  "es": "LOS DRAGONES ATRAPADOS",
+  "ru": "ДРАКОНЫ В ЛОВУШКЕ"
+ },
+ "INSIDE THE CAULDRON OF TEN THOUSAND DEMONS": {
+  "vi": "TRONG LÒ VẠN YÊU",
+  "zh": "万妖炉中",
+  "ko": "만요로 속에서",
+  "es": "DENTRO DEL CALDERO DE LOS MIL DEMONIOS",
+  "ru": "В КОТЛЕ ДЕСЯТИ ТЫСЯЧ ДЕМОНОВ"
+ },
+ "BREAKING THE CAULDRON": {
+  "vi": "PHÁ LÒ",
+  "zh": "破炉",
+  "ko": "화로를 깨다",
+  "es": "ROMPER EL CALDERO",
+  "ru": "РАЗБИТЬ КОТЁЛ"
+ },
+ "AFTER THE SEA OF FIRE": {
+  "vi": "SAU BIỂN LỬA",
+  "zh": "火海之后",
+  "ko": "불바다 이후",
+  "es": "TRAS EL MAR DE FUEGO",
+  "ru": "ПОСЛЕ МОРЯ ОГНЯ"
+ },
+ "“To keep a soul, you must ask at the highest place of all.”": {
+  "vi": "“Muốn giữ lại một linh hồn, phải đi xin ở nơi cao nhất.”",
+  "zh": "“想留住一个魂魄，就得去最高的地方求。”",
+  "ko": "“혼 하나를 붙잡으려면 가장 높은 곳에 가서 청해야 한다.”",
+  "es": "“Para conservar un alma, hay que pedirlo en el lugar más alto.”",
+  "ru": "«Чтобы удержать душу, просить надо в самом высоком месте.»"
+ },
+ "“Some demon villages only want to live in peace.”": {
+  "vi": "“Có những ngôi làng yêu quái chỉ muốn được sống yên.”",
+  "zh": "“有些妖怪的村子，只想安安静静地活着。”",
+  "ko": "“어떤 요괴 마을은 그저 조용히 살고 싶을 뿐이다.”",
+  "es": "“Hay aldeas de demonios que solo quieren vivir en paz.”",
+  "ru": "«Есть деревни демонов, которые просто хотят жить спокойно.»"
+ },
+ "“Fire and ice, dragons and people. This time no one stands alone.”": {
+  "vi": "“Lửa và băng, rồng và người. Lần này không ai đứng một mình.”",
+  "zh": "“火与冰，龙与人。这一次，没有人孤身一人。”",
+  "ko": "“불과 얼음, 용과 사람. 이번엔 아무도 혼자 서지 않는다.”",
+  "es": "“Fuego y hielo, dragones y personas. Esta vez nadie está solo.”",
+  "ru": "«Огонь и лёд, драконы и люди. На этот раз никто не один.»"
+ },
+ "Inside the Cauldron": {
+  "vi": "Lòng lò Vạn Yêu",
+  "zh": "万妖炉内",
+  "ko": "만요로 내부",
+  "es": "Dentro del caldero",
+  "ru": "Внутри котла"
+ },
+ "THE CLAY IMP CHIEF": {
+  "vi": "THỦ LĨNH NÊ TINH",
+  "zh": "泥精首领",
+  "ko": "니정 우두머리",
+  "es": "EL JEFE DE LOS DUENDES DE BARRO",
+  "ru": "ВОЖАК ГЛИНЯНЫХ БЕСОВ"
+ },
+ "ELDER RAM": {
+  "vi": "DƯƠNG LÃO",
+  "zh": "羊老",
+  "ko": "양 노인",
+  "es": "EL VIEJO CARNERO",
+  "ru": "СТАРЫЙ БАРАН"
+ },
+ "THE FOX DISCIPLE": {
+  "vi": "HỒ ĐỒNG",
+  "zh": "狐童",
+  "ko": "호동",
+  "es": "EL DISCÍPULO ZORRO",
+  "ru": "УЧЕНИК-ЛИС"
+ },
+ "TRUE LORD XUANJI": {
+  "vi": "HUYỀN CƠ CHÂN QUÂN",
+  "zh": "玄机真君",
+  "ko": "현기진군",
+  "es": "EL VERDADERO SEÑOR XUANJI",
+  "ru": "ИСТИННЫЙ ВЛАДЫКА СЮАНЬЦЗИ"
+ },
+ "Elder Ram": {
+  "vi": "Dương lão",
+  "zh": "羊老",
+  "ko": "양 노인",
+  "es": "Viejo Carnero",
+  "ru": "Старый баран"
+ },
+ "Lady Stone": {
+  "vi": "Thạch Cơ",
+  "zh": "石矶",
+  "ko": "석기",
+  "es": "Dama de Piedra",
+  "ru": "Каменная дева"
+ },
+ "Fox Disciple": {
+  "vi": "Hồ Đồng",
+  "zh": "狐童",
+  "ko": "호동",
+  "es": "Discípulo Zorro",
+  "ru": "Ученик-лис"
+ },
+ "True Lord Xuanji": {
+  "vi": "Huyền Cơ Chân Quân",
+  "zh": "玄机真君",
+  "ko": "현기진군",
+  "es": "Señor Xuanji",
+  "ru": "Владыка Сюаньцзи"
+ },
+ "Body": {
+  "vi": "Thân thể",
+  "zh": "体魄",
+  "ko": "신체",
+  "es": "Cuerpo",
+  "ru": "Тело"
+ },
+ "Fire palm": {
+  "vi": "Hỏa chưởng",
+  "zh": "火掌",
+  "ko": "화장",
+  "es": "Palma de fuego",
+  "ru": "Огненная ладонь"
+ },
+ "NA TRA": {
+  "vi": "NA TRA",
+  "zh": "哪吒",
+  "ko": "나타",
+  "es": "NEZHA",
+  "ru": "НЭЧЖА"
+ },
+ "Na Tra": {
+  "vi": "Na Tra",
+  "zh": "哪吒",
+  "ko": "나타",
+  "es": "Nezha",
+  "ru": "Нэчжа"
+ }
+}

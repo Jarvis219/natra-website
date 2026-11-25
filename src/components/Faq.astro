@@ -1,0 +1,17 @@
+---
+/** One question of a FAQ list. The same data feeds the page's FAQPage JSON-LD (see lib/schema.ts faqPage). */
+interface Props {
+  q: string;
+  /** Answer as HTML (may hold links). */
+  a: string;
+  open?: boolean;
+  /** dark: lacquer pages (landing). paper: parchment pages (support). */
+  variant?: 'dark' | 'paper';
+}
+const { q, a, open = false, variant = 'dark' } = Astro.props;
+const paper = variant === 'paper';
+---
+<details class="faq" open={open} style={`border-bottom: 1px solid ${paper ? '#B8A27E' : '#4A382E'}`}>
+<summary style={`display: flex; align-items: center; justify-content: space-between; gap: 16px; ${paper ? 'min-height: 60px; padding: 10px 0; font-size: 18px' : 'min-height: 68px; padding: 12px 0; font-size: 19px'}; font-weight: 700`}><span>{q}</span><svg class="chev" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style={`flex: none; fill: none; stroke: ${paper ? '#C8231E' : '#E8B23A'}; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round`}><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p style={`margin: 0; padding: 0 40px ${paper ? '20px' : '22px'} 0; color: ${paper ? '#4A3F38' : '#C4B5A2'}`} set:html={a} />
+</details>

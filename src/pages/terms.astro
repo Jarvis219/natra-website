@@ -1,0 +1,119 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+import { webPage } from '../lib/schema';
+const meta0 = { title: 'Terms of Use — Na Tra: Defy Fate', description: 'The terms for playing Na Tra: Defy Fate: your licence to play, fair play, purchases, fan-game status, disclaimers, liability and how to contact us.' };
+// Kept out of search results until the reviewed final text replaces the [DRAFT] placeholders.
+const FINAL = false;
+const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', path: '/terms/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/terms/')] };
+---
+<Base {...meta}>
+<main id="main" class="paper tex-paper" style="flex: none">
+<article style="padding: 40px 24px 96px">
+<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Terms of Use</span></nav>
+<div class="enter" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #8A5A00">LEGAL</span>
+<h1 style="margin: 0; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.1; font-weight: 800; color: #1A1412">Terms of Use</h1>
+<img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+<p style="margin: 6px 0 0; color: #6B5E55">Last updated: [DATE]</p>
+</div>
+<p style="margin: 0; align-self: flex-start; font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; border: 1px dashed #6B5E55; color: #6B5E55">[DRAFT. This page shows the layout and the section list only. The terms themselves need a lawyer.]</p>
+<div style="padding: 20px 24px; background-color: #FBF3E0; border: 1px solid #8A5A00; display: flex; align-items: flex-start; gap: 16px">
+<img src="/assets/orn/seal-red.svg" alt="" width="72" height="72" style="display: block; flex: none; width: 44px; height: 44px">
+<p style="margin: 0"><strong>In short:</strong> [ONE-SENTENCE SUMMARY, TO BE WRITTEN ONCE THE TERMS ARE FINAL]</p>
+</div>
+<nav class="noprint" aria-label="Contents" style="padding: 20px 24px; border: 1px solid #B8A27E; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #8A5A00">CONTENTS</span>
+<ol style="margin: 0; padding-left: 24px; columns: 2 240px; column-gap: 32px">
+<li><a href="#s1" style="display: inline-flex; align-items: center; min-height: 36px">Agreeing to these terms</a></li>
+<li><a href="#s2" style="display: inline-flex; align-items: center; min-height: 36px">Your licence to play</a></li>
+<li><a href="#s3" style="display: inline-flex; align-items: center; min-height: 36px">Fair play</a></li>
+<li><a href="#s4" style="display: inline-flex; align-items: center; min-height: 36px">Ownership and fan-game status</a></li>
+<li><a href="#s5" style="display: inline-flex; align-items: center; min-height: 36px">Purchases</a></li>
+<li><a href="#s6" style="display: inline-flex; align-items: center; min-height: 36px">Disclaimers</a></li>
+<li><a href="#s7" style="display: inline-flex; align-items: center; min-height: 36px">Limits of liability</a></li>
+<li><a href="#s8" style="display: inline-flex; align-items: center; min-height: 36px">Changes to these terms</a></li>
+<li><a href="#s9" style="display: inline-flex; align-items: center; min-height: 36px">Governing law</a></li>
+<li><a href="#s10" style="display: inline-flex; align-items: center; min-height: 36px">Contact</a></li>
+</ol>
+</nav>
+<section id="s1" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">1. Agreeing to these terms</h2>
+<p style="margin: 0">By installing or playing Na Tra: Defy Fate you agree to these terms. [WORDING TO BE CONFIRMED BY COUNSEL]</p>
+</section>
+<section id="s2" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">2. Your licence to play</h2>
+<p style="margin: 0">[PERSONAL, NON-COMMERCIAL LICENCE WORDING]</p>
+</section>
+<section id="s3" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">3. Fair play</h2>
+<p style="margin: 0">[RULES OF CONDUCT, IF ANY]</p>
+</section>
+<section id="s4" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">4. Ownership and fan-game status</h2>
+<p style="margin: 0">[TO BE WRITTEN WITH COUNSEL. The game is an independent fan game and its rights position is not settled yet.]</p>
+</section>
+<section id="s5" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">5. Purchases</h2>
+<p style="margin: 0">The game currently has no ads and no in-app purchases. [UPDATE IF THAT CHANGES]</p>
+</section>
+<section id="s6" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">6. Disclaimers</h2>
+<p style="margin: 0">[DISCLAIMER WORDING]</p>
+</section>
+<section id="s7" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">7. Limits of liability</h2>
+<p style="margin: 0">[LIABILITY WORDING]</p>
+</section>
+<section id="s8" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">8. Changes to these terms</h2>
+<p style="margin: 0">We will post any change on this page and update the date at the top.</p>
+</section>
+<section id="s9" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">9. Governing law</h2>
+<p style="margin: 0">[JURISDICTION]</p>
+</section>
+<section id="s10" class="sec" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">10. Contact</h2>
+<p style="margin: 0">{SITE.contactEmail}</p>
+</section>
+</div>
+</article>
+
+</main>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+.sec{scroll-margin-top:100px}
+@media print{
+header,footer,.noprint{display:none}
+.page{background-color:#fff}
+}
+</style>

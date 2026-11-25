@@ -1,0 +1,50 @@
+---
+import SEO, { type Props as SeoProps } from '../components/SEO.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import PixelSnap from '../components/PixelSnap.astro';
+import { SITE } from '../config';
+import '../styles/global.css';
+
+interface Props extends SeoProps {
+  /** NAV key highlighted in the header. */
+  active?: string;
+  /** Above-the-fold images to fetch early (the LCP image, hero layers). */
+  preload?: { href: string; type?: string; media?: string }[];
+  /** Page brings its own wrapper, header and footer (the design-system sheet). */
+  bare?: boolean;
+}
+const { active, preload = [], bare = false, ...seo } = Astro.props;
+---
+<!doctype html>
+<html lang={SITE.lang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<SEO {...seo} />
+<meta name="theme-color" content={SITE.themeColor}>
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="sitemap" href="/sitemap-index.xml">
+<link rel="preload" href="/assets/fonts/be-vietnam-pro/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/be-vietnam-pro/be-vietnam-pro-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+{preload.map((p) => <link rel="preload" as="image" href={p.href} type={p.type} media={p.media} fetchpriority="high">)}
+<slot name="head" />
+</head>
+<body>
+{bare ? <slot /> : (
+<div id="top" class="page" style="font-family: 'Be Vietnam Pro', 'Noto Sans SC', 'Noto Sans KR', system-ui, sans-serif; font-size: 17px; line-height: 1.6; color: #F3E6CC; background-color: #1A1412; min-height: 100vh; display: flex; flex-direction: column; overflow-x: clip">
+<a class="skip" href="#main">Skip to content</a>
+<Header active={active} />
+<slot />
+<Footer />
+</div>
+)}
+<PixelSnap />
+</body>
+</html>

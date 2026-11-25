@@ -1,0 +1,65 @@
+---
+import { SITE, SOCIALS, TRAILER } from '../config';
+
+const col = "flex: 1 1 140px; display: flex; flex-direction: column; gap: 4px";
+const head = "font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A; margin-bottom: 6px";
+const row = 'display: flex; align-items: center; min-height: 40px';
+const isMail = (s: string) => s.includes('@');
+---
+<footer style="flex: 1 0 auto; background-color: #120E0C; color: #C4B5A2; font-size: 15px">
+<div style="max-width: 1248px; margin: 0 auto; padding: 40px 24px 48px; display: flex; flex-direction: column; gap: 36px">
+<img src="/assets/orn/cloud-divider-gold.svg" alt="" width="360" height="40" loading="lazy" style="display: block; align-self: center; width: min(360px, 80%); height: auto">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 56px">
+<div style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<a href="/" aria-label="Na Tra: Defy Fate, home" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64" loading="lazy" style="display: block">
+<img src="/assets/brand/wordmark-en.svg" alt="Na Tra: Defy Fate" width="935" height="337" loading="lazy" style="display: block; width: 170px; height: auto">
+</a>
+<p style="margin: 0; max-width: 380px">A 2D pixel-art action adventure inspired by Chinese mythology, for iOS and Android.</p>
+{SITE.newsletterAction && (
+<form method="post" action={SITE.newsletterAction} aria-label="Newsletter" style="display: flex; flex-direction: column; gap: 8px; width: 100%; max-width: 420px">
+<label for="nl-email" style="font-weight: 700; color: #F3E6CC">Get launch news by email</label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" style="flex: 1 1 200px; min-width: 0; min-height: 48px; padding: 0 14px; background-color: #1A1412; color: #F3E6CC; border: 1px solid #8C7B6E; border-radius: 3px; font: inherit">
+<button type="submit" class="btn btn-primary" style="flex: none; min-height: 48px; padding: 0 18px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; border-radius: 3px; box-shadow: 0 4px 0 #7A1512; font: inherit; font-weight: 700; cursor: pointer">Subscribe</button>
+</div>
+<span style="font-size: 13px">We only use your email for news. See the <a href="/privacy/">Privacy Policy</a>.</span>
+</form>
+)}
+</div>
+<nav aria-label="Game" style={col}>
+<span style={head}>GAME</span>
+<a class="footlink" href="/story/" style={row}>Story</a>
+<a class="footlink" href="/characters/" style={row}>Characters</a>
+<a class="footlink" href="/chapters/" style={row}>Chapters</a>
+<a class="footlink" href="/guide/" style={row}>Guide</a>
+</nav>
+<nav aria-label="Media" style={col}>
+<span style={head}>MEDIA</span>
+<a class="footlink" href="/media/#screenshots" style={row}>Screenshots</a>
+{TRAILER.youtubeId && <a class="footlink" href="/media/#trailer" style={row}>Trailer</a>}
+<a class="footlink" href="/news/" style={row}>News</a>
+<a class="footlink" href="/press/" style={row}>Press kit</a>
+</nav>
+<nav aria-label="Help and legal" style={col}>
+<span style={head}>HELP</span>
+<a class="footlink" href="/support/" style={row}>Support</a>
+<a class="footlink" href="/privacy/" style={row}>Privacy Policy</a>
+<a class="footlink" href="/terms/" style={row}>Terms of Use</a>
+{isMail(SITE.supportEmail)
+  ? <a class="footlink" href={`mailto:${SITE.supportEmail}`} style={row}>{SITE.supportEmail}</a>
+  : <span style={row}>{SITE.supportEmail}</span>}
+</nav>
+<nav aria-label="Social" style={col}>
+<span style={head}>FOLLOW</span>
+{SOCIALS.map((s) => s.url
+  ? <a class="footlink" href={s.url} rel="me noopener" target="_blank" style={row}>{s.label}</a>
+  : <span style={row}>{s.label}</span>)}
+</nav>
+</div>
+<div style="padding-top: 24px; border-top: 1px solid #4A382E; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 13px">
+<p style="margin: 0; flex: 2 1 420px; max-width: 720px">Na Tra: Defy Fate is an independent fan game inspired by Chinese mythology. It is not affiliated with, endorsed by or sponsored by any film studio or rights holder.</p>
+<p style="margin: 0; flex: none">© {SITE.year} {SITE.developer}</p>
+</div>
+</div>
+</footer>

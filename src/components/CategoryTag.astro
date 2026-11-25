@@ -1,0 +1,12 @@
+---
+import { CATEGORY_LABEL, type Post } from '../lib/news';
+
+interface Props { category: Post['data']['category'] }
+const { category } = Astro.props;
+const colors = {
+  update: 'background-color: #C8231E; color: #FFF8EA',
+  devlog: 'background-color: #1F6F78; color: #FFF8EA',
+  event: 'background-color: #E8B23A; color: #1A1412',
+}[category];
+---
+<span style={`font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; ${colors}`}>{CATEGORY_LABEL[category]}</span>

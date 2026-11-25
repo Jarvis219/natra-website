@@ -1,0 +1,596 @@
+[
+ {
+  "id": "P",
+  "number": {
+   "vi": "MỞ ĐẦU",
+   "en": "PROLOGUE"
+  },
+  "title": {
+   "vi": "LINH CHÂU VÀ MA HOÀN",
+   "en": "The Spirit Pearl and the Demon Orb"
+  },
+  "quote": {
+   "vi": "“Ngày xưa, có hai viên ngọc rơi từ trời: một viên mang linh khí, một viên mang ma khí. Người ta bảo số mệnh đã định từ đó…”",
+   "en": "“Long ago, two pearls fell from the sky: one carried spirit, the other carried demon fire. They say fate was sealed from that day…”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "ẢO ẢNH MA HOÀN",
+   "en": "Phantom of the Demon Orb"
+  },
+  "abilitytext": {
+   "vi": "Đòn nặng — phá thế thủ",
+   "en": "Heavy strike — breaks guards"
+  }
+ },
+ {
+  "id": "C01",
+  "number": {
+   "vi": "CHƯƠNG 1",
+   "en": "CHAPTER 1"
+  },
+  "title": {
+   "vi": "ĐỨA TRẺ BỊ NGUYỀN RỦA",
+   "en": "The Cursed Child"
+  },
+  "quote": {
+   "vi": "“Ba năm sau, trong phủ Lý có một đứa trẻ chưa từng có bạn.”",
+   "en": "“Three years later, in the Li manor lived a child who had never had a friend.”"
+  },
+  "miniboss": {
+   "vi": "BÙN YÊU KHỔNG LỒ",
+   "en": "Giant Mud Demon"
+  },
+  "boss": {
+   "vi": "HẢI MIẾU THẠCH VỆ",
+   "en": "Stone Guardian of the Sea Shrine"
+  },
+  "abilitytext": {
+   "vi": "Nhảy tường / bám mép",
+   "en": "Wall jump / ledge grab"
+  }
+ },
+ {
+  "id": "C02",
+  "number": {
+   "vi": "CHƯƠNG 2",
+   "en": "CHAPTER 2"
+  },
+  "title": {
+   "vi": "TƯỜNG CAO TRẦN ĐƯỜNG QUAN",
+   "en": "The High Walls of Chentang Pass"
+  },
+  "quote": {
+   "vi": "“Tường thành cao để giữ yêu quái ở ngoài. Với Na Tra, nó giữ cậu ở trong.”",
+   "en": "“The walls stand tall to keep the demons out. For Na Tra, they kept him in.”"
+  },
+  "miniboss": {
+   "vi": "NHỆN CHÚA TƠ HUYẾT",
+   "en": "Blood-Silk Spider Queen"
+  },
+  "boss": {
+   "vi": "CỔ THỤ OÁN LINH",
+   "en": "Vengeful Ancient Tree"
+  },
+  "abilitytext": {
+   "vi": "Đỡ đòn — phản công đúng lúc",
+   "en": "Parry — counter at the right moment"
+  }
+ },
+ {
+  "id": "C03",
+  "number": {
+   "vi": "CHƯƠNG 3",
+   "en": "CHAPTER 3"
+  },
+  "title": {
+   "vi": "HẢI DẠ YÊU LOẠN",
+   "en": "Terror of the Sea Yaksha"
+  },
+  "quote": {
+   "vi": "“Rồi biển bắt đầu nuốt người. Và cả thành lại nhìn về phía phủ Lý.”",
+   "en": "“Then the sea began to swallow people. And the whole town looked toward the Li manor again.”"
+  },
+  "miniboss": {
+   "vi": "TÔM TƯỚNG THIẾT GIÁP",
+   "en": "Ironclad Shrimp General"
+  },
+  "boss": {
+   "vi": "HẢI DẠ XOA",
+   "en": "Sea Yaksha"
+  },
+  "abilitytext": {
+   "vi": "Hỏa Tiêm Thương — mũi thương lửa",
+   "en": "Fire-Tipped Spear — a lance of flame"
+  }
+ },
+ {
+  "id": "C04",
+  "number": {
+   "vi": "CHƯƠNG 4",
+   "en": "CHAPTER 4"
+  },
+  "title": {
+   "vi": "NÚI SÔNG TRONG HỌA",
+   "en": "Mountains and Rivers in the Painting"
+  },
+  "quote": {
+   "vi": "“Có những bài học chỉ học được bên trong một bức tranh.”",
+   "en": "“Some lessons can only be learned inside a painting.”"
+  },
+  "miniboss": {
+   "vi": "SONG MỘC NHÂN",
+   "en": "Twin Wooden Dummies"
+  },
+  "boss": {
+   "vi": "PHÁP TƯỢNG THÁI ẤT",
+   "en": "Taiyi's Dharma Image"
+  },
+  "abilitytext": {
+   "vi": "Phong Hỏa Luân — bay, chiến đấu trên không",
+   "en": "Wind Fire Wheels — flight and aerial combat"
+  }
+ },
+ {
+  "id": "C05",
+  "number": {
+   "vi": "CHƯƠNG 5",
+   "en": "CHAPTER 5"
+  },
+  "title": {
+   "vi": "DẤU VẾT THÂN CÔNG BÁO",
+   "en": "The Trail of Shen Gongbao"
+  },
+  "quote": {
+   "vi": "“Quái biển không tự phá phong ấn. Có ai đó đã mở cửa.”",
+   "en": "“Sea demons do not break seals by themselves. Someone opened the door.”"
+  },
+  "miniboss": {
+   "vi": "SONG BÁO HỘ VỆ",
+   "en": "Twin Leopard Guards"
+  },
+  "boss": {
+   "vi": "THÂN CÔNG BÁO — TRUY BÓNG",
+   "en": "Shen Gongbao — Shadow Chase"
+  },
+  "abilitytext": {
+   "vi": "Bản đồ đầm lầy — đường tắt về bờ biển",
+   "en": "Swamp map — shortcut to the shore"
+  }
+ },
+ {
+  "id": "C06",
+  "number": {
+   "vi": "CHƯƠNG 6",
+   "en": "CHAPTER 6"
+  },
+  "title": {
+   "vi": "BÍ MẬT LONG TỘC",
+   "en": "Secret of the Dragon Clan"
+  },
+  "quote": {
+   "vi": "“Dưới đáy biển, có một tộc người bị nhốt lâu đến mức quên mất mình từng được bay.”",
+   "en": "“At the bottom of the sea lives a clan locked away so long they forgot they once could fly.”"
+  },
+  "miniboss": {
+   "vi": "LONG CUNG TUẦN HẢI TƯỚNG",
+   "en": "Sea Patrol General of the Dragon Palace"
+  },
+  "boss": {
+   "vi": "NGỤC HẢI TRẤN THÚ",
+   "en": "Warden Beast of the Sea Prison"
+  },
+  "abilitytext": {
+   "vi": "Đường tắt về khu ven biển",
+   "en": "Shortcut to the coast"
+  }
+ },
+ {
+  "id": "C07",
+  "number": {
+   "vi": "CHƯƠNG 7",
+   "en": "CHAPTER 7"
+  },
+  "title": {
+   "vi": "BẠN GIỮA HAI CHIẾN TUYẾN",
+   "en": "Friends Across the Battle Line"
+  },
+  "quote": {
+   "vi": "“Có một mùa hè, ma đồng có bạn.”",
+   "en": "“There was one summer when the demon child had a friend.”"
+  },
+  "miniboss": {
+   "vi": "SAN HÔ LANG VƯƠNG",
+   "en": "Coral Wolf King"
+  },
+  "boss": {
+   "vi": "THỦY ẢNH SONG SINH",
+   "en": "Water-Shadow Twins"
+  },
+  "abilitytext": {
+   "vi": "Hợp kích cùng Ngao Bính",
+   "en": "Team attack with Ao Bing"
+  }
+ },
+ {
+  "id": "C08",
+  "number": {
+   "vi": "CHƯƠNG 8",
+   "en": "CHAPTER 8"
+  },
+  "title": {
+   "vi": "HOÁN MỆNH PHÙ",
+   "en": "The Fate-Swap Talisman"
+  },
+  "quote": {
+   "vi": "“Câu chuyện này ít người biết. Ngay cả Na Tra cũng không.”",
+   "en": "“Few people know this story. Not even Na Tra.”"
+  },
+  "miniboss": {
+   "vi": "THẠCH KỲ LÂN THỦ MÔN",
+   "en": "Stone Qilin Gatekeeper"
+  },
+  "boss": {
+   "vi": "THỬ THÁCH CỔNG NGỌC HƯ",
+   "en": "Trial of the Yuxu Gate"
+  },
+  "abilitytext": {
+   "vi": "Thoại ẩn của Lý Tịnh",
+   "en": "Li Jing's hidden lines"
+  }
+ },
+ {
+  "id": "C09",
+  "number": {
+   "vi": "CHƯƠNG 9",
+   "en": "CHAPTER 9"
+  },
+  "title": {
+   "vi": "SINH NHẬT VÀ LỜI NÓI DỐI",
+   "en": "A Birthday and a Lie"
+  },
+  "quote": {
+   "vi": "“Ngày sinh nhật, cũng là ngày Thiên Kiếp.”",
+   "en": "“His birthday was also the day of the Heavenly Tribulation.”"
+  },
+  "miniboss": {
+   "vi": "ẢO ẢNH LÝ TỊNH",
+   "en": "Phantom of Li Jing"
+  },
+  "boss": {
+   "vi": "MA HOÀN CHI ẢNH",
+   "en": "Shadow of the Demon Orb"
+  },
+  "abilitytext": {
+   "vi": "Ma Hỏa",
+   "en": "Demon Fire"
+  }
+ },
+ {
+  "id": "C10",
+  "number": {
+   "vi": "CHƯƠNG 10",
+   "en": "CHAPTER 10"
+  },
+  "title": {
+   "vi": "TRẦN ĐƯỜNG QUAN DẬY SÓNG",
+   "en": "Chentang Pass in the Storm"
+  },
+  "quote": {
+   "vi": "“Biển dâng lên đúng nơi những người từng ném đá vào cậu đang ở.”",
+   "en": "“The sea rose exactly where the people who once threw stones at him lived.”"
+  },
+  "miniboss": {
+   "vi": "LONG CUNG SONG TƯỚNG",
+   "en": "Twin Generals of the Dragon Palace"
+  },
+  "boss": {
+   "vi": "BĂNG LONG PHÁP TRẬN",
+   "en": "Ice Dragon Formation"
+  },
+  "abilitytext": {
+   "vi": "Hỗn Thiên Lăng — kéo vật nặng",
+   "en": "Red Armillary Sash — pull heavy objects"
+  }
+ },
+ {
+  "id": "C11",
+  "number": {
+   "vi": "CHƯƠNG 11",
+   "en": "CHAPTER 11"
+  },
+  "title": {
+   "vi": "NA TRA ĐỐI ĐẦU NGAO BÍNH",
+   "en": "Na Tra Against Ao Bing"
+  },
+  "quote": {
+   "vi": "“Hai người bạn, mỗi người một bờ của cùng một bức tường.”",
+   "en": "“Two friends, each on one side of the same wall.”"
+  },
+  "miniboss": {
+   "vi": "BĂNG LONG HỘ ẢNH",
+   "en": "Ice Dragon Guardian Shade"
+  },
+  "boss": {
+   "vi": "NGAO BÍNH — LINH CHÂU CHÂN THÂN",
+   "en": "Ao Bing — True Form of the Spirit Pearl"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C12",
+  "number": {
+   "vi": "CHƯƠNG 12",
+   "en": "CHAPTER 12"
+  },
+  "title": {
+   "vi": "THIÊN KIẾP GIÁNG LÂM",
+   "en": "The Heavenly Tribulation"
+  },
+  "quote": {
+   "vi": "“Rồi trời giáng xuống. Và lần này, cả thành ngẩng đầu.”",
+   "en": "“Then the sky came down. And this time, the whole town looked up.”"
+  },
+  "miniboss": {
+   "vi": "SONG LÔI HỘ PHÁP",
+   "en": "Twin Thunder Wardens"
+  },
+  "boss": {
+   "vi": "THIÊN KIẾP — CỬU TRÙNG LÔI TRẬN",
+   "en": "Heavenly Tribulation — Ninefold Thunder Formation"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "E",
+  "number": {
+   "vi": "VĨ THANH",
+   "en": "EPILOGUE"
+  },
+  "title": {
+   "vi": "TA TỰ QUYẾT ĐỊNH TA LÀ AI",
+   "en": "I Decide Who I Am"
+  },
+  "quote": {
+   "vi": "“Nhiều năm sau, trong một quán trà, có ông lão gõ thước khép sách.”",
+   "en": "“Many years later, in a teahouse, an old man tapped his clapper and closed the book.”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "",
+   "en": ""
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C13",
+  "number": {
+   "vi": "CHƯƠNG 13",
+   "en": "CHAPTER 13"
+  },
+  "title": {
+   "vi": "SEN TÁI SINH",
+   "en": "Lotus Reborn"
+  },
+  "quote": {
+   "vi": "“Ông lão chưa khép sách đâu. Câu chuyện còn một nửa — nửa bắt đầu từ một bông sen.”",
+   "en": "“The old man has not closed the book yet. Half the story remains — the half that begins with a lotus.”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "",
+   "en": ""
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C14",
+  "number": {
+   "vi": "CHƯƠNG 14",
+   "en": "CHAPTER 14"
+  },
+  "title": {
+   "vi": "CỬA NGỌC HƯ",
+   "en": "The Jade Void Gate"
+  },
+  "quote": {
+   "vi": "“Muốn giữ lại một linh hồn, phải đi xin ở nơi cao nhất.”",
+   "en": "“To keep a soul, you must ask at the highest place of all.”"
+  },
+  "miniboss": {
+   "vi": "THỦ LĨNH NÊ TINH",
+   "en": "The Clay Imp Chief"
+  },
+  "boss": {
+   "vi": "THỦ LĨNH NÊ TINH",
+   "en": "The Clay Imp Chief"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C15",
+  "number": {
+   "vi": "CHƯƠNG 15",
+   "en": "CHAPTER 15"
+  },
+  "title": {
+   "vi": "BẢN DƯƠNG TỘC",
+   "en": "The Ram Clan Village"
+  },
+  "quote": {
+   "vi": "“Có những ngôi làng yêu quái chỉ muốn được sống yên.”",
+   "en": "“Some demon villages only want to live in peace.”"
+  },
+  "miniboss": {
+   "vi": "TUẦN YÊU VỆ",
+   "en": "The Demon Patrol"
+  },
+  "boss": {
+   "vi": "DƯƠNG LÃO",
+   "en": "Elder Ram"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C16",
+  "number": {
+   "vi": "CHƯƠNG 16",
+   "en": "CHAPTER 16"
+  },
+  "title": {
+   "vi": "THẠCH CƠ",
+   "en": "Lady Stone"
+  },
+  "quote": {
+   "vi": "“Thuốc giữ thân sen nằm trong động của một kẻ bằng đá.”",
+   "en": "“The medicine that keeps a lotus body whole lies in the cave of someone made of stone.”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "THẠCH CƠ",
+   "en": "Lady Stone"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C17",
+  "number": {
+   "vi": "CHƯƠNG 17",
+   "en": "CHAPTER 17"
+  },
+  "title": {
+   "vi": "LONG TỘC MẮC BẪY",
+   "en": "The Dragons Trapped"
+  },
+  "quote": {
+   "vi": "“Đêm Trần Đường Quan cháy, có những kẻ đứng xem mà không phải rồng.”",
+   "en": "“The night Chentang Pass burned, some of those watching were not dragons.”"
+  },
+  "miniboss": {
+   "vi": "ƯNG ĐỒNG",
+   "en": "The Hawk Disciple"
+  },
+  "boss": {
+   "vi": "HỒ ĐỒNG",
+   "en": "The Fox Disciple"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C18",
+  "number": {
+   "vi": "CHƯƠNG 18",
+   "en": "CHAPTER 18"
+  },
+  "title": {
+   "vi": "TRONG LÒ VẠN YÊU",
+   "en": "Inside the Cauldron of Ten Thousand Demons"
+  },
+  "quote": {
+   "vi": "“Trong lò không có ngày đêm. Chỉ có lửa, và những người không chịu tắt.”",
+   "en": "“There is no day or night inside the cauldron. Only fire, and those who refuse to go out.”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "",
+   "en": ""
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C19",
+  "number": {
+   "vi": "CHƯƠNG 19",
+   "en": "CHAPTER 19"
+  },
+  "title": {
+   "vi": "PHÁ LÒ",
+   "en": "Breaking the Cauldron"
+  },
+  "quote": {
+   "vi": "“Lửa và băng, rồng và người. Lần này không ai đứng một mình.”",
+   "en": "“Fire and ice, dragons and people. This time no one stands alone.”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "HUYỀN CƠ CHÂN QUÂN",
+   "en": "True Lord Xuanji"
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "C20",
+  "number": {
+   "vi": "CHƯƠNG 20",
+   "en": "CHAPTER 20"
+  },
+  "title": {
+   "vi": "SAU BIỂN LỬA",
+   "en": "After the Sea of Fire"
+  },
+  "quote": {
+   "vi": "“Sau biển lửa là một buổi sáng rất bình thường. Và điều đó là quý nhất.”",
+   "en": "“After the sea of fire comes a very ordinary morning. And that is the most precious thing.”"
+  },
+  "miniboss": {
+   "vi": "",
+   "en": ""
+  },
+  "boss": {
+   "vi": "",
+   "en": ""
+  },
+  "abilitytext": {
+   "vi": "",
+   "en": ""
+  }
+ }
+]

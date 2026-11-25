@@ -1,0 +1,510 @@
+---
+import StoreBadge from '../components/StoreBadge.astro';
+import Base from '../layouts/Base.astro';
+import { webPage } from '../lib/schema';
+import { abs } from '../config';
+import chapters from '../data/chapters.json';
+const meta0 = {
+  title: 'All 20 Chapters and Bosses — Na Tra: Defy Fate',
+  description: 'All 20 chapters of Na Tra: Defy Fate and their bosses, from the Sea Yaksha and Shen Gongbao to the Heavenly Tribulation and True Lord Xuanji.',
+};
+const list = {
+  '@type': 'ItemList',
+  name: 'Chapters of Na Tra: Defy Fate',
+  numberOfItems: chapters.length,
+  itemListElement: chapters.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.title.en, url: abs('/chapters/') })),
+};
+const meta = { ...meta0, active: 'chapters', image: '/og/chapters.jpg', breadcrumbs: [{ name: 'Chapters', path: '/chapters/' }], jsonld: [webPage('CollectionPage', meta0.title, meta0.description, '/chapters/'), list] };
+---
+<Base {...meta}>
+<main id="main" style="flex: none">
+<section class="tex-ink drift" style="position: relative; overflow: hidden; padding: 40px 24px 48px; border-bottom: 1px solid #4A382E">
+<div aria-hidden="true">
+<span class="spark" style="left: 56%; background-color: #F0553A; animation-delay: -1s; animation-duration: 8s"></span>
+<span class="spark" style="left: 64%; background-color: #E8B23A; animation-delay: -3.5s; animation-duration: 10s"></span>
+<span class="spark" style="left: 72%; background-color: #F0553A; animation-delay: -6s; animation-duration: 7s"></span>
+<span class="spark" style="left: 80%; background-color: #E8B23A; animation-delay: -2s; animation-duration: 9s"></span>
+<span class="spark" style="left: 88%; background-color: #F0553A; animation-delay: -4.5s; animation-duration: 8s"></span>
+<span class="spark" style="left: 95%; background-color: #E8B23A; animation-delay: -7s; animation-duration: 11s"></span>
+</div>
+<div class="enter" style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><span aria-current="page" style="color: #C4B5A2">Chapters</span></nav>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 820px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">THE JOURNEY</span>
+<h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">The Journey: 20 Chapters and Their Bosses</h1>
+<img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+<p style="margin: 6px 0 0; font-size: 19px; color: #C4B5A2">Part 1 runs from the Prologue through twelve chapters to an Epilogue. Part 2 continues with chapters 13 to 20. Every chapter also hides six pieces of a lost painting.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<div role="group" aria-label="Filter by part" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="chip on" data-part="all" aria-pressed="true" style="min-height: 44px; padding: 0 18px; border-radius: 3px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">All chapters</button>
+<button type="button" class="chip" data-part="1" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 3px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Part 1</button>
+<button type="button" class="chip" data-part="2" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 3px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Part 2</button>
+</div>
+<button type="button" class="sw" data-spoilers role="switch" aria-checked="false" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0; border: 0; background: none; color: #F3E6CC; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">
+<span class="track"><span class="knob"></span></span>
+<span>Show all bosses (spoilers)</span>
+</button>
+</div>
+</div>
+</section>
+<section style="padding: 56px 24px 88px">
+<div style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
+<div class="part" data-part-block="1" style="display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Part 1</h2>
+<p style="margin: 0; color: #C4B5A2">Prologue, twelve chapters and an Epilogue.</p>
+</div>
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800"><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">PART 1</span><span>Act I</span></h3>
+<ol style="position: relative; margin: 0; padding: 0; list-style: none">
+<li aria-hidden="true" style="position: absolute; left: 11px; top: 0; bottom: 0; width: 2px; background-color: #8A6A1E"></li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-p.webp" alt="Two orbs, one blue and one red, fall over a walled city" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A; border-left: 10px solid #3B4A86">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">PROLOGUE</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Spirit Pearl and the Demon Orb</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Long ago, two pearls fell from the sky: one carried spirit, the other carried demon fire. They say fate was sealed from that day…”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="p" aria-pressed="false" aria-label="Show or hide the boss of the Prologue" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-p.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="p" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Phantom of the Demon Orb</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c01.webp" alt="A child kicks a shuttlecock in a courtyard hung with red lanterns" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.01</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Cursed Child</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Three years later, in the Li manor lived a child who had never had a friend.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c01" aria-pressed="false" aria-label="Show or hide the boss of Chapter 1" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c01.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c01" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Stone Guardian of the Sea Shrine</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c02.webp" alt="A child climbs the city wall above a palm grove at sunset" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.02</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The High Walls of Chentang Pass</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“The walls stand tall to keep the demons out. For Na Tra, they kept him in.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c02" aria-pressed="false" aria-label="Show or hide the boss of Chapter 2" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c02.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c02" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Vengeful Ancient Tree</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c03.webp" alt="A small figure with a spear faces a sea demon rising from teal waves" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A; border-left: 10px solid #E8703A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.03</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Terror of the Sea Yaksha</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Then the sea began to swallow people. And the whole town looked toward the Li manor again.”</p>
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #6EC0C8">FINISH IT TO UNLOCK THE FIRE-TIPPED SPEAR</span>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c03" aria-pressed="false" aria-label="Show or hide the boss of Chapter 3" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c03.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c03" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Sea Yaksha</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+</ol>
+</section>
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800"><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">PART 1</span><span>Act II</span></h3>
+<ol style="position: relative; margin: 0; padding: 0; list-style: none">
+<li aria-hidden="true" style="position: absolute; left: 11px; top: 0; bottom: 0; width: 2px; background-color: #8A6A1E"></li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c04.webp" alt="A child rides a flying scroll beside a laughing immortal" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A; border-left: 10px solid #D9C8B6">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.04</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Mountains and Rivers in the Painting</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Some lessons can only be learned inside a painting.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c04" aria-pressed="false" aria-label="Show or hide the boss of Chapter 4" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c04.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c04" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Taiyi's Dharma Image</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c05.webp" alt="A dark beast leaps through reeds, trailing red talismans" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.05</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Trail of Shen Gongbao</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Sea demons do not break seals by themselves. Someone opened the door.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c05" aria-pressed="false" aria-label="Show or hide the boss of Chapter 5" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c05.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c05" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Shen Gongbao — Shadow Chase</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c06.webp" alt="A sunken palace gate guarded by chained dragons under teal water" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A; border-left: 10px solid #2A6FD6">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.06</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Secret of the Dragon Clan</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“At the bottom of the sea lives a clan locked away so long they forgot they once could fly.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c06" aria-pressed="false" aria-label="Show or hide the boss of Chapter 6" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c06.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c06" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Warden Beast of the Sea Prison</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+</ol>
+</section>
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800"><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">PART 1</span><span>Act III</span></h3>
+<ol style="position: relative; margin: 0; padding: 0; list-style: none">
+<li aria-hidden="true" style="position: absolute; left: 11px; top: 0; bottom: 0; width: 2px; background-color: #8A6A1E"></li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c07.webp" alt="Two children play shuttlecock on a beach at sunset" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.07</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Friends Across the Battle Line</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“There was one summer when the demon child had a friend.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c07" aria-pressed="false" aria-label="Show or hide the boss of Chapter 7" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c07.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c07" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Water-Shadow Twins</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c08.webp" alt="An armoured general in a red cape climbs misty stone steps" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.08</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Fate-Swap Talisman</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Few people know this story. Not even Na Tra.”</p>
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #6EC0C8">YOU PLAY AS LI JING</span>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c08" aria-pressed="false" aria-label="Show or hide the boss of Chapter 8" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c08.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c08" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Trial of the Yuxu Gate</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c09.webp" alt="A lantern-lit courtyard set for a birthday banquet" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A; border-left: 10px solid #C8231E">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.09</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">A Birthday and a Lie</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“His birthday was also the day of the Heavenly Tribulation.”</p>
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #6EC0C8">FINISH IT TO UNLOCK DEMON FORM</span>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c09" aria-pressed="false" aria-label="Show or hide the boss of Chapter 9" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c09.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c09" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Shadow of the Demon Orb</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+</ol>
+</section>
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 800"><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">PART 1</span><span>Act IV</span></h3>
+<ol style="position: relative; margin: 0; padding: 0; list-style: none">
+<li aria-hidden="true" style="position: absolute; left: 11px; top: 0; bottom: 0; width: 2px; background-color: #8A6A1E"></li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c10.webp" alt="A figure flies over a frozen, storm-swept harbour" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.10</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Chentang Pass in the Storm</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“The sea rose exactly where the people who once threw stones at him lived.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c10" aria-pressed="false" aria-label="Show or hide the boss of Chapter 10" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c10.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c10" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Ice Dragon Formation</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c11.webp" alt="A boy with a spear faces a white-robed youth with ice maces on a frozen lake" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.11</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Na Tra Against Ao Bing</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Two friends, each on one side of the same wall.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c11" aria-pressed="false" aria-label="Show or hide the boss of Chapter 11" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c11.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c11" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Ao Bing — True Form of the Spirit Pearl</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c12.webp" alt="Two youths stand together, fire and ice, under a sky split by lightning" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A; border-left: 10px solid #7B4BC4">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.12</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Heavenly Tribulation</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Then the sky came down. And this time, the whole town looked up.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c12" aria-pressed="false" aria-label="Show or hide the boss of Chapter 12" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c12.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c12" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Heavenly Tribulation — Ninefold Thunder Formation</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<div style="flex: none; width: 288px; height: 162px; display: flex; align-items: center; justify-content: center; border: 2px dashed #8A6A1E; background-color: #1A1412"><img src="/assets/orn/lotus-medallion-gold.svg" alt="" width="64" height="64" loading="lazy"></div>
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">EPILOGUE</span>
+<h4 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">I Decide Who I Am</h4>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Many years later, in a teahouse, an old man tapped his clapper and closed the book.”</p>
+</div>
+</li>
+</ol>
+</section>
+</div>
+<div class="part" data-part-block="2" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800"><span>Part 2</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">PART 2</span></h2>
+<p style="margin: 0; color: #C4B5A2">Chapters 13 to 20.</p>
+</div>
+<ol style="position: relative; margin: 0; padding: 0; list-style: none">
+<li aria-hidden="true" style="position: absolute; left: 11px; top: 0; bottom: 0; width: 2px; background-color: #8A6A1E"></li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c13.webp" alt="A lotus glows on a pond beside a round moon gate" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.13</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Lotus Reborn</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“The old man has not closed the book yet. Half the story remains — the half that begins with a lotus.”</p>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c14.webp" alt="A caped figure on a cliff looks toward a mountain gate" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.14</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Jade Void Gate</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“To keep a soul, you must ask at the highest place of all.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c14" aria-pressed="false" aria-label="Show or hide the boss of Chapter 14" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c14.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c14" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: The Clay Imp Chief</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c15.webp" alt="A training yard with a wooden dummy under maple trees" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.15</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Ram Clan Village</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Some demon villages only want to live in peace.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c15" aria-pressed="false" aria-label="Show or hide the boss of Chapter 15" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c15.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c15" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Elder Ram</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c16.webp" alt="A mountain cave glowing with fire" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.16</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Lady Stone</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“The medicine that keeps a lotus body whole lies in the cave of someone made of stone.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c16" aria-pressed="false" aria-label="Show or hide the boss of Chapter 16" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c16.webp" alt="" width="280" height="190" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c16" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: Lady Stone</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c17.webp" alt="An armoured general overlooks a chained fortress wall" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.17</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">The Dragons Trapped</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“The night Chentang Pass burned, some of those watching were not dragons.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c17" aria-pressed="false" aria-label="Show or hide the boss of Chapter 17" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c17.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c17" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: The Fox Disciple</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c18.webp" alt="A smith hammers at a blazing furnace" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.18</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Inside the Cauldron of Ten Thousand Demons</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“There is no day or night inside the cauldron. Only fire, and those who refuse to go out.”</p>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c19.webp" alt="A cracked bronze cauldron with armoured figures behind it" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.19</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Breaking the Cauldron</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“Fire and ice, dragons and people. This time no one stands alone.”</p>
+</div>
+<div style="flex: none; width: 284px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="bt sil" data-boss="c19" aria-pressed="false" aria-label="Show or hide the boss of Chapter 19" style="display: block; width: 284px; height: 194px; padding: 0; border: 2px solid #8A6A1E; background-color: #FBE7D4; cursor: pointer; overflow: hidden">
+<img class="px bimg" src="/assets/boss/boss-c19.webp" alt="" width="140" height="95" loading="lazy" style="display: block; width: 280px; height: 190px">
+</button>
+<span class="bcap sil" data-boss-cap="c19" style="font-size: 14px; color: #C4B5A2"><span class="bname">Boss: True Lord Xuanji</span><span class="bhint">Boss hidden. Tap to reveal.</span></span>
+</div>
+</li>
+<li class="rv t-ch" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; padding: 18px 0 18px 44px">
+<span class="node" aria-hidden="true" style="position: absolute; left: 6px; top: 30px; width: 12px; height: 12px; background-color: #E8B23A; transform: rotate(45deg)"></span>
+<img src="/assets/img/ch-c20.webp" alt="A seaside pavilion under a pine, with a red sun on the horizon" width="416" height="234" loading="lazy" style="display: block; flex: none; width: 288px; height: 162px; object-fit: cover; border: 2px solid #E8B23A">
+<div class="t-ch-txt" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A">CH.20</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">After the Sea of Fire</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">“After the sea of fire comes a very ordinary morning. And that is the most precious thing.”</p>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</section>
+<section aria-label="Download" style="background-color: #120E0C; border-top: 2px solid #E8B23A; padding: 56px 24px; color: #F3E6CC">
+<div class="rv" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; align-items: center; gap: 20px">
+<img src="/assets/orn/lotus-medallion-gold.svg" alt="" width="64" height="64" loading="lazy" style="display: block; flex: none; width: 56px; height: 56px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Decide your own fate.</h2>
+<p style="margin: 0; color: #C4B5A2">On iOS and Android. No account, no connection needed.</p>
+</div>
+</div>
+<div style="flex: 1 1 380px; max-width: 520px; display: flex; flex-wrap: wrap; gap: 12px">
+<StoreBadge store="appStore" />
+<StoreBadge store="googlePlay" />
+</div>
+</div>
+</section>
+</main>
+<script>
+  // Part filter, per-boss reveal and the "show all bosses" spoiler switch.
+  const q = <T extends Element>(sel: string) => Array.from(document.querySelectorAll<T & HTMLElement>(sel));
+  const chips = q<HTMLButtonElement>('[data-part]');
+  const blocks = q<HTMLElement>('[data-part-block]');
+  const bosses = q<HTMLButtonElement>('[data-boss]');
+  const sw = document.querySelector<HTMLButtonElement>('[data-spoilers]');
+  const shown = new Set<string>();
+  let all = false;
+
+  function setPart(part: string) {
+    chips.forEach((c) => {
+      const on = c.dataset.part === part;
+      c.classList.toggle('on', on);
+      c.setAttribute('aria-pressed', String(on));
+    });
+    blocks.forEach((b) => b.classList.toggle('hide', part !== 'all' && b.dataset.partBlock !== part));
+  }
+  function paint() {
+    sw?.classList.toggle('on', all);
+    sw?.setAttribute('aria-checked', String(all));
+    bosses.forEach((b) => {
+      const id = b.dataset.boss!;
+      const on = all || shown.has(id);
+      b.classList.toggle('sil', !on);
+      b.setAttribute('aria-pressed', String(on));
+      document.querySelector(`[data-boss-cap="${id}"]`)?.classList.toggle('sil', !on);
+    });
+  }
+  chips.forEach((c) => c.addEventListener('click', () => setPart(c.dataset.part!)));
+  bosses.forEach((b) => b.addEventListener('click', () => {
+    const id = b.dataset.boss!;
+    if (all) { all = false; bosses.forEach((x) => shown.add(x.dataset.boss!)); }
+    shown.has(id) ? shown.delete(id) : shown.add(id);
+    paint();
+  }));
+  sw?.addEventListener('click', () => { all = !all; shown.clear(); paint(); });
+</script>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+.bt .bimg{transition:filter .35s ease,scale .35s ease}
+.bt.sil .bimg{filter:brightness(0)}
+.bt:hover{border-color:#E8B23A}
+.bt:hover .bimg{scale:1.06}
+@keyframes nodeGlow{
+0%,100%{box-shadow:0 0 0 0 rgba(232,178,58,.55)}
+50%{box-shadow:0 0 0 7px rgba(232,178,58,0)}
+}
+.node{animation:nodeGlow 2.8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+.node{animation:none}
+.bt:hover .bimg{scale:1}
+}
+.bcap .bhint{display:none}
+.bcap.sil .bhint{display:inline}
+.bcap.sil .bname{display:none}
+.hide{display:none !important}
+.chip{background-color:#241B17;color:#F3E6CC;border:2px solid #4A382E}
+.chip:hover{border-color:#E8B23A}
+.chip.on{background-color:#E8B23A;color:#1A1412;border-color:#E8B23A}
+.sw .track{position:relative;flex:none;width:52px;height:30px;border-radius:15px;background-color:#31251F;border:1px solid #8C7B6E}
+.sw .knob{position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background-color:#C4B5A2;transition:left .18s ease}
+.sw.on .track{background-color:#C8231E;border-color:#E8B23A}
+.sw.on .knob{left:25px;background-color:#FFF8EA}
+</style>

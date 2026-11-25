@@ -1,0 +1,71 @@
+---
+import { SITE, SITE_URL, LANGUAGES, abs } from '../config';
+
+export interface Crumb { name: string; path: string }
+export interface Props {
+  /** Full <title>. Pages pass the complete string; keep it under ~60 characters. */
+  title: string;
+  /** Meta description, ~120-160 characters. */
+  description: string;
+  /** Social image path (1200x630). */
+  image?: string;
+  imageAlt?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  /** Breadcrumb trail after Home; emitted as BreadcrumbList. */
+  breadcrumbs?: Crumb[];
+  /** Extra schema.org nodes for this page. */
+  jsonld?: Record<string, unknown>[];
+  publishedTime?: Date;
+  modifiedTime?: Date;
+}
+
+const p = Astro.props;
+// NOINDEX=1 at build time (staging deploys) keeps every page out of search engines.
+const noindex = p.noindex || process.env.NOINDEX === '1';
+const path = Astro.url.pathname.replace(/^\/(vi|zh|ko|es|ru)(?=\/)/, '');
+const canonical = abs(path);
+const image = abs(p.image ?? SITE.ogImage);
+const imageAlt = p.imageAlt ?? 'Na Tra rides his fire wheels over the sea toward a cliffside city at sunset';
+const ready = LANGUAGES.filter((l) => l.ready);
+const alt = (code: string) => abs(code === 'en' ? path : `/${code}${path}`);
+
+const graph: Record<string, unknown>[] = [...(p.jsonld ?? [])];
+if (p.breadcrumbs?.length) {
+  const trail = [{ name: 'Home', path: '/' }, ...p.breadcrumbs];
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.path) })),
+  });
+}
+const ld = graph.length ? JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c') : '';
+---
+<title>{p.title}</title>
+<meta name="description" content={p.description}>
+<link rel="canonical" href={canonical}>
+<meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}>
+{!noindex && ready.length > 1 && ready.map((l) => <link rel="alternate" hreflang={l.code} href={alt(l.code)}>)}
+{!noindex && ready.length > 1 && <link rel="alternate" hreflang="x-default" href={alt('en')}>}
+
+<meta property="og:site_name" content={SITE.name}>
+<meta property="og:type" content={p.type ?? 'website'}>
+<meta property="og:title" content={p.title}>
+<meta property="og:description" content={p.description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={image}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content={imageAlt}>
+<meta property="og:locale" content={SITE.locale}>
+{p.publishedTime && <meta property="article:published_time" content={p.publishedTime.toISOString()}>}
+{p.modifiedTime && <meta property="article:modified_time" content={p.modifiedTime.toISOString()}>}
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={p.title}>
+<meta name="twitter:description" content={p.description}>
+<meta name="twitter:image" content={image}>
+<meta name="twitter:image:alt" content={imageAlt}>
+{SITE.twitter && <meta name="twitter:site" content={`@${SITE.twitter}`}>}
+
+<link rel="alternate" type="application/rss+xml" title={`${SITE.name} — News`} href={`${SITE_URL}/rss.xml`}>
+{ld && <script type="application/ld+json" set:html={ld} />}

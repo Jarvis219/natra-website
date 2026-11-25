@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+const meta = { title: 'Page Not Found — Na Tra: Defy Fate', description: 'The page you were looking for is not here.', noindex: true };
+---
+<Base {...meta}>
+<main id="main" style="flex: none">
+<section class="tex-ink drift" style="position: relative; overflow: hidden; min-height: 640px; padding: 72px 24px 88px; display: flex; align-items: center">
+<div aria-hidden="true">
+<span class="spark" style="left: 56%; background-color: #F0553A; animation-delay: -1s; animation-duration: 8s"></span>
+<span class="spark" style="left: 64%; background-color: #E8B23A; animation-delay: -3.5s; animation-duration: 10s"></span>
+<span class="spark" style="left: 72%; background-color: #F0553A; animation-delay: -6s; animation-duration: 7s"></span>
+<span class="spark" style="left: 80%; background-color: #E8B23A; animation-delay: -2s; animation-duration: 9s"></span>
+<span class="spark" style="left: 88%; background-color: #F0553A; animation-delay: -4.5s; animation-duration: 8s"></span>
+<span class="spark" style="left: 95%; background-color: #E8B23A; animation-delay: -7s; animation-duration: 11s"></span>
+</div>
+<div style="position: relative; max-width: 1040px; width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 32px 64px">
+<div style="flex: none; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<div class="bob"><img class="px" src="/assets/spr/spr-natra-fly-hover.webp" alt="Pixel-art Na Tra hovering on his fire wheels" width="163" height="194" style="display: block; width: 326px; height: 388px"></div>
+</div>
+<div class="enter" style="flex: 1 1 380px; min-width: 0; max-width: 520px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<div style="display: flex; align-items: center; gap: 16px">
+<img class="stamp" src="/assets/orn/seal-red.svg" alt="" width="72" height="72" style="display: block; width: 56px; height: 56px">
+<span class="flick" style="font-family: 'Silkscreen', monospace; font-size: clamp(56px, 8vw, 96px); line-height: 1; color: #E8B23A">404</span>
+</div>
+<h1 style="margin: 0; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.1; font-weight: 800; text-wrap: balance">This path is sealed by the heavens.</h1>
+<img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+<p style="margin: 0; font-size: 19px; color: #C4B5A2">The page you were looking for is not here.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 16px; margin-top: 8px">
+<a class="btn btn-primary" href="/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; box-shadow: 0 4px 0 #7A1512; border-radius: 3px; font-weight: 700; text-decoration: none"><span>Back to home</span></a>
+<a class="btn btn-ghost" href="/support/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; background-color: transparent; color: #F3E6CC; border: 2px solid #E8B23A; border-radius: 3px; font-weight: 700; text-decoration: none"><span>Help &amp; Support</span></a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+@keyframes stamp{
+from{opacity:0;scale:1.9;rotate:-14deg}
+to{opacity:1;scale:1;rotate:0deg}
+}
+@keyframes flick{
+0%,100%{opacity:1}
+46%{opacity:.82}
+50%{opacity:.96}
+54%{opacity:.76}
+58%{opacity:1}
+}
+.stamp{animation:stamp .5s .35s cubic-bezier(.3,1.5,.5,1) both}
+.flick{animation:flick 3.2s linear infinite}
+.bob{animation:bob 1.8s steps(4,end) infinite alternate}
+@keyframes bob{
+from{transform:translateY(0)}
+to{transform:translateY(-12px)}
+}
+@media (prefers-reduced-motion:reduce){
+.bob,.stamp,.flick{animation:none}
+}
+</style>

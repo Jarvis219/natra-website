@@ -1,0 +1,320 @@
+---
+import StoreBadge from '../components/StoreBadge.astro';
+import Base from '../layouts/Base.astro';
+import { webPage } from '../lib/schema';
+const meta0 = { title: 'How to Play: Controls, Combos & Tips — Na Tra: Defy Fate', description: 'How to play Na Tra: Defy Fate: touch and keyboard controls, combos, flying on the fire wheels, the 6 skills, Demon Form, Cultivation and boss tips.' };
+const meta = { ...meta0, active: 'guide', breadcrumbs: [{ name: 'Guide', path: '/guide/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/guide/')], image: '/og/guide.jpg' };
+---
+<Base {...meta}>
+<main id="main" style="flex: none">
+<section class="tex-ink drift" style="position: relative; overflow: hidden; padding: 40px 24px 48px; border-bottom: 1px solid #4A382E">
+<div aria-hidden="true">
+<span class="spark" style="left: 56%; background-color: #F0553A; animation-delay: -1s; animation-duration: 8s"></span>
+<span class="spark" style="left: 64%; background-color: #E8B23A; animation-delay: -3.5s; animation-duration: 10s"></span>
+<span class="spark" style="left: 72%; background-color: #F0553A; animation-delay: -6s; animation-duration: 7s"></span>
+<span class="spark" style="left: 80%; background-color: #E8B23A; animation-delay: -2s; animation-duration: 9s"></span>
+<span class="spark" style="left: 88%; background-color: #F0553A; animation-delay: -4.5s; animation-duration: 8s"></span>
+<span class="spark" style="left: 95%; background-color: #E8B23A; animation-delay: -7s; animation-duration: 11s"></span>
+</div>
+<div class="enter" style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><span aria-current="page" style="color: #C4B5A2">Guide</span></nav>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 820px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">BEGINNER'S GUIDE</span>
+<h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">How to Play Na Tra: Defy Fate</h1>
+<img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+<p style="margin: 6px 0 0; font-size: 19px; color: #C4B5A2">Controls, combos, flight and upgrades, taken from the in-game Guide. You can open that Guide at any time from the pause menu.</p>
+</div>
+
+</div>
+</section>
+<section style="padding: 56px 24px 88px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px 56px">
+<aside class="toc-wide" style="flex: 0 0 240px">
+<nav aria-label="On this page" style="display: flex; flex-direction: column; gap: 10px; padding: 20px 20px 16px; background-color: #241B17; border: 1px solid #4A382E">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">ON THIS PAGE</span>
+<ol style="margin: 0; padding: 0; list-style: none">
+<li><a class="toclink" href="#touch" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Touch controls</a></li>
+<li><a class="toclink" href="#keys" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Keyboard controls</a></li>
+<li><a class="toclink" href="#combos" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Combos</a></li>
+<li><a class="toclink" href="#flight" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Flying with the fire wheels</a></li>
+<li><a class="toclink" href="#skills" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">The 6 skills and their 5 levels</a></li>
+<li><a class="toclink" href="#demon" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Demon Form</a></li>
+<li><a class="toclink" href="#training" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Spirit jade and Cultivation</a></li>
+<li><a class="toclink" href="#bosses" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Boss tips</a></li>
+</ol>
+</nav>
+</aside>
+<details class="toc-narrow" style="flex: 1 1 100%; background-color: #241B17; border: 1px solid #4A382E">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 52px; padding: 0 16px; font-weight: 700"><span>On this page</span><svg class="chev" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="flex: none; fill: none; stroke: #E8B23A; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<ol style="margin: 0; padding: 0 16px 12px; list-style: none">
+<li><a class="toclink" href="#touch" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Touch controls</a></li>
+<li><a class="toclink" href="#keys" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Keyboard controls</a></li>
+<li><a class="toclink" href="#combos" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Combos</a></li>
+<li><a class="toclink" href="#flight" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Flying with the fire wheels</a></li>
+<li><a class="toclink" href="#skills" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">The 6 skills and their 5 levels</a></li>
+<li><a class="toclink" href="#demon" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Demon Form</a></li>
+<li><a class="toclink" href="#training" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Spirit jade and Cultivation</a></li>
+<li><a class="toclink" href="#bosses" style="display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 600">Boss tips</a></li>
+</ol>
+</details>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 72px">
+<section id="touch" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Touch controls</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<p style="margin: 0">The touch HUD is built around lotus medallions: a stick on the left and your moves in an arc on the right.</p>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="position: relative; border: 10px solid #0E0A09; border-radius: 26px; outline: 2px solid #4A382E; overflow: hidden; background-color: #0E0A09">
+<img src="/assets/img/ui-en-hud-touch.webp" alt="The touch HUD during a boss fight: a lotus stick bottom left, an arc of skill buttons bottom right, lives and bars top left" width="1920" height="1080" style="display: block; width: 100%; height: auto">
+<span class="pin" aria-hidden="true" style="left: 5.7%; top: 71.3%">1</span>
+<span class="pin" aria-hidden="true" style="left: 97.0%; top: 77.6%">2</span>
+<span class="pin" aria-hidden="true" style="left: 87.2%; top: 79.6%">3</span>
+<span class="pin" aria-hidden="true" style="left: 71.4%; top: 64.8%">4</span>
+<span class="pin" aria-hidden="true" style="left: 75.0%; top: 40.7%">5</span>
+<span class="pin" aria-hidden="true" style="left: 27.1%; top: 5.6%">6</span>
+<span class="pin" aria-hidden="true" style="left: 92.2%; top: 5.7%">7</span>
+</div>
+<figcaption style="font-size: 14px; color: #C4B5A2">The touch HUD, captured from the English build.</figcaption>
+</figure>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 12px 32px">
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">1</span><span><strong>Left stick.</strong> <span style="color: #C4B5A2">Run. In flight, steer in any direction.</span></span></li>
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">2</span><span><strong>Basic attack.</strong> <span style="color: #C4B5A2">The big button, bottom right.</span></span></li>
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">3</span><span><strong>Dash, Parry, Jump.</strong> <span style="color: #C4B5A2">The three buttons beside it.</span></span></li>
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">4</span><span><strong>Outer arc.</strong> <span style="color: #C4B5A2">Qiankun Ring, Heavy strike, Huntian Sash, Fire-Tipped Spear, Demon Form and the Wind Fire Wheels.</span></span></li>
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">5</span><span><strong>Use.</strong> <span style="color: #C4B5A2">Appears next to people or things you can interact with.</span></span></li>
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">6</span><span><strong>Lotuses, health and flame bar.</strong> <span style="color: #C4B5A2">Lotuses are lives. The flame bar under health is energy.</span></span></li>
+<li style="display: flex; align-items: flex-start; gap: 12px"><span aria-hidden="true" style="flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2px solid #E8B23A; color: #E8B23A; display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 12px">7</span><span><strong>Pause.</strong> <span style="color: #C4B5A2">Opens Training, Journal, Guide, Map and Settings.</span></span></li>
+</ol>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">A dim button with a padlock is not unlocked yet. A shadow sweeping round a button means it is cooling down. Touch controls can be switched in Settings ▸ Gameplay.</p>
+</section>
+<section id="keys" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Keyboard controls</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<p style="margin: 0">Every move also has a key.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 48px">
+<table style="flex: 1 1 320px; border-collapse: collapse; align-self: flex-start">
+<caption style="text-align: left; padding-bottom: 8px; font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">MOVEMENT AND BASICS</caption>
+<thead><tr><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Key</th><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Action</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">A D / ← →</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Move</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">↑ ↓</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Fly up / down</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">Space / K</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Jump</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">J</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Basic attack</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">L / Shift</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Dash</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">I</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Parry</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">F</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Interact</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">Esc</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Pause</td></tr>
+</tbody>
+</table>
+<table style="flex: 1 1 320px; border-collapse: collapse; align-self: flex-start">
+<caption style="text-align: left; padding-bottom: 8px; font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">SKILLS</caption>
+<thead><tr><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Key</th><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Action</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">Q</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Qiankun Ring</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">W</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Heavy strike</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">E</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Huntian Sash</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">R</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Fire-Tipped Spear</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">T</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Demon Form</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 12px 14px 12px 0; vertical-align: top; width: 150px"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">G</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top">Wind Fire Wheels</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="combos" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Combos</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<li class="card-hover" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-attack.png" alt="Na Tra sweeps his spear through a small demon on a harbour pier" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">STEP 1</span>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Chain basic attacks</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Tap attack to string hits together, on the ground or in the air. The last hit of the string is the finisher.</p>
+</div>
+</li>
+<li class="card-hover" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-sash.png" alt="Na Tra's red sash wraps around a fish demon" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">STEP 2</span>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Bind, then pull</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Lash out with the Huntian Sash to bind an enemy for a moment. Press again while it is bound to pull it in.</p>
+</div>
+</li>
+<li class="card-hover" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-heavy.png" alt="Na Tra slams his spear down, breaking a soldier's shield" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">STEP 3</span>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Break the guard</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Shielded foes block basic attacks. Use a heavy strike, or down + attack, to break their guard.</p>
+</div>
+</li>
+<li class="card-hover" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/guide-parry.png" alt="Na Tra's spear clashes with a swordsman's blade in a burst of sparks" width="384" height="216" loading="lazy" style="display: block; width: 100%; height: auto">
+<div style="padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">STEP 4</span>
+<h3 style="margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800">Parry to refill</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Parry at the right moment. Landed hits and parries fill the flame bar under your health.</p>
+</div>
+</li>
+</ol>
+</section>
+<section id="flight" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Flying with the fire wheels</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 36px">
+<div style="flex: 0 1 384px; min-width: 0"><img src="/assets/img/guide-wheels.png" alt="Na Tra skims over the sea on two flaming wheels, spear levelled" width="384" height="216" loading="lazy" style="display: block; width: 100%; max-width: 384px; height: auto; border: 1px solid #4A382E"></div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">1</span><span style="padding-top: 3px">Press G, or tap the wheel button on the outer arc, to take off.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">2</span><span style="padding-top: 3px">Steer with the left stick, or ↑ ↓ on a keyboard.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">3</span><span style="padding-top: 3px">Keep attacking while you fly.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">4</span><span style="padding-top: 3px">Watch the flame bar. It powers flight.</span></li>
+</ol>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">The wheels unlock as the story goes on. Until then the button is dim, with a padlock.</p>
+</div>
+</div>
+</section>
+<section id="skills" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">The 6 skills and their 5 levels</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<p style="margin: 0">Six moves can be trained from level 0 to level 5 under Training ▸ Moves. Each level costs spirit jade and coins.</p>
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 640px; border-collapse: collapse">
+<thead><tr><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Skill</th><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Key</th><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Each level adds</th><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">At level 3</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700; white-space: nowrap">Basic attack</th><td style="padding: 12px 14px 12px 0; vertical-align: top"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">J</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+8% damage, +8% reach</td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">The finisher leaves a fire trail</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700; white-space: nowrap">Heavy strike</th><td style="padding: 12px 14px 12px 0; vertical-align: top"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">W</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+10% damage, +10% shockwave</td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">Breaks guards 50% faster</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700; white-space: nowrap">Qiankun Ring</th><td style="padding: 12px 14px 12px 0; vertical-align: top"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">Q</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+10% damage, a bigger ring that flies further</td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">The ring bounces to a second enemy</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700; white-space: nowrap">Huntian Sash</th><td style="padding: 12px 14px 12px 0; vertical-align: top"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">E</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+10% damage, a longer sash</td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">Binds twice as long</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700; white-space: nowrap">Fire palm</th><td style="padding: 12px 14px 12px 0; vertical-align: top"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">R</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+10% damage, a bigger fireball</td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">Explodes on impact</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700; white-space: nowrap">Demon Form</th><td style="padding: 12px 14px 12px 0; vertical-align: top"><kbd style="display: inline-block; min-width: 44px; padding: 4px 10px; text-align: center; background-color: #241B17; border: 2px solid #8C7B6E; border-bottom-width: 4px; border-radius: 4px; font-weight: 700; font-size: 15px; white-space: nowrap">T</kbd></td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+6% damage in Demon Fire; immune to control</td><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">Lasts 2 seconds longer</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">In the Guide and on the HUD, the R skill is listed as Fire-Tipped Spear. In Training it is called Fire palm.</p>
+</section>
+<section id="demon" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Demon Form</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 36px">
+<div style="flex: 0 1 384px; min-width: 0"><img src="/assets/img/guide-ma-hoa.png" alt="Na Tra, skin darkened and hair ablaze, stands in a ring of demon fire" width="384" height="216" loading="lazy" style="display: block; width: 100%; max-width: 384px; height: auto; border: 1px solid #4A382E"></div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0">With a full flame bar, Na Tra becomes the Demon Orb for a while. Every blow hits harder and trails demon fire.</p>
+<dl style="margin: 0; border-bottom: 1px solid #4A382E">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Key</dt><dd style="margin: 0; font-weight: 700; text-align: right">T</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Needs</dt><dd style="margin: 0; font-weight: 700; text-align: right">A full flame bar</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Lasts</dt><dd style="margin: 0; font-weight: 700; text-align: right">8 seconds</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Damage</dt><dd style="margin: 0; font-weight: 700; text-align: right">×1.5</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Cooldown</dt><dd style="margin: 0; font-weight: 700; text-align: right">12 seconds</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid #4A382E"><dt style="color: #C4B5A2">Unlocks</dt><dd style="margin: 0; font-weight: 700; text-align: right">After Chapter 9</dd></div>
+</dl>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">These are the starting numbers. Training raises them.</p>
+</div>
+</div>
+</section>
+<section id="training" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Spirit jade and Cultivation</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<p style="margin: 0">Spirit jade and coins buy upgrades in Training, which you open from the pause menu. Training has two tabs: Body and Moves.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 36px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<table style="width: 100%; border-collapse: collapse; border-bottom: 1px solid #4A382E">
+<thead><tr><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Body stat</th><th scope="col" style="padding: 10px 14px 10px 0; text-align: left; font-weight: 600; font-size: 14px; color: #C4B5A2">Each level adds</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700">Vitality</th><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+2 max health</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700">Power</th><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+12% damage on every attack</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700">Fortitude</th><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">−6% damage taken</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700">Mastery</th><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">−10% cooldown on Q, E and R</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 12px 14px 12px 0; vertical-align: top; text-align: left; font-weight: 700">Spirit</th><td style="padding: 12px 14px 12px 0; vertical-align: top; color: #C4B5A2">+15% energy gained</td></tr>
+</tbody>
+</table>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Five levels each, 25 in total. The panel on the left shows your realm, which starts at Mortal Body, and your total level.</p>
+</div>
+<figure style="margin: 0; flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<img src="/assets/img/ui-en-training.webp" alt="Training screen: Na Tra on a lotus pedestal beside five upgradable stats" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: auto; border: 1px solid #4A382E">
+<figcaption style="font-size: 14px; color: #C4B5A2">Training ▸ Body, from the English build.</figcaption>
+</figure>
+</div>
+</section>
+<section id="bosses" class="gsec rv" style="display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Boss tips</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 140px; height: 12px; margin-top: -8px">
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px">
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">1</span><span style="padding-top: 3px">Light the shrine lamp before the arena. Lose all your health and you lose a lotus and return to the last lamp you lit.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">2</span><span style="padding-top: 3px">Shielded bosses shrug off basic attacks. Open them with a heavy strike or down + attack.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">3</span><span style="padding-top: 3px">Land hits and parries to fill the flame bar, then spend it on Demon Form once you have it.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">4</span><span style="padding-top: 3px">The stronger a skill, the longer its cooldown. Raise Mastery in Training to shorten Q, E and R.</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px"><span aria-hidden="true" style="flex: none; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; background-color: #C8231E; color: #FFF8EA; font-family: 'Silkscreen', monospace; font-size: 13px">5</span><span style="padding-top: 3px">Every boss has a second phase. Do not spend everything on the first.</span></li>
+</ol>
+</section>
+</div>
+</div>
+</section>
+<section aria-label="Download" style="background-color: #120E0C; border-top: 2px solid #E8B23A; padding: 56px 24px; color: #F3E6CC">
+<div class="rv" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; align-items: center; gap: 20px">
+<img src="/assets/orn/lotus-medallion-gold.svg" alt="" width="64" height="64" loading="lazy" style="display: block; flex: none; width: 56px; height: 56px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Decide your own fate.</h2>
+<p style="margin: 0; color: #C4B5A2">On iOS and Android. No account, no connection needed.</p>
+</div>
+</div>
+<div style="flex: 1 1 380px; max-width: 520px; display: flex; flex-wrap: wrap; gap: 12px">
+<StoreBadge store="appStore" />
+<StoreBadge store="googlePlay" />
+</div>
+</div>
+</section>
+</main>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+.toc-wide{display:block;position:sticky;top:100px}
+.toc-narrow{display:none}
+@media (max-width:1000px){
+.toc-wide{display:none}
+.toc-narrow{display:block}
+}
+.toclink{color:#C4B5A2;text-decoration:none}
+.toclink:hover{color:#E8B23A}
+.gsec{scroll-margin-top:100px}
+.pin{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background-color:#1A1412;color:#E8B23A;border:2px solid #E8B23A;display:flex;align-items:center;justify-content:center;font-family:'Silkscreen',monospace;font-size:13px;line-height:1}
+.pin::after{content:"";position:absolute;left:-2px;top:-2px;right:-2px;bottom:-2px;border-radius:50%;border:2px solid #E8B23A;animation:ping 2.6s ease-out infinite}
+.pin:nth-of-type(2n)::after{animation-delay:.6s}
+.pin:nth-of-type(3n)::after{animation-delay:1.2s}
+@keyframes ping{
+0%{transform:scale(1);opacity:.8}
+80%,100%{transform:scale(1.9);opacity:0}
+}
+@media (max-width:700px){
+.pin{width:20px;height:20px;font-size:10px;border-width:1px}
+}
+@media (prefers-reduced-motion:reduce){
+.pin::after{animation:none;opacity:0}
+}
+</style>

@@ -1,0 +1,126 @@
+---
+import StoreBadge from '../components/StoreBadge.astro';
+import Base from '../layouts/Base.astro';
+import { webPage } from '../lib/schema';
+const meta0 = { title: 'Story: The Nezha Legend Retold — Na Tra: Defy Fate', description: 'The story of Na Tra: Defy Fate: two swapped pearls, a child the whole town fears, a friend from the dragon clan and the Heavenly Tribulation. Spoiler-free.' };
+const meta = { ...meta0, active: 'story', breadcrumbs: [{ name: 'Story', path: '/story/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/story/')], image: '/og/story.jpg' };
+---
+<Base {...meta}>
+<main id="main" class="paper tex-paper" style="flex: none">
+<section class="tex-paper" style="position: relative; overflow: hidden; padding: 40px 24px 48px">
+
+<div class="enter" style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Story</span></nav>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 820px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #8A5A00">STORY &amp; WORLD</span>
+<h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800; color: #1A1412">The Story of Na Tra: Defy Fate</h1>
+<img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+<p style="margin: 6px 0 0; font-size: 19px; color: #6B5E55">Two pearls, one feared child, and a friendship stronger than fate.</p>
+</div>
+<div style="max-width: 720px; padding: 16px 20px; background-color: #FBF3E0; border: 1px solid #8A5A00; display: flex; align-items: center; gap: 16px">
+<img src="/assets/orn/seal-red.svg" alt="" width="72" height="72" style="display: block; flex: none; width: 40px; height: 40px">
+<p style="margin: 0"><strong>Spoiler-free.</strong> This page sets the scene and stops before the endings. Bosses and late chapters stay in the game.</p>
+</div>
+</div>
+</section>
+<article style="padding: 24px 24px 72px">
+<section class="rv" style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 800; color: #1A1412">The swapped pearls</h2>
+<blockquote style="margin: 6px 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: clamp(20px, 2vw, 24px); line-height: 1.4; font-weight: 700; font-style: italic; color: #1A1412">“Long ago, two pearls fell from the sky: one carried spirit, the other carried demon fire. They say fate was sealed from that day…”</p>
+<footer style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #8A5A00">PROLOGUE</footer>
+</blockquote>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">The Spirit Pearl and the Demon Orb were swapped. The child born at Chentang Pass carries the Demon Orb.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">That is where the game begins.</p>
+</section>
+<figure class="rv" style="max-width: 960px; margin: 56px auto; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/paint-pearls.webp" alt="Ink-wash painting: a blue pearl and a red pearl fall burning through storm clouds over misty mountains" width="960" height="540" loading="lazy" style="display: block; width: 100%; height: auto; border: 2px solid #8A5A00; background-color: #FBE7D4">
+<figcaption style="font-size: 14px; color: #6B5E55; text-align: center">The two pearls fall. Opening painting from the game.</figcaption>
+</figure>
+<section class="rv" style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 800; color: #1A1412">A child the town fears</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">He grows up under the fearful eyes of the whole town. When something goes wrong at Chentang Pass, people look toward the Li manor first.</p>
+<blockquote style="margin: 6px 0; padding: 0; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: clamp(20px, 2vw, 24px); line-height: 1.4; font-weight: 700; font-style: italic; color: #1A1412">“Then the sea began to swallow people. And the whole town looked toward the Li manor again.”</p>
+<footer style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #8A5A00">THE OLD STORYTELLER · CHAPTER 3</footer>
+</blockquote>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">So he takes his spear down to the harbour himself. Sea demons are troubling the boats, and someone has to drive them off so the fishers dare to sail again.</p>
+</section>
+<figure class="rv" style="max-width: 960px; margin: 56px auto; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/paint-feared.webp" alt="Ink-wash painting: seen from behind, a child with a long red sash faces townsfolk who shrink back in fear" width="960" height="540" loading="lazy" style="display: block; width: 100%; height: auto; border: 2px solid #8A5A00; background-color: #FBE7D4">
+<figcaption style="font-size: 14px; color: #6B5E55; text-align: center">A boy everyone has already judged. Opening painting from the game.</figcaption>
+</figure>
+<section class="rv" style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 800; color: #1A1412">A friend from the dragon clan</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">Ao Bing is a prince of the dragon clan who fights with twin ice maces. Fire and ice should not get along.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">They become friends anyway, and rivals, and in battle the two can strike as one.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">Their friendship is the heart of the story: whether it can outlast what each of them was born to be.</p>
+</section>
+<figure class="rv" style="max-width: 960px; margin: 56px auto; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/paint-friends.webp" alt="Ink-wash painting: Na Tra and a white-robed boy with dragon horns laugh and kick a shuttlecock on a beach at sunset" width="960" height="540" loading="lazy" style="display: block; width: 100%; height: auto; border: 2px solid #8A5A00; background-color: #FBE7D4">
+<figcaption style="font-size: 14px; color: #6B5E55; text-align: center">Shuttlecock at sunset. Chapter 7 painting.</figcaption>
+</figure>
+<section class="rv" style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 38px); line-height: 1.15; font-weight: 800; color: #1A1412">The heavenly tribulation</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">Demons first, then the dragon clan, and at last the heavens themselves. The Heavenly Tribulation comes for the child who carries the Demon Orb.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7">What he does when it arrives is yours to play.</p>
+</section>
+<figure class="rv" style="max-width: 960px; margin: 56px auto; display: flex; flex-direction: column; gap: 10px">
+<img src="/assets/img/paint-tribulation.webp" alt="Ink-wash painting: two boys, one wreathed in red fire and one in pale blue ice, raise their hands together against a sky torn by lightning" width="960" height="540" loading="lazy" style="display: block; width: 100%; height: auto; border: 2px solid #8A5A00; background-color: #FBE7D4">
+<figcaption style="font-size: 14px; color: #6B5E55; text-align: center">Fire and ice under a broken sky. Chapter 12 painting.</figcaption>
+</figure>
+<div class="rv" style="max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; font-size: clamp(40px, 6vw, 84px); line-height: 1.05; font-weight: 800; font-style: italic; color: #C8231E; text-wrap: balance">“I decide who I am.”</p>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: min(360px, 70%); height: 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 20px; margin-top: 20px">
+<a class="btn btn-primary" href="/characters/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; box-shadow: 0 4px 0 #7A1512; border-radius: 3px; font-weight: 700; text-decoration: none"><span>Meet the characters</span></a>
+<a class="btn btn-ink" href="/chapters/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; background-color: transparent; color: #1A1412; border: 2px solid #1A1412; border-radius: 3px; font-weight: 700; text-decoration: none"><span>See the chapters</span></a>
+</div>
+</div>
+</article>
+<section aria-label="Download" style="background-color: #120E0C; border-top: 2px solid #E8B23A; padding: 56px 24px; color: #F3E6CC">
+<div class="rv" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; align-items: center; gap: 20px">
+<img src="/assets/orn/lotus-medallion-gold.svg" alt="" width="64" height="64" loading="lazy" style="display: block; flex: none; width: 56px; height: 56px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Decide your own fate.</h2>
+<p style="margin: 0; color: #C4B5A2">On iOS and Android. No account, no connection needed.</p>
+</div>
+</div>
+<div style="flex: 1 1 380px; max-width: 520px; display: flex; flex-wrap: wrap; gap: 12px">
+<StoreBadge store="appStore" />
+<StoreBadge store="googlePlay" />
+</div>
+</div>
+</section>
+</main>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+</style>

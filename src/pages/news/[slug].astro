@@ -1,0 +1,161 @@
+---
+import StoreBadge from '../../components/StoreBadge.astro';
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import CategoryTag from '../../components/CategoryTag.astro';
+import { render } from 'astro:content';
+import { posts, postUrl, fmtDate, readMinutes, type Post } from '../../lib/news';
+import { SITE, abs } from '../../config';
+import { ORG_ID, GAME_ID } from '../../lib/schema';
+
+export async function getStaticPaths() {
+  const all = await posts();
+  return all.map((post) => ({ params: { slug: post.id }, props: { post, all } }));
+}
+
+interface Props { post: Post; all: Post[] }
+const { post, all } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const mins = readMinutes(post.body);
+const url = abs(postUrl(post));
+const enc = encodeURIComponent(url);
+const related = all.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
+const meta = {
+  title: `${d.title} — ${SITE.name}`,
+  description: d.description,
+  image: d.cover,
+  imageAlt: d.coverAlt,
+  type: 'article' as const,
+  noindex: d.draft,
+  active: 'news',
+  publishedTime: d.date,
+  modifiedTime: d.updated,
+  breadcrumbs: [{ name: 'News', path: '/news/' }, { name: d.title, path: postUrl(post) }],
+  jsonld: [{
+    '@type': d.category === 'devlog' ? 'BlogPosting' : 'NewsArticle',
+    headline: d.title,
+    description: d.description,
+    image: [abs(d.cover)],
+    datePublished: d.date.toISOString(),
+    dateModified: (d.updated ?? d.date).toISOString(),
+    author: { '@type': 'Organization', name: d.author, url: abs('/') },
+    publisher: { '@id': ORG_ID },
+    mainEntityOfPage: url,
+    about: { '@id': GAME_ID },
+    inLanguage: SITE.lang,
+  }],
+};
+---
+<Base {...meta}>
+<main id="main" style="flex: none">
+<article>
+<header class="tex-ink drift" style="padding: 40px 24px 0">
+<div class="enter" style="max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><a href="/news/">News</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><span aria-current="page" style="color: #C4B5A2">{d.title}</span></nav>
+<div style="max-width: 760px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
+<CategoryTag category={d.category} />
+<h1 style="margin: 0; font-size: clamp(32px, 3.8vw, 52px); line-height: 1.1; font-weight: 800; text-wrap: balance">{d.title}</h1>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; color: #C4B5A2"><span>Published <time datetime={d.date.toISOString().slice(0, 10)}>{fmtDate(d.date)}</time></span>{d.updated && <span>Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{fmtDate(d.updated)}</time></span>}<span>By {d.author}</span><span>{mins} min read</span></p>
+</div>
+<img src={d.cover} alt={d.coverAlt} fetchpriority="high" width="1920" height="1080" style="display: block; width: 100%; height: auto; border: 2px solid #8A6A1E">
+</div>
+</header>
+<div style="padding: 48px 24px 72px">
+<div class="prose" style="max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px">
+<Content />
+<div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid #4A382E; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<span style="font-weight: 700; margin-right: 6px">Share</span>
+<button type="button" class="btn btn-ghost" data-copy={url} style="min-height: 44px; padding: 0 16px; background-color: transparent; color: #F3E6CC; border: 2px solid #4A382E; border-radius: 3px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Copy link</button>
+<a class="btn btn-ghost" href={`https://www.facebook.com/sharer/sharer.php?u=${enc}`} target="_blank" rel="noopener" style="min-height: 44px; padding: 0 16px; background-color: transparent; color: #F3E6CC; border: 2px solid #4A382E; border-radius: 3px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none">Facebook</a>
+<a class="btn btn-ghost" href={`https://x.com/intent/post?url=${enc}&text=${encodeURIComponent(d.title)}`} target="_blank" rel="noopener" style="min-height: 44px; padding: 0 16px; background-color: transparent; color: #F3E6CC; border: 2px solid #4A382E; border-radius: 3px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none">X</a>
+</div>
+</div>
+</div>
+</article>
+{related.length > 0 && (
+<section style="padding: 72px 24px; background-color: #241B17; border-top: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px">
+<div class="rv" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">KEEP READING</span>
+<h2 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">Related posts</h2>
+<img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<a class="go" href="/news/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700">
+<span>All news</span>
+<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="flex: none; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+{related.map((p) => <NewsCard post={p} />)}
+</div>
+</div>
+</section>
+)}
+<section aria-label="Download" style="background-color: #120E0C; border-top: 2px solid #E8B23A; padding: 56px 24px; color: #F3E6CC">
+<div class="rv" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; align-items: center; gap: 20px">
+<img src="/assets/orn/lotus-medallion-gold.svg" alt="" width="64" height="64" loading="lazy" style="display: block; flex: none; width: 56px; height: 56px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: clamp(26px, 2.8vw, 36px); line-height: 1.15; font-weight: 800">Decide your own fate.</h2>
+<p style="margin: 0; color: #C4B5A2">On iOS and Android. No account, no connection needed.</p>
+</div>
+</div>
+<div style="flex: 1 1 380px; max-width: 520px; display: flex; flex-wrap: wrap; gap: 12px">
+<StoreBadge store="appStore" />
+<StoreBadge store="googlePlay" />
+</div>
+</div>
+</section>
+</main>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy!); b.textContent = 'Link copied'; } catch { /* clipboard blocked */ }
+  }));
+</script>
+</Base>
+
+<style is:global>
+.btn-ink:hover{background-color:rgba(26,20,18,.08)}
+.badge{transition:box-shadow .18s ease,border-color .18s ease}
+.badge:hover{border-color:#E8B23A;box-shadow:0 0 22px 2px rgba(240,85,58,.5)}
+.paper{color:#1A1412}
+.paper a{color:#C8231E}
+.paper a:hover{color:#1A1412}
+.paper :focus-visible{outline-color:#1A1412}
+@keyframes emberUp{
+0%{transform:translate(0,0);opacity:0}
+12%{opacity:.85}
+100%{transform:translate(40px,-340px);opacity:0}
+}
+@keyframes inkDrift{
+to{background-position:-1024px 0}
+}
+.enter > *{animation:riseIn .6s cubic-bezier(.2,.7,.2,1) both}
+.enter > *:nth-child(2){animation-delay:.08s}
+.enter > *:nth-child(3){animation-delay:.16s}
+.enter > *:nth-child(4){animation-delay:.24s}
+.drift{animation:inkDrift 90s linear infinite}
+.spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+@media (prefers-reduced-motion:reduce){
+.enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
+.spark{display:none}
+.card-hover:hover{transform:none}
+}
+
+.prose > *{margin:0}
+.prose > p{color:#C4B5A2}
+.prose > p:first-child{font-size:19px;color:#F3E6CC}
+.prose h2{margin:20px 0 0;font-size:clamp(24px,2.4vw,30px);line-height:1.2;font-weight:800}
+.prose h3{margin:12px 0 0;font-size:21px;line-height:1.3;font-weight:800}
+.prose ul,.prose ol{padding-left:22px;color:#C4B5A2;display:flex;flex-direction:column;gap:4px}
+.prose strong{color:#F3E6CC}
+.prose img{display:block;width:100%;height:auto;border:1px solid #4A382E}
+.prose figure{margin:14px 0;display:flex;flex-direction:column;gap:8px}
+.prose figcaption{font-size:14px;color:#C4B5A2}
+.prose blockquote{margin:14px 0;padding:0}
+.prose blockquote p{margin:0;font-size:clamp(22px,2.4vw,30px);line-height:1.3;font-weight:800;font-style:italic;color:#F0553A}
+.prose code{font-family:'Silkscreen',monospace;font-size:.85em}
+</style>

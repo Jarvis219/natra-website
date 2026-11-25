@@ -1,0 +1,541 @@
+---
+import Base from '../layouts/Base.astro';
+const meta = { title: 'Design System — Na Tra: Defy Fate', description: 'Colours, type, components and motion of the Na Tra: Defy Fate website.', noindex: true, bare: true };
+---
+<Base {...meta}>
+<div id="top" style="font-family: 'Be Vietnam Pro', 'Noto Sans SC', 'Noto Sans KR', system-ui, sans-serif; font-size: 16px; line-height: 1.55; color: #F3E6CC; background-color: #1A1412; min-height: 100vh; display: flex; flex-direction: column; overflow-x: clip">
+
+<header class="tex-ink" style="padding: 72px 24px 56px; border-bottom: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px 48px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">DESIGN SYSTEM · V0.1</span>
+<h1 style="margin: 0; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.1; font-weight: 800">Na Tra: Defy Fate — Design System</h1>
+<p style="margin: 0; max-width: 720px; font-size: 19px; color: #C4B5A2">Lacquer and ink. Crisp pixel-art heroes over ink-wash scrolls, on a dark lacquer ground with fire-red actions and gold-leaf line work. Dark is the default; legal and support pages switch to parchment.</p>
+<ul style="display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; font-family: 'Silkscreen', monospace; font-size: 11px; color: #1A1412">
+<li style="padding: 5px 10px; background-color: #E8B23A">01 BRAND</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">02 COLOUR</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">03 TYPE</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">04 ORNAMENT</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">05 COMPONENTS</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">06 PIXEL ART</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">07 LAYOUT &amp; MOTION</li>
+<li style="padding: 5px 10px; background-color: #E8B23A">08 LIGHT THEME</li>
+</ul>
+</div>
+<img class="px" src="/assets/img/emblem.png" alt="Game emblem: a gold lotus inside a ring, crossed by a flame-tipped spear and a red sash" width="236" height="200" style="display: block; flex: none; width: 236px; height: 200px">
+</div>
+</header>
+
+<section style="padding: 64px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">01 · BRAND</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Emblem and wordmark</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px">
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="height: 168px; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 16px; background-color: #1A1412">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64"><img src="/assets/brand/wordmark-en.svg" alt="Na Tra: Defy Fate wordmark" width="935" height="337" style="width: 160px; height: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">Horizontal, English, on ink</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="height: 168px; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 16px; background-color: #1A1412">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64"><img src="/assets/brand/wordmark-vi.svg" alt="Na Tra: Nghịch Mệnh wordmark" width="935" height="337" style="width: 160px; height: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">Horizontal, Vietnamese, on ink</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div class="tex-paper" style="height: 168px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 12px">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64"><img src="/assets/brand/wordmark-en-light.svg" alt="Na Tra: Defy Fate wordmark, light background" width="935" height="337" style="width: 170px; height: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">Stacked, English, on parchment</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div class="tex-paper" style="height: 168px; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 16px">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64"><img src="/assets/brand/wordmark-vi-light.svg" alt="Na Tra: Nghịch Mệnh wordmark, light background" width="935" height="337" style="width: 160px; height: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">Horizontal, Vietnamese, on parchment</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="height: 168px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 16px; background-color: #1A1412">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64"><img src="/assets/brand/wordmark-compact.svg" alt="Na Tra compact wordmark" width="935" height="271" style="height: 34px; width: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">Header lockup: compact mark, 34 px high</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="height: 168px; display: flex; align-items: center; justify-content: center; padding: 16px; background-color: #1F6F78">
+<img src="/assets/brand/wordmark-en-mono-parchment.svg" alt="One-colour wordmark in parchment" width="935" height="337" style="width: 190px; height: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">One colour, parchment, on any dark fill</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="height: 168px; display: flex; align-items: center; justify-content: center; padding: 16px; background-color: #E8B23A">
+<img src="/assets/brand/wordmark-en-mono-ink.svg" alt="One-colour wordmark in ink" width="935" height="337" style="width: 190px; height: auto">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">One colour, ink, on any light fill</figcaption>
+</figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="height: 168px; display: flex; align-items: center; justify-content: center; padding: 16px; background-color: #1A1412">
+<img src="/assets/img/app-icon.webp" alt="App icon: Na Tra inside a gold ring of flame" width="256" height="256" style="width: 128px; height: 128px; border-radius: 28px">
+</div>
+<figcaption style="padding: 12px 16px; font-size: 14px; color: #C4B5A2">App icon, for favicon and schema logo</figcaption>
+</figure>
+</div>
+<p style="margin: 0; max-width: 860px; font-size: 15px; color: #C4B5A2">The emblem is pixel art from the game: show it at 1×, 2× or 3× only. The wordmark is vector, drawn from Be Vietnam Pro ExtraBold Italic, so every Vietnamese diacritic is exact. Keep clear space of half the cap height around both.</p>
+</div>
+</section>
+
+<section style="padding: 64px 24px; background-color: #241B17; border-top: 1px solid #4A382E; border-bottom: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">02 · COLOUR</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Six core tokens, ten helpers</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 16px">
+<div style="display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 96px; background-color: #C8231E"></div><div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 17px">Fire red</strong><code style="font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: #E8B23A">--fire-red</code><span style="font-size: 14px">#C8231E</span><span style="font-size: 13px; color: #C4B5A2">Primary actions, seals</span></div></div>
+<div style="display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 96px; background-color: #E8B23A"></div><div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 17px">Lotus gold</strong><code style="font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: #E8B23A">--lotus-gold</code><span style="font-size: 14px">#E8B23A</span><span style="font-size: 13px; color: #C4B5A2">Accents, borders, links</span></div></div>
+<div style="display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 96px; background-color: #1A1412; border-bottom: 1px solid #4A382E"></div><div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 17px">Ink</strong><code style="font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: #E8B23A">--ink</code><span style="font-size: 14px">#1A1412</span><span style="font-size: 13px; color: #C4B5A2">Default background</span></div></div>
+<div style="display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 96px; background-color: #F3E6CC"></div><div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 17px">Parchment</strong><code style="font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: #E8B23A">--parchment</code><span style="font-size: 14px">#F3E6CC</span><span style="font-size: 13px; color: #C4B5A2">Text on dark, light pages</span></div></div>
+<div style="display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 96px; background-color: #1F6F78"></div><div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 17px">Sea teal</strong><code style="font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: #E8B23A">--sea-teal</code><span style="font-size: 14px">#1F6F78</span><span style="font-size: 13px; color: #C4B5A2">Secondary: dragon, ice</span></div></div>
+<div style="display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 96px; background-color: #6B5E55"></div><div style="padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 17px">Ash</strong><code style="font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: #E8B23A">--ash</code><span style="font-size: 14px">#6B5E55</span><span style="font-size: 13px; color: #C4B5A2">Muted text on parchment</span></div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">Helpers, derived so every text pairing passes AA</h3>
+<ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; font-size: 14px">
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #241B17; border: 1px solid #8C7B6E"></span><span><strong>Ink 2</strong> #241B17<br><span style="color: #C4B5A2">Cards, raised bands</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #31251F; border: 1px solid #8C7B6E"></span><span><strong>Ink 3</strong> #31251F<br><span style="color: #C4B5A2">Hover, inset</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #4A382E"></span><span><strong>Line</strong> #4A382E<br><span style="color: #C4B5A2">Hairlines on ink</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #C4B5A2"></span><span><strong>Mist</strong> #C4B5A2<br><span style="color: #C4B5A2">Muted text on ink</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #F0553A"></span><span><strong>Ember</strong> #F0553A<br><span style="color: #C4B5A2">Red text on ink, glow</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #6EC0C8"></span><span><strong>Tide</strong> #6EC0C8<br><span style="color: #C4B5A2">Teal text on ink</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #8A5A00"></span><span><strong>Deep gold</strong> #8A5A00<br><span style="color: #C4B5A2">Gold text on parchment</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #7A1512"></span><span><strong>Lacquer</strong> #7A1512<br><span style="color: #C4B5A2">Button edge, fire panel</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #FFF8EA"></span><span><strong>Cream</strong> #FFF8EA<br><span style="color: #C4B5A2">Text on fire red</span></span></li>
+<li style="display: flex; align-items: center; gap: 12px"><span style="flex: none; width: 44px; height: 44px; background-color: #FBE7D4"></span><span><strong>Painting paper</strong> #FBE7D4<br><span style="color: #C4B5A2">Only behind ink paintings</span></span></li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">Contrast, measured (WCAG 2.1)</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 420px; min-width: 0; overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 14px">
+<thead><tr style="text-align: left; color: #C4B5A2"><th scope="col" style="padding: 8px 12px 8px 0; font-weight: 600">Sample</th><th scope="col" style="padding: 8px 12px; font-weight: 600">Text on ground</th><th scope="col" style="padding: 8px 12px; font-weight: 600">Ratio</th><th scope="col" style="padding: 8px 0 8px 12px; font-weight: 600">Use</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #F3E6CC; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Parchment on ink</td><td style="padding: 6px 12px">14.8</td><td style="padding: 6px 0 6px 12px">Body text</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #C4B5A2; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Mist on ink</td><td style="padding: 6px 12px">9.1</td><td style="padding: 6px 0 6px 12px">Muted text</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #E8B23A; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Lotus gold on ink</td><td style="padding: 6px 12px">9.4</td><td style="padding: 6px 0 6px 12px">Links, labels</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #6EC0C8; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Tide on ink</td><td style="padding: 6px 12px">8.7</td><td style="padding: 6px 0 6px 12px">Teal text</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #F0553A; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Ember on ink</td><td style="padding: 6px 12px">5.3</td><td style="padding: 6px 0 6px 12px">Red text</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #C8231E; color: #FFF8EA; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Cream on fire red</td><td style="padding: 6px 12px">5.4</td><td style="padding: 6px 0 6px 12px">Buttons</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #E8B23A; color: #1A1412; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Ink on lotus gold</td><td style="padding: 6px 12px">9.4</td><td style="padding: 6px 0 6px 12px">Tags</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #C8231E; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Fire red on ink</td><td style="padding: 6px 12px">3.2</td><td style="padding: 6px 0 6px 12px">Fails for text. Shapes and 24 px+ only</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #1A1412; color: #6B5E55; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Ash on ink</td><td style="padding: 6px 12px">2.9</td><td style="padding: 6px 0 6px 12px">Fails. Never use; use Mist</td></tr>
+</tbody>
+</table>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; overflow-x: auto">
+<table style="width: 100%; border-collapse: collapse; font-size: 14px">
+<thead><tr style="text-align: left; color: #C4B5A2"><th scope="col" style="padding: 8px 12px 8px 0; font-weight: 600">Sample</th><th scope="col" style="padding: 8px 12px; font-weight: 600">Text on ground</th><th scope="col" style="padding: 8px 12px; font-weight: 600">Ratio</th><th scope="col" style="padding: 8px 0 8px 12px; font-weight: 600">Use</th></tr></thead>
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #F3E6CC; color: #1A1412; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Ink on parchment</td><td style="padding: 6px 12px">14.8</td><td style="padding: 6px 0 6px 12px">Body text</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #F3E6CC; color: #6B5E55; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Ash on parchment</td><td style="padding: 6px 12px">5.1</td><td style="padding: 6px 0 6px 12px">Muted text</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #F3E6CC; color: #8A5A00; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Deep gold on parchment</td><td style="padding: 6px 12px">4.8</td><td style="padding: 6px 0 6px 12px">Labels</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #F3E6CC; color: #1F6F78; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Sea teal on parchment</td><td style="padding: 6px 12px">4.7</td><td style="padding: 6px 0 6px 12px">Secondary links</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #F3E6CC; color: #C8231E; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Fire red on parchment</td><td style="padding: 6px 12px">4.6</td><td style="padding: 6px 0 6px 12px">Links, quotes</td></tr>
+<tr style="border-top: 1px solid #4A382E"><td style="padding: 6px 12px 6px 0"><span style="display: inline-block; padding: 4px 12px; background-color: #F3E6CC; color: #E8B23A; font-weight: 700">Aa</span></td><td style="padding: 6px 12px">Lotus gold on parchment</td><td style="padding: 6px 12px">1.6</td><td style="padding: 6px 0 6px 12px">Fails. Decoration only; use Deep gold</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 64px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">03 · TYPE</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Be Vietnam Pro, with a pixel face for tiny labels</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div style="border-top: 1px solid #4A382E">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Display · 52 / 1.1 · 800</span><span style="flex: 1 1 400px; min-width: 0; font-size: clamp(34px, 3.8vw, 52px); line-height: 1.1; font-weight: 800">Decide your own fate.</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Heading XL · 44 / 1.15 · 800<br>Page H1, section H2</span><span style="flex: 1 1 400px; min-width: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">Spear, flame and fire wheels</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Heading L · 34 / 1.2 · 800<br>Landing H1, under the logo</span><span style="flex: 1 1 400px; min-width: 0; font-size: clamp(26px, 2.5vw, 34px); line-height: 1.2; font-weight: 800">Pixel-Art Mythic Action Adventure</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Heading M · 24 / 1.25 · 800</span><span style="flex: 1 1 400px; min-width: 0; font-size: 24px; line-height: 1.25; font-weight: 800">Ride the fire wheels</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Lead · 19 / 1.55 · 400</span><span style="flex: 1 1 400px; min-width: 0; font-size: 19px; line-height: 1.55">Born cursed. Raised feared. Fight the heavens and decide your own fate.</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Body · 17 / 1.6 · 400, 500</span><span style="flex: 1 1 400px; min-width: 0; font-size: 17px; line-height: 1.6">Glide on wheels of wind and fire, strike while you fly, and cross every zone your own way.</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Small · 15 / 1.5 · 400, 600</span><span style="flex: 1 1 400px; min-width: 0; font-size: 15px; line-height: 1.5; color: #C4B5A2">Chapter 4: inside the ink painting</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Pixel label · 11–13 · Silkscreen<br>Chapter numbers, stats, tags only</span><span style="flex: 1 1 400px; min-width: 0; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">CH.03 · 13+ BOSSES · COMING SOON</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 14px 0; border-bottom: 1px solid #4A382E"><span style="flex: 0 0 210px; font-size: 13px; color: #C4B5A2">Pull quote · 32 / 1.2 · 800 italic</span><span style="flex: 1 1 400px; min-width: 0; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; font-weight: 800; font-style: italic; color: #F0553A">“I decide who I am.”</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">VIETNAMESE DIACRITICS</span>
+<p lang="vi" style="margin: 0; font-size: 26px; line-height: 1.4; font-weight: 700">Nghịch Mệnh · Trần Đường Quan · Phong Hoả Luân · Hoả Tiêm Thương · Thân Công Báo</p>
+<p lang="vi" style="margin: 0; font-size: 17px; color: #C4B5A2">Sinh ra mang Ma Hoàn, lớn lên trong ánh mắt sợ hãi của cả Trần Đường Quan.</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">FALLBACK STACK</span>
+<code style="font-family: ui-monospace, Menlo, monospace; font-size: 14px; color: #E8B23A; overflow-wrap: anywhere">"Be Vietnam Pro", "Noto Sans SC", "Noto Sans KR", system-ui, sans-serif</code>
+<p style="margin: 0; font-size: 22px; font-weight: 700"><span lang="zh">中文</span> · <span lang="ko">한국어</span> · <span lang="ru">Русский</span> · <span lang="es">Español</span></p>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Chinese and Korean pages fall back to Noto Sans SC and KR. Russian and Spanish stay in Be Vietnam Pro where it has the glyphs.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 64px 24px; background-color: #241B17; border-top: 1px solid #4A382E; border-bottom: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">04 · ORNAMENT</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Used sparingly. Content first.</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px">
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 120px; display: flex; align-items: center; justify-content: center; padding: 16px"><img src="/assets/orn/cloud-divider-gold.svg" alt="Gold cloud-scroll divider with a lotus bud at its centre" width="360" height="40" style="width: 240px; height: auto"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Cloud-scroll divider. One per page break.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div class="tex-paper" style="height: 120px; display: flex; align-items: center; justify-content: center; padding: 16px"><img src="/assets/orn/cloud-divider-deepgold.svg" alt="The same divider in deep gold for parchment" width="360" height="40" style="width: 240px; height: auto"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Divider in deep gold, for parchment.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 120px; display: flex; align-items: center; justify-content: center; gap: 28px; padding: 16px"><img src="/assets/orn/lotus-medallion-gold.svg" alt="Lotus medallion icon" width="64" height="64"><img src="/assets/orn/lotus-gold.svg" alt="Lotus glyph" width="64" height="64" style="width: 48px; height: 48px"><img src="/assets/orn/cloud-curl-gold.svg" alt="Small cloud curl" width="64" height="36"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Lotus medallion, lotus glyph, cloud curl.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div class="tex-paper" style="height: 120px; display: flex; align-items: center; justify-content: center; gap: 24px; padding: 16px"><img src="/assets/orn/seal-red.svg" alt="Red square seal stamp with a lotus" width="72" height="72"><img src="/assets/orn/lotus-medallion-red.svg" alt="Lotus medallion in red" width="64" height="64" style="width: 48px; height: 48px"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Seal stamp, for badges on paper.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 16px"><img src="/assets/orn/brush-red.svg" alt="Red brush stroke" width="240" height="18" style="width: 200px; height: 15px"><img src="/assets/orn/brush-gold.svg" alt="Gold brush stroke" width="240" height="18" style="width: 200px; height: 15px"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Brush underline. One per heading.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div style="height: 120px; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 16px"><img class="px" src="/assets/img/kit-corner-tl.png" alt="" width="46" height="43"><img class="px" src="/assets/img/kit-corner-tr.png" alt="" width="46" height="44"><img class="px" src="/assets/img/kit-corner-bl.png" alt="" width="42" height="45"><img class="px" src="/assets/img/kit-corner-br.png" alt="" width="42" height="45"><img class="px" src="/assets/img/kit-arrow-left.png" alt="" width="41" height="39"><img class="px" src="/assets/img/kit-arrow-right.png" alt="" width="41" height="39"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">From the game UI kit: frame corners, arrows.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div class="tex-ink" style="height: 120px"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Ink-wash ground, tiles at 1024 px.</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; background-color: #1A1412; border: 1px solid #4A382E"><div class="tex-paper" style="height: 120px"></div><figcaption style="padding: 10px 16px 14px; font-size: 14px; color: #C4B5A2">Parchment, tiles at 512 px.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="padding: 64px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">05 · COMPONENTS</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Square, framed, lit from within</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+
+<div style="padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 20px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">BUTTONS</span>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 24px 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px"><button type="button" class="btn btn-primary" style="min-height: 48px; padding: 0 22px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; border-radius: 3px; box-shadow: 0 4px 0 #7A1512; font: inherit; font-weight: 700; cursor: pointer">Play now</button><span style="font-size: 13px; color: #C4B5A2">Primary</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px"><button type="button" style="min-height: 48px; padding: 0 22px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; border-radius: 3px; box-shadow: 0 4px 0 #7A1512, 0 0 26px 6px rgba(240,85,58,.6); font: inherit; font-weight: 700; cursor: pointer">Play now</button><span style="font-size: 13px; color: #C4B5A2">Hover: flame glow, 180 ms</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px"><button type="button" style="min-height: 48px; padding: 0 22px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; border-radius: 3px; box-shadow: 0 4px 0 #7A1512; outline: 3px solid #E8B23A; outline-offset: 3px; font: inherit; font-weight: 700; cursor: pointer">Play now</button><span style="font-size: 13px; color: #C4B5A2">Focus: 3 px gold ring</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px"><button type="button" aria-disabled="true" style="min-height: 48px; padding: 0 22px; background-color: #31251F; color: #C4B5A2; border: 2px solid #6B5E55; border-radius: 3px; font: inherit; font-weight: 700; cursor: not-allowed">Play now</button><span style="font-size: 13px; color: #C4B5A2">Disabled</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px"><button type="button" class="btn btn-ghost" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; background-color: transparent; color: #F3E6CC; border: 2px solid #E8B23A; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill: #E8B23A"><path d="M7 4.5v15l13-7.5z"></path></svg><span>Watch trailer</span></button><span style="font-size: 13px; color: #C4B5A2">Secondary</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px"><a href="#top" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; font-weight: 700"><span>Read the story</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><span style="font-size: 13px; color: #C4B5A2">Text link</span></div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #C4B5A2">Minimum target 44 × 44 px. Radius 3 px on controls, 0 on cards and frames, 8 px on store badges only.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 3 1 520px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">STORE BUTTONS · PLACEHOLDERS</span>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#top" style="flex: 1 1 170px; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 14px 6px 8px; background-color: #F3E6CC; border: 2px solid #E8B23A; border-radius: 8px; box-shadow: 0 4px 0 #8A5A00; text-decoration: none">
+<span aria-hidden="true" style="flex: none; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: #C8231E; border-radius: 5px"><svg viewBox="0 0 24 24" width="24" height="24" style="fill: none; stroke: #FFF8EA; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><rect x="7" y="2.5" width="10" height="19" rx="2.4"></rect><path d="M11 18h2"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap"><span style="font-size: 11px; font-weight: 600; color: #6B5E55">Download on the</span><span style="font-size: 19px; font-weight: 800; color: #1A1412">App Store</span></span>
+</a>
+<a href="#top" style="flex: 1 1 170px; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 14px 6px 8px; background-color: #F3E6CC; border: 2px solid #E8B23A; border-radius: 8px; box-shadow: 0 4px 0 #8A5A00; text-decoration: none">
+<span aria-hidden="true" style="flex: none; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: #C8231E; border-radius: 5px"><svg viewBox="0 0 24 24" width="24" height="24" style="fill: none; stroke: #FFF8EA; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><path d="M8.5 5.5v13l10.5-6.5z"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap"><span style="font-size: 11px; font-weight: 600; color: #6B5E55">Get it on</span><span style="font-size: 19px; font-weight: 800; color: #1A1412">Google Play</span></span>
+</a>
+<a href="#top" aria-disabled="true" style="flex: 1 1 170px; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 14px 6px 8px; background-color: rgba(14,10,9,.7); border: 1px dashed #C4B5A2; border-radius: 8px; text-decoration: none">
+<span aria-hidden="true" style="flex: none; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background-color: #31251F; border-radius: 5px"><svg viewBox="0 0 24 24" width="24" height="24" style="fill: none; stroke: #E8B23A; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round"><rect x="2.5" y="7" width="19" height="10" rx="5"></rect><path d="M7.5 10.2v3.6M5.7 12h3.6M15.4 11h.01M17.6 13h.01"></path></svg></span>
+<span style="display: flex; flex-direction: column; line-height: 1.15; white-space: nowrap"><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">Coming soon</span><span style="font-size: 19px; font-weight: 700; color: #C4B5A2">CrazyGames</span></span>
+</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #C4B5A2">Parchment plaque, gold edge, red icon tile. Not live yet: dark, dashed edge. Icons are stand-ins: at build, use the official Apple and Google badges. Do not redraw their logos.</p>
+</div>
+<div style="flex: 2 1 320px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">SEAL TAGS</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; font-family: 'Silkscreen', monospace; font-size: 11px">
+<span style="padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">UPDATE</span>
+<span style="padding: 3px 8px; background-color: #1F6F78; color: #FFF8EA">DEVLOG</span>
+<span style="padding: 3px 8px; background-color: #E8B23A; color: #1A1412">EVENT</span>
+<span style="padding: 3px 8px; background-color: #C8231E; color: #FFF8EA">PART 1</span>
+<span style="padding: 2px 8px; border: 1px dashed #C4B5A2; color: #C4B5A2">[PLACEHOLDER]</span>
+</div>
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2; margin-top: 8px">BREADCRUMBS</span>
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="#top">Home</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><a href="#top">Characters</a><span aria-hidden="true" style="color: #8C7B6E"> / </span><span aria-current="page" style="color: #C4B5A2">Ao Bing</span></nav>
+</div>
+</div>
+
+<div style="background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column">
+<span style="padding: 24px 24px 16px; font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">STICKY HEADER · LANGUAGE SWITCHER OPEN</span>
+<div style="position: relative; min-height: 372px; background-color: #1A1412; border-top: 1px solid #4A382E">
+<div style="height: 76px; padding: 0 24px; display: flex; align-items: center; gap: 20px; border-bottom: 1px solid #4A382E; overflow: hidden">
+<img class="px" src="/assets/img/emblem-small.png" alt="" width="76" height="64" style="flex: none"><img src="/assets/brand/wordmark-compact.svg" alt="Na Tra" width="935" height="271" style="flex: none; height: 34px; width: auto">
+<span aria-hidden="true" style="flex: 1 1 0"></span>
+<span style="display: flex; gap: 22px; font-size: 15px; font-weight: 600; white-space: nowrap"><span style="color: #E8B23A">Story</span><span>Characters</span><span>Chapters</span><span>Media</span><span>News</span><span>Guide</span><span>Support</span></span>
+<span style="flex: none; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; border: 1px solid #E8B23A; border-radius: 3px; font-size: 15px; font-weight: 600"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="fill: none; stroke: #C4B5A2; stroke-width: 1.8; stroke-linecap: round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"></path></svg><span>EN</span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" style="fill: none; stroke: #E8B23A; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M6 15l6-6 6 6"></path></svg></span>
+<span style="flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; border-radius: 3px; box-shadow: 0 4px 0 #7A1512; font-weight: 700; font-size: 15px">Play now</span>
+</div>
+<ul style="position: absolute; right: 142px; top: 68px; margin: 0; padding: 8px; list-style: none; width: 210px; background-color: #241B17; border: 1px solid #E8B23A; font-size: 15px; font-weight: 500">
+<li style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 12px; color: #E8B23A"><span>English</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px">/en/</span></li>
+<li lang="vi" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 12px; background-color: #31251F"><span>Tiếng Việt</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">/vi/</span></li>
+<li lang="zh" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 12px"><span>中文</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">/zh/</span></li>
+<li lang="ko" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 12px"><span>한국어</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">/ko/</span></li>
+<li lang="es" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 12px"><span>Español</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">/es/</span></li>
+<li lang="ru" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 12px"><span>Русский</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">/ru/</span></li>
+</ul>
+<p style="margin: 0; padding: 28px 24px; max-width: 520px; font-size: 14px; color: #C4B5A2">76 px high, ink at 95 % over content, gold hairline below. Under 1120 px the links and language list move into a menu; under 480 px the wordmark hides and the emblem stays.</p>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 24px; align-items: stretch">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">FEATURE CARD</span>
+<article style="flex: 1; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<div style="position: relative; height: 300px; overflow: hidden; background-color: #FBE7D4">
+<img src="/assets/img/backdrop-c20.webp" alt="" width="960" height="540" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
+<img class="px" src="/assets/spr/spr-natra-light-chain.webp" alt="Animated: Na Tra strings a fast spear combo" width="260" height="174" style="position: absolute; left: calc(50% - 130px); bottom: 40px; width: 260px; height: 174px">
+</div>
+<div style="padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">01 · COMBAT</span>
+<h3 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800">Fiery combos &amp; aerial combat</h3>
+<p style="margin: 0; color: #C4B5A2">Pixel loop over an ink painting. The sprite never scales with the card.</p>
+</div>
+</article>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">CHARACTER CARD</span>
+<div style="flex: 1; background-color: #241B17; border: 1px solid #4A382E; border-top: 6px solid #2F97A3">
+<div style="position: relative; height: 300px; overflow: hidden; background-color: #1A1412">
+<span aria-hidden="true" style="position: absolute; left: calc(50% - 115px); top: 44px; width: 230px; height: 230px; border-radius: 50%; background-color: #134A50; border: 2px solid #2F97A3"></span>
+<img class="px" src="/assets/spr/portrait-aobing.png" alt="Ao Bing: a pale youth with silver-blue hair and teal dragon horns" width="128" height="144" style="position: absolute; left: calc(50% - 126px); bottom: -22px; width: 256px; height: 288px">
+</div>
+<div style="padding: 18px 22px 24px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #6EC0C8">ICE</span>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25; font-weight: 800">Ao Bing</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Element stripe and disc: fire red, ice teal, steel, gold, shadow purple.</p>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">NEWS CARD</span>
+<article style="flex: 1; display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src="/assets/img/paint-prologue.webp" alt="Painting: a red orb streaks through storm clouds above a lantern-lit city" width="960" height="540" style="display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; object-position: center top">
+<div style="padding: 20px 24px 26px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'Silkscreen', monospace; font-size: 11px"><span style="padding: 3px 8px; background-color: #1F6F78; color: #FFF8EA">DEVLOG</span><span style="color: #C4B5A2">[DATE]</span></div>
+<h3 style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 800">[POST TITLE]</h3>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">Cover 1200 × 630, tag, date, title, one-line excerpt.</p>
+</div>
+</article>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">CHAPTER NODE</span>
+<div style="position: relative; width: max-content; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .06em; color: #E8B23A; text-align: center">
+<span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 134px; height: 2px; background-color: #8A6A1E"></span>
+<div style="position: relative; display: flex; gap: 20px">
+<div style="width: 72px"><div style="height: 121px"></div><div style="height: 28px; display: flex; align-items: center; justify-content: center"><span style="padding: 3px 8px; background-color: #C8231E; color: #FFF8EA; font-size: 11px">PART 1</span></div></div>
+<div style="width: 208px"><img src="/assets/img/ch-c03.webp" alt="A small figure with a spear faces a sea demon rising from teal waves" width="416" height="234" style="display: block; width: 208px; height: 121px; object-fit: cover; border: 2px solid #E8B23A"><div style="height: 28px; display: flex; align-items: center; justify-content: center"><span style="width: 10px; height: 10px; background-color: #E8B23A; transform: rotate(45deg)"></span></div><span>CH.03</span></div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px 24px 30px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 22px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">TRAILER FACADE · LOADS THE PLAYER ON CLICK</span>
+<div style="position: relative; padding: 10px; border: 2px solid #E8B23A; background-color: #120E0C">
+<div style="position: relative; aspect-ratio: 16 / 9; border: 1px solid #8A6A1E; overflow: hidden; background-color: #0E0A09">
+<img src="/assets/img/shot-mahoa-burst.webp" alt="Na Tra bursts into Demon Form in a blaze of fire at the harbour" width="1920" height="1080" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(26,20,18,.32)"></span>
+<span aria-hidden="true" style="position: absolute; left: calc(50% - 36px); top: calc(50% - 36px); width: 72px; height: 72px; border-radius: 50%; background-color: #C8231E; border: 3px solid #E8B23A; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 24 24" width="28" height="28" style="fill: #FFF8EA; margin-left: 3px"><path d="M7 4.5v15l13-7.5z"></path></svg></span>
+</div>
+<img class="px" src="/assets/img/kit-corner-tl.png" alt="" width="46" height="43" style="position: absolute; left: -10px; top: -10px">
+<img class="px" src="/assets/img/kit-corner-tr.png" alt="" width="46" height="44" style="position: absolute; right: -10px; top: -10px">
+<img class="px" src="/assets/img/kit-corner-bl.png" alt="" width="42" height="45" style="position: absolute; left: -10px; bottom: -10px">
+<img class="px" src="/assets/img/kit-corner-br.png" alt="" width="42" height="45" style="position: absolute; right: -10px; bottom: -10px">
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">SCREENSHOT TILE · LIGHTBOX CONTROLS</span>
+<div style="aspect-ratio: 16 / 9; border: 1px solid #4A382E; overflow: hidden; background-color: #0E0A09"><img src="/assets/img/shot-c04-ink-painting.webp" alt="Na Tra explores a level drawn as an ink painting of pines and pagodas" width="1920" height="1080" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<span style="font-size: 15px; color: #C4B5A2">Chapter 4: inside the ink painting</span>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 6px; border-top: 1px solid #4A382E">
+<img class="px" src="/assets/img/kit-arrow-left.png" alt="Previous" width="41" height="39">
+<span style="font-family: 'Silkscreen', monospace; font-size: 13px; color: #E8B23A">3 / 8</span>
+<img class="px" src="/assets/img/kit-arrow-right.png" alt="Next" width="41" height="39">
+<img class="px" src="/assets/img/kit-close.png" alt="Close" width="42" height="40">
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">FAQ ACCORDION</span>
+<div style="border-top: 1px solid #4A382E">
+<details class="faq" open style="border-bottom: 1px solid #4A382E">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 10px 0; font-size: 18px; font-weight: 700"><span>Can I play offline?</span><svg class="chev" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="flex: none; fill: none; stroke: #E8B23A; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p style="margin: 0; padding: 0 40px 20px 0; color: #C4B5A2">Yes. The game needs no internet connection.</p>
+</details>
+<details class="faq" style="border-bottom: 1px solid #4A382E">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 10px 0; font-size: 18px; font-weight: 700"><span>Where is my save data stored?</span><svg class="chev" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="flex: none; fill: none; stroke: #E8B23A; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"><path d="M6 9l6 6 6-6"></path></svg></summary>
+<p style="margin: 0; padding: 0 40px 20px 0; color: #C4B5A2">On your own device. There is no account, and uninstalling the game deletes your progress.</p>
+</details>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">FIELDS · NEWSLETTER</span>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="ds-email" style="font-weight: 700">Get launch news by email</label>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<input id="ds-email" type="email" name="email" autocomplete="email" placeholder="you@example.com" style="flex: 1 1 200px; min-width: 0; min-height: 48px; padding: 0 14px; background-color: #1A1412; color: #F3E6CC; border: 1px solid #8C7B6E; border-radius: 3px; font: inherit">
+<button type="button" class="btn btn-primary" style="flex: none; min-height: 48px; padding: 0 18px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #E8B23A; border-radius: 3px; box-shadow: 0 4px 0 #7A1512; font: inherit; font-weight: 700; cursor: pointer">Subscribe</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="ds-err" style="font-weight: 700">Email, with an error</label>
+<input id="ds-err" type="email" name="email2" value="natra@" aria-invalid="true" aria-describedby="ds-err-msg" style="min-height: 48px; padding: 0 14px; background-color: #1A1412; color: #F3E6CC; border: 2px solid #F0553A; border-radius: 3px; font: inherit">
+<span id="ds-err-msg" style="font-size: 14px; color: #F0553A">Error: enter a full email address, like you@example.com.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 64px 24px; background-color: #241B17; border-top: 1px solid #4A382E; border-bottom: 1px solid #4A382E">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">06 · PIXEL ART</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Whole pixels only</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div style="padding: 24px; background-color: #1A1412; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 16px; overflow-x: auto">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #6EC0C8">DO · BASE SPRITE 149 × 162, SCALED BY WHOLE NUMBERS</span>
+<div style="display: flex; align-items: flex-end; gap: 40px">
+<figure style="margin: 0; flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px"><img class="px" src="/assets/spr/spr-natra-idle.webp" alt="Na Tra idle animation at 1×" width="149" height="162" style="display: block; width: 149px; height: 162px"><figcaption style="font-family: 'Silkscreen', monospace; font-size: 12px; color: #E8B23A">×1</figcaption></figure>
+<figure style="margin: 0; flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px"><img class="px" src="/assets/spr/spr-natra-idle.webp" alt="Na Tra idle animation at 2×" width="149" height="162" style="display: block; width: 298px; height: 324px"><figcaption style="font-family: 'Silkscreen', monospace; font-size: 12px; color: #E8B23A">×2 · CARDS, PHONES</figcaption></figure>
+<figure style="margin: 0; flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px"><img class="px" src="/assets/spr/spr-natra-idle.webp" alt="Na Tra idle animation at 3×" width="149" height="162" style="display: block; width: 447px; height: 486px"><figcaption style="font-family: 'Silkscreen', monospace; font-size: 12px; color: #E8B23A">×3 · DESKTOP HERO</figcaption></figure>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 0 1 320px; min-width: 0; padding: 24px; background-color: #1A1412; border: 1px solid #F0553A; display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #F0553A">DON'T · ×1.5, SMOOTHED</span>
+<img src="/assets/spr/spr-natra-idle.webp" alt="The same sprite scaled by 1.5 with smoothing, visibly blurred" width="149" height="162" style="display: block; width: 224px; height: 243px">
+</div>
+<div style="flex: 1 1 480px; min-width: 0; padding: 24px; background-color: #1A1412; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">RULES</span>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px">
+<li>Ship sprites, portraits and the emblem at base resolution. Set width and height to base × 1, 2, 3 or 4 in CSS.</li>
+<li>Always pair with <code style="font-family: ui-monospace, Menlo, monospace; font-size: 14px; color: #E8B23A">image-rendering: pixelated</code>. Never a percentage width.</li>
+<li>Cards change size around a sprite; the sprite keeps its size and crops at the frame.</li>
+<li>Parallax layers are drawn at 720 px high: show them at 1×, repeat on the x axis, crop on phones.</li>
+<li>Ink paintings, key art and screenshots are not pixel art: they scale smoothly.</li>
+<li>Animated loops ship as WebP with full alpha.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 64px 24px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #E8B23A">07 · LAYOUT &amp; MOTION</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800">Mobile first, 360 to 1920</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">GRID</span>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px">
+<li>Content column 1200 px, gutters 24 px. Reading column 720 to 760 px.</li>
+<li>Breakpoints: 480 (wordmark hides), 700 (feature sprites go from ×2 to ×1), 860 (hero stacks, hero sprite goes from ×3 to ×2), 1120 (menu collapses).</li>
+<li>Section padding: clamp(64px, 7vw, 96px).</li>
+<li>Rails for characters, chapters and screenshots scroll sideways and bleed off the right edge.</li>
+</ul>
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2; margin-top: 6px">SPACING SCALE</span>
+<div style="display: flex; align-items: flex-end; gap: 10px; font-size: 12px; color: #C4B5A2">
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 4px; height: 4px; background-color: #E8B23A"></span>4</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 8px; height: 8px; background-color: #E8B23A"></span>8</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 12px; height: 12px; background-color: #E8B23A"></span>12</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 16px; height: 16px; background-color: #E8B23A"></span>16</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 24px; height: 24px; background-color: #E8B23A"></span>24</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 32px; height: 32px; background-color: #E8B23A"></span>32</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 48px; height: 48px; background-color: #E8B23A"></span>48</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 64px; height: 64px; background-color: #E8B23A"></span>64</span>
+<span style="display: flex; flex-direction: column; align-items: center; gap: 6px"><span style="width: 96px; height: 96px; background-color: #E8B23A"></span>96</span>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px; background-color: #241B17; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 14px; overflow-x: auto">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">MOTION · LIGHT, AND OFF ON REQUEST</span>
+<table style="width: 100%; border-collapse: collapse; font-size: 14px">
+<tbody>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Hero parallax</th><td style="padding: 10px 0; color: #C4B5A2">Five layers drift 30, 90, 170 and 280 px over 50 s, easing back and forth.</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Sprite bob</th><td style="padding: 10px 0; color: #C4B5A2">12 px in four hard steps, 1.8 s, alternating.</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Embers</th><td style="padding: 10px 0; color: #C4B5A2">6 px squares rise in 7 to 11 s, on the Landing hero and on every dark page hero.</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Hover</th><td style="padding: 10px 0; color: #C4B5A2">180 ms. Buttons gain an ember glow; cards lift 4 px and gain a gold line; arrows nudge 4 px.</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Page entrance</th><td style="padding: 10px 0; color: #C4B5A2">Breadcrumb, title and lead rise 18 px and fade in over 600 ms, 80 ms apart. The brush underline wipes in.</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Scroll reveal</th><td style="padding: 10px 0; color: #C4B5A2">Headings, cards and figures rise 18 px and fade in as they scroll into view. Where the browser cannot do this, they are simply shown.</td></tr>
+<tr style="border-top: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Trailer</th><td style="padding: 10px 0; color: #C4B5A2">The play button pulses every 2.4 s until hovered.</td></tr>
+<tr style="border-top: 1px solid #4A382E; border-bottom: 1px solid #4A382E"><th scope="row" style="padding: 10px 12px 10px 0; text-align: left; font-weight: 700; white-space: nowrap">Reduced motion</th><td style="padding: 10px 0; color: #C4B5A2">Parallax, bob, entrances, reveals and pulses stop, and embers are removed. Sprite loops keep playing.</td></tr>
+</tbody>
+</table>
+<p style="margin: 0; font-size: 14px; color: #C4B5A2">On the Landing board, the Tweaks panel has a Motion switch and a second hero that uses the store key art.</p>
+</div>
+</div>
+<div style="padding: 24px; background-color: #120E0C; border: 1px solid #4A382E; display: flex; flex-direction: column; gap: 12px; overflow-x: auto">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">CSS TOKENS</span>
+<pre style="margin: 0; font-family: ui-monospace, Menlo, monospace; font-size: 13px; line-height: 1.7; color: #F3E6CC; white-space: pre-wrap">:root &#123;
+  --fire-red: #C8231E;  --lotus-gold: #E8B23A;  --ink: #1A1412;
+  --parchment: #F3E6CC; --sea-teal: #1F6F78;    --ash: #6B5E55;
+  --ink-2: #241B17;     --ink-3: #31251F;       --line: #4A382E;
+  --mist: #C4B5A2;      --ember: #F0553A;       --tide: #6EC0C8;
+  --deep-gold: #8A5A00; --lacquer: #7A1512;     --cream: #FFF8EA;
+  --painting-paper: #FBE7D4;
+  --font: "Be Vietnam Pro", "Noto Sans SC", "Noto Sans KR", system-ui, sans-serif;
+  --font-pixel: "Silkscreen", monospace;
+  --radius-control: 3px; --content: 1200px; --gutter: 24px;
+&#125;</pre>
+</div>
+</div>
+</section>
+
+<section class="tex-paper" style="padding: 64px 24px; color: #1A1412">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px 64px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #8A5A00">08 · LIGHT THEME</span>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.15; font-weight: 800; color: #1A1412">Parchment, for legal and support</h2>
+<img src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
+<p style="margin: 6px 0 0; color: #6B5E55">Same tokens, swapped ground. Very readable, no heavy decoration, a 760 px reading column and print-friendly styles.</p>
+<img src="/assets/orn/cloud-divider-deepgold.svg" alt="" width="360" height="40" style="display: block; width: 220px; height: auto; margin-top: 12px">
+</div>
+<div style="flex: 2 1 480px; min-width: 0; max-width: 760px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<nav aria-label="Breadcrumb" style="font-size: 15px"><a class="link-red" href="#top">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Privacy Policy</span></nav>
+<p style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800">Privacy Policy</p>
+<p style="margin: 0; font-size: 15px; color: #6B5E55">Last updated: [DATE]</p>
+<div style="width: 100%; padding: 20px 24px; background-color: #FBF3E0; border: 1px solid #8A5A00; display: flex; align-items: flex-start; gap: 16px">
+<img src="/assets/orn/seal-red.svg" alt="" width="72" height="72" style="flex: none; width: 44px; height: 44px">
+<p style="margin: 0"><strong>In short:</strong> we don't require an account, and your save stays on your device. [CONFIRM ANALYTICS AND CRASH REPORTING BEFORE PUBLISHING]</p>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">Body text runs at 17 px on a 1.6 line height. <a class="link-red" href="#top">Links are fire red and underlined</a>, numbered H2 sections follow a table of contents with anchor links.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<button type="button" class="btn btn-primary" style="min-height: 48px; padding: 0 22px; background-color: #C8231E; color: #FFF8EA; border: 2px solid #8A5A00; border-radius: 3px; box-shadow: 0 4px 0 #7A1512; font: inherit; font-weight: 700; cursor: pointer">Send report</button>
+<button type="button" style="min-height: 48px; padding: 0 20px; background-color: transparent; color: #1A1412; border: 2px solid #1A1412; border-radius: 3px; font: inherit; font-weight: 700; cursor: pointer">Cancel</button>
+</div>
+<div style="width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 8px">
+<label for="ds-device" style="font-weight: 700">Device model</label>
+<input id="ds-device" type="text" name="device" placeholder="[e.g. your phone model]" style="min-height: 48px; padding: 0 14px; background-color: #FFFBF0; color: #1A1412; border: 1px solid #6B5E55; border-radius: 3px; font: inherit">
+<span style="font-size: 14px; color: #6B5E55">Helper text sits under the field in Ash.</span>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="flex: 1 0 auto; padding: 40px 24px 48px; background-color: #120E0C; color: #C4B5A2; font-size: 14px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center">
+<img src="/assets/orn/cloud-divider-gold.svg" alt="" width="360" height="40" style="display: block; width: min(300px, 80%); height: auto">
+<p style="margin: 0; max-width: 720px">All sprites, paintings, screenshots and UI pieces on this page come from the game's own website kit. The wordmark, ornaments and textures were drawn for this system.</p>
+</div>
+</footer>
+
+</div>
+</Base>
+
+<style is:global>
+
+</style>

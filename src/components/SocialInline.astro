@@ -1,0 +1,7 @@
+---
+import { SOCIALS } from '../config';
+// "YouTube · TikTok · Facebook" with links once SOCIALS has URLs.
+---
+{SOCIALS.map((s, i) => (
+  <>{i > 0 && ' · '}{s.url ? <a href={s.url} rel="me noopener" target="_blank">{s.label}</a> : s.label}</>
+))}

@@ -1,0 +1,19 @@
+---
+// Every English page again under /<lang>/…: the page renders as is, then src/middleware.ts swaps its text
+// for the language's dictionary (src/i18n/<lang>.json).
+import { LANGS } from '../../i18n/engine.mjs';
+import { posts } from '../../lib/news';
+
+export async function getStaticPaths() {
+  const files = Object.keys(import.meta.glob('/src/pages/**/*.astro'));
+  const routes = files
+    .map((f) => f.replace('/src/pages', '').replace(/\.astro$/, '').replace(/\/index$/, '') || '/')
+    .filter((r) => !r.includes('[') && !/^\/(404|design-system)$/.test(r))
+    .map((r) => (r === '/' ? '' : r.slice(1)));
+  const news = (await posts()).map((p) => `news/${p.id}`);
+  return LANGS.flatMap((lang) => [...routes, ...news].map((slug) => ({ params: { lang, slug: slug || undefined } })));
+}
+
+const { slug } = Astro.params;
+return Astro.rewrite(slug ? `/${slug}/` : '/');
+---

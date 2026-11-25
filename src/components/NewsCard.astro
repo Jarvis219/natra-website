@@ -1,0 +1,16 @@
+---
+import { fmtDate, postUrl, type Post } from '../lib/news';
+import CategoryTag from './CategoryTag.astro';
+
+interface Props { post: Post; heading?: 'h2' | 'h3' }
+const { post, heading: H = 'h3' } = Astro.props;
+const d = post.data;
+---
+<article class="card-hover rv" data-cat={d.category} style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
+<img src={d.cover} alt={d.coverAlt} width="1920" height="1080" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; object-position: center top">
+<div style="padding: 20px 24px 26px; display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<div style="display: flex; align-items: center; gap: 12px; font-family: 'Silkscreen', monospace; font-size: 11px"><CategoryTag category={d.category} /><time datetime={d.date.toISOString().slice(0, 10)} style="color: #C4B5A2">{fmtDate(d.date)}</time></div>
+<H style="margin: 0; font-size: 21px; line-height: 1.3; font-weight: 800"><a class="navlink" href={postUrl(post)}>{d.title}</a></H>
+<p style="margin: 0; font-size: 15px; color: #C4B5A2">{d.description}</p>
+</div>
+</article>
