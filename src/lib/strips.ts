@@ -2,7 +2,7 @@
 // and stop whenever the visitor takes over (hover, focus, touch, wheel, drag). Nothing moves with
 // prefers-reduced-motion; dragging still works.
 
-type Mode = 'drift' | 'step';
+type Mode = 'drift' | 'step' | 'none';
 
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const lightboxOpen = () => {
@@ -94,7 +94,7 @@ export function liven(el: HTMLElement | null, mode: Mode) {
       requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
-  } else {
+  } else if (mode === 'step') {
     // one slide every few seconds, back to the start after the last
     setInterval(() => {
       if (!idle()) return;

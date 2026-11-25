@@ -301,3 +301,9 @@ header nav.only-wide .navlink{padding:12px 7px !important;font-size:14px}
 .strip-live::-webkit-scrollbar{display:none}
 .strip-progress{position:relative;width:min(240px,40%);height:3px;margin:4px auto 0;border-radius:2px;background:#4A382E;overflow:hidden}
 .strip-progress > span{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:#E8B23A;transition:transform .12s linear}
+
+/* Phones: the character strip on the landing shows one card and a peek of the next */
+@media (max-width:480px){
+.t-chars{gap:14px !important}
+.t-chars > li{width:min(250px,72vw) !important}
+}
