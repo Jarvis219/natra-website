@@ -33,6 +33,7 @@ const { active, preload = [], bare = false, ...seo } = Astro.props;
 <link rel="sitemap" href="/sitemap-index.xml">
 <link rel="preload" href="/assets/fonts/be-vietnam-pro/be-vietnam-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/be-vietnam-pro/be-vietnam-pro-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/orn/tex-inkwash.webp" type="image/webp" fetchpriority="high">
 {preload.map((p) => <link rel="preload" as="image" href={p.href} type={p.type} media={p.media} fetchpriority="high">)}
 <slot name="head" />
 </head>

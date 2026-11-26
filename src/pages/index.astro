@@ -2,6 +2,7 @@
 import StoreBadge from '../components/StoreBadge.astro';
 import Base from '../layouts/Base.astro';
 import { SITE, TRAILER } from '../config';
+import { CHAPTER_COUNT, BOSS_COUNT, LANGUAGE_COUNT } from '../lib/stats';
 import { trailerVideo } from '../lib/schema';
 import Faq from '../components/Faq.astro';
 import NewsCard from '../components/NewsCard.astro';
@@ -47,9 +48,9 @@ const meta = {
   description: SITE.description,
   image: '/og/default.jpg',
   preload: [
-    { href: '/assets/img/hero-far.png' },
-    { href: '/assets/img/hero-mid.png' },
-    { href: '/assets/img/hero-natra-hd.webp' },
+    { href: '/assets/img/hero-far.webp' },
+    { href: '/assets/img/hero-mid.webp' },
+    { href: '/assets/img/hero-natra-fly.webp' },
   ],
   jsonld: [organization(), website(), videoGame(screenshots), ...trailerVideo(), ...faqPage(faqs)],
 };
@@ -98,7 +99,7 @@ const meta = {
 </div>
 <div style="flex: 1 1 340px; min-width: 0; min-height: 440px; margin-top: auto; padding-bottom: 68px; display: flex; justify-content: center; align-items: flex-end">
 <div style="display: contents">
-<div class="hero-hd"><span class="hero-aura" aria-hidden="true"></span><div class="hero-float"><div class="hero-breathe"><img class="spr-hero" src="/assets/img/hero-natra-hd.webp" alt="Na Tra grins with his flame-tipped spear raised, red sash streaming, the Qiankun Ring on his shoulder" width="1125" height="1083" fetchpriority="high" decoding="async"></div></div></div>
+<div class="hero-hd"><span class="hero-aura" aria-hidden="true"></span><div class="hero-float"><div class="spr-fly px" role="img" aria-label="Na Tra rides his Wind Fire Wheels, spear raised, red sash streaming, the Qiankun Ring on his shoulder"></div></div></div>
 </div>
 </div>
 </div>
@@ -106,11 +107,11 @@ const meta = {
 
 <section aria-label="The game in numbers" style="background-color: #241B17; border-top: 1px solid #4A382E; border-bottom: 1px solid #4A382E">
 <ul class="t-stats" style="max-width: 1248px; margin: 0 auto; padding: 22px 24px; list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px">
-<li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">20</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">CHAPTERS</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">13+</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">BOSSES</span></li>
+<li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">{CHAPTER_COUNT}</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">CHAPTERS</span></li>
+<li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">{BOSS_COUNT}</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">BOSSES</span></li>
 <li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">6 × 5</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">SKILLS × LEVELS</span></li>
 <li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">8–12 h</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">MAIN STORY</span></li>
-<li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">6</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">LANGUAGES</span></li>
+<li style="display: flex; flex-direction: column; gap: 2px; min-width: 130px"><span style="font-size: 26px; font-weight: 800; line-height: 1.1; color: #E8B23A">{LANGUAGE_COUNT}</span><span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #C4B5A2">LANGUAGES</span></li>
 </ul>
 </section>
 
@@ -124,7 +125,7 @@ const meta = {
 </div>
 <div style="position: relative; width: 100%; padding: 10px; border: 2px solid #E8B23A; background-color: #120E0C">
 <button type="button" class="facade" aria-label="Play the trailer" data-yt={TRAILER.youtubeId} style="position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #8A6A1E; overflow: hidden; cursor: pointer; background-color: #0E0A09">
-<img src="/assets/img/shot-mahoa-burst.webp" alt="Na Tra bursts into Demon Form in a blaze of fire at the harbour" width="1920" height="1080" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
+<img src="/assets/img/shot-mahoa-burst.webp" srcset="/assets/img/w960/shot-mahoa-burst.webp 960w, /assets/img/shot-mahoa-burst.webp 1920w" sizes="(max-width: 1248px) 100vw, 1200px" alt="Na Tra bursts into Demon Form in a blaze of fire at the harbour" width="1920" height="1080" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
 <span aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(26,20,18,.32)"></span>
 <span class="play" aria-hidden="true" style="position: absolute; left: calc(50% - 44px); top: calc(50% - 44px); width: 88px; height: 88px; border-radius: 50%; background-color: #C8231E; border: 3px solid #E8B23A; display: flex; align-items: center; justify-content: center">
 <svg viewBox="0 0 24 24" width="34" height="34" style="fill: #FFF8EA; margin-left: 4px"><path d="M7 4.5v15l13-7.5z"></path></svg>
@@ -178,8 +179,8 @@ const meta = {
 </div>
 <div style="padding: 24px 28px 28px; display: flex; flex-direction: column; gap: 8px">
 <span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A">03 · BOSSES</span>
-<h3 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800">13+ legendary bosses</h3>
-<p style="margin: 0; color: #C4B5A2">More than thirteen bosses stand in your way. Each one has a second phase and its own dialogue.</p>
+<h3 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800">{BOSS_COUNT} legendary bosses</h3>
+<p style="margin: 0; color: #C4B5A2">{BOSS_COUNT} bosses stand in your way. Each one has a second phase and its own dialogue.</p>
 </div>
 </article>
 <article class="card-hover rv" style="display: flex; flex-direction: column; background-color: #241B17; border: 1px solid #4A382E">
@@ -347,35 +348,35 @@ const meta = {
 </div>
 <ul data-strip="shots" style="display: flex; gap: 16px; margin: 36px 0 0; padding: 6px max(24px, calc(50% - 600px)) 20px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: max(24px, calc(50% - 600px)); scrollbar-width: thin; scrollbar-color: #4A382E transparent">
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="0" data-caption="Boss intro: the Sea Yaksha rises from the sea" aria-label="Open screenshot 1 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-boss-haidaxoa-intro.webp" alt="Boss introduction: a huge teal sea demon towers over Na Tra" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="0" data-caption="Boss intro: the Sea Yaksha rises from the sea" aria-label="Open screenshot 1 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-boss-haidaxoa-intro.webp" srcset="/assets/img/w960/shot-boss-haidaxoa-intro.webp 960w, /assets/img/shot-boss-haidaxoa-intro.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="Boss introduction: a huge teal sea demon towers over Na Tra" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Boss intro: the Sea Yaksha rises from the sea</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="1" data-caption="Chapter 3: a fire skill clears the harbour" aria-label="Open screenshot 2 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-skill-fire-palm-seek.webp" alt="Na Tra blasts enemies with fire at the sunset harbour" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="1" data-caption="Chapter 3: a fire skill clears the harbour" aria-label="Open screenshot 2 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-skill-fire-palm-seek.webp" srcset="/assets/img/w960/shot-skill-fire-palm-seek.webp 960w, /assets/img/shot-skill-fire-palm-seek.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="Na Tra blasts enemies with fire at the sunset harbour" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Chapter 3: a fire skill clears the harbour</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="2" data-caption="Chapter 4: inside the ink painting" aria-label="Open screenshot 3 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c04-ink-painting.webp" alt="Na Tra explores a level drawn as an ink painting of pines and pagodas" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="2" data-caption="Chapter 4: inside the ink painting" aria-label="Open screenshot 3 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c04-ink-painting.webp" srcset="/assets/img/w960/shot-c04-ink-painting.webp 960w, /assets/img/shot-c04-ink-painting.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="Na Tra explores a level drawn as an ink painting of pines and pagodas" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Chapter 4: inside the ink painting</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="3" data-caption="Chapter 9: rooftops on the birthday night" aria-label="Open screenshot 4 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c09-nightroofs-fireworks.webp" alt="Night rooftops under fireworks, hung with red banners" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="3" data-caption="Chapter 9: rooftops on the birthday night" aria-label="Open screenshot 4 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c09-nightroofs-fireworks.webp" srcset="/assets/img/w960/shot-c09-nightroofs-fireworks.webp 960w, /assets/img/shot-c09-nightroofs-fireworks.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="Night rooftops under fireworks, hung with red banners" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Chapter 9: rooftops on the birthday night</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="4" data-caption="Chapter 12: the Heavenly Tribulation" aria-label="Open screenshot 5 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c12-tribulation-vortex.webp" alt="A storm vortex opens beside Na Tra among purple ruins" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="4" data-caption="Chapter 12: the Heavenly Tribulation" aria-label="Open screenshot 5 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c12-tribulation-vortex.webp" srcset="/assets/img/w960/shot-c12-tribulation-vortex.webp 960w, /assets/img/shot-c12-tribulation-vortex.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="A storm vortex opens beside Na Tra among purple ruins" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Chapter 12: the Heavenly Tribulation</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="5" data-caption="Boss, phase 2: the Warden Beast of the Sea Prison" aria-label="Open screenshot 6 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-boss-prisonbeast-phase2.webp" alt="A boss turned red in its second phase, struck by Na Tra's spear" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="5" data-caption="Boss, phase 2: the Warden Beast of the Sea Prison" aria-label="Open screenshot 6 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-boss-prisonbeast-phase2.webp" srcset="/assets/img/w960/shot-boss-prisonbeast-phase2.webp 960w, /assets/img/shot-boss-prisonbeast-phase2.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="A boss turned red in its second phase, struck by Na Tra's spear" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Boss, phase 2: Ngục Hải Trấn Thú</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="6" data-caption="Chapter 9: lion dance at the birthday feast" aria-label="Open screenshot 7 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c09-birthday-lion-dance.webp" alt="A lion-dance costume and a shadow enemy at a festival courtyard" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="6" data-caption="Chapter 9: lion dance at the birthday feast" aria-label="Open screenshot 7 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-c09-birthday-lion-dance.webp" srcset="/assets/img/w960/shot-c09-birthday-lion-dance.webp 960w, /assets/img/shot-c09-birthday-lion-dance.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="A lion-dance costume and a shadow enemy at a festival courtyard" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Chapter 9: lion dance at the birthday feast</span>
 </li>
 <li style="flex: none; width: min(720px, 86%); scroll-snap-align: start; display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="shot" data-shot="7" data-caption="Prologue: tiled rooftops in the rain" aria-label="Open screenshot 8 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-prologue-rooftops.webp" alt="Blue tiled rooftops in the rain under a clouded moon" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
+<button type="button" class="shot" data-shot="7" data-caption="Prologue: tiled rooftops in the rain" aria-label="Open screenshot 8 of 8" style="display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #4A382E; cursor: zoom-in; background-color: #0E0A09; overflow: hidden"><img src="/assets/img/shot-prologue-rooftops.webp" srcset="/assets/img/w960/shot-prologue-rooftops.webp 960w, /assets/img/shot-prologue-rooftops.webp 1920w" sizes="(max-width: 840px) 86vw, 720px" alt="Blue tiled rooftops in the rain under a clouded moon" width="1920" height="1080" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></button>
 <span style="font-size: 15px; color: #C4B5A2">Prologue: tiled rooftops in the rain</span>
 </li>
 </ul>
@@ -523,11 +524,11 @@ const meta = {
 .shot:hover{outline:2px solid #E8B23A;outline-offset:3px}
 .hero{position:relative;overflow:hidden;background-color:#1A1412}
 .lx{position:absolute;left:0;right:0;top:0;height:720px;background-repeat:repeat-x;background-size:auto 720px;background-position:0 0;image-rendering:pixelated}
-.lx-far{background-image:url(/assets/img/hero-far.png);animation:driftA 50s ease-in-out infinite alternate}
-.lx-mid{background-image:url(/assets/img/hero-mid.png);animation:driftB 50s ease-in-out infinite alternate}
-.lx-near{background-image:url(/assets/img/hero-near.png);animation:driftC 50s ease-in-out infinite alternate}
-.lx-fg{background-image:url(/assets/img/hero-fg.png);animation:driftD 50s ease-in-out infinite alternate}
-.lx-fgtop{background-image:url(/assets/img/hero-fg-top.png);animation:driftB 50s ease-in-out infinite alternate}
+.lx-far{background-image:url(/assets/img/hero-far.webp);animation:driftA 50s ease-in-out infinite alternate}
+.lx-mid{background-image:url(/assets/img/hero-mid.webp);animation:driftB 50s ease-in-out infinite alternate}
+.lx-near{background-image:url(/assets/img/hero-near.webp);animation:driftC 50s ease-in-out infinite alternate}
+.lx-fg{background-image:url(/assets/img/hero-fg.webp);animation:driftD 50s ease-in-out infinite alternate}
+.lx-fgtop{background-image:url(/assets/img/hero-fg-top.webp);animation:driftB 50s ease-in-out infinite alternate}
 @keyframes driftA{
 to{background-position:-30px 0}
 }
@@ -541,16 +542,17 @@ to{background-position:-170px 0}
 to{background-position:-280px 0}
 }
 .hero-scrim{position:absolute;left:0;right:0;top:0;bottom:0;background-image:linear-gradient(90deg,rgba(26,20,18,.97) 0%,rgba(26,20,18,.93) 24%,rgba(26,20,18,.6) 45%,rgba(26,20,18,0) 66%)}
-.spr-hero{display:block;width:auto;height:560px;max-width:100%;object-fit:contain;transform:scaleX(-1);filter:drop-shadow(0 14px 22px rgba(0,0,0,.5))}
+.spr-fly{width:492px;height:582px;background:url(/assets/img/hero-natra-fly.webp) 0 0/3936px 582px no-repeat;animation:flyCycle .72s steps(8) infinite;transform:scaleX(-1);filter:drop-shadow(0 14px 22px rgba(0,0,0,.5))}
+@keyframes flyCycle{to{background-position:-3936px 0}}
 .hero-hd{position:relative;display:flex;justify-content:center;align-items:flex-end}
 .hero-float{animation:heroFloat 3.6s ease-in-out infinite}
 .hero-breathe{transform-origin:50% 100%;animation:heroBreathe 2.4s ease-in-out infinite}
 .hero-aura{position:absolute;left:50%;top:42%;width:78%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(240,85,58,.55) 0%,rgba(232,178,58,.22) 38%,rgba(240,85,58,0) 68%);filter:blur(6px);animation:heroAura 3.6s ease-in-out infinite;pointer-events:none}
-@keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
 @keyframes heroBreathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.008,1.018)}}
 @keyframes heroAura{0%,100%{opacity:.75;scale:1}50%{opacity:1;scale:1.08}}
-.no-motion .hero-float,.no-motion .hero-breathe,.no-motion .hero-aura{animation:none}
-@media (prefers-reduced-motion:reduce){.hero-float,.hero-breathe,.hero-aura{animation:none}}
+.no-motion .hero-float,.no-motion .hero-breathe,.no-motion .hero-aura,.no-motion .spr-fly{animation:none}
+@media (prefers-reduced-motion:reduce){.hero-float,.hero-breathe,.hero-aura,.spr-fly{animation:none}}
 .bob{animation:bob 1.8s steps(4,end) infinite alternate}
 @keyframes bob{
 from{transform:translateY(0)}
@@ -566,7 +568,8 @@ to{transform:translateY(-12px)}
 .lx{top:auto;bottom:0}
 .hero-art{top:auto !important;bottom:0;height:480px !important}
 .hero-scrim{background-image:linear-gradient(180deg,#1A1412 0%,#1A1412 calc(100% - 480px),rgba(26,20,18,0) calc(100% - 360px),rgba(26,20,18,0) calc(100% - 80px),rgba(26,20,18,.6) 100%)}
-.spr-hero{width:auto;height:380px}
+.spr-fly{width:328px;height:388px;background-size:2624px 388px;animation-name:flyCyclePhone}
+@keyframes flyCyclePhone{to{background-position:-2624px 0}}
 }
 .fmedia{position:relative;height:420px;overflow:hidden;background-color:#FBE7D4}
 .fx{position:absolute;display:block}

@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { webPage } from '../lib/schema';
 const meta0 = { title: 'Privacy Policy — Na Tra: Defy Fate', description: 'How Na Tra: Defy Fate handles your data: what is collected, how it is used and shared, how long it is kept, your rights, children and how to contact us.' };
-// Kept out of search results until the reviewed final text replaces the [DRAFT] placeholders.
+// Written from what the game and the site actually do (no account, analytics, ads or purchases).
+// Kept out of search results until a lawyer or privacy service has reviewed it: then set FINAL = true.
 const FINAL = false;
 const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy', path: '/privacy/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/privacy/')] };
 ---
@@ -11,17 +12,16 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy'
 <main id="main" class="paper tex-paper" style="flex: none">
 <article style="padding: 40px 24px 96px">
 <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Privacy Policy</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Privacy Policy</span></nav>
 <div class="enter" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
 <span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #8A5A00">LEGAL</span>
 <h1 style="margin: 0; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.1; font-weight: 800; color: #1A1412">Privacy Policy</h1>
 <img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
-<p style="margin: 6px 0 0; color: #6B5E55">Last updated: [DATE]</p>
+<p style="margin: 6px 0 0; color: #6B5E55">Last updated: 26 November 2026</p>
 </div>
-<p style="margin: 0; align-self: flex-start; font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; border: 1px dashed #6B5E55; color: #6B5E55">[DRAFT. Have a lawyer or a privacy service review this page before publishing. The App Store privacy labels and the Google Play Data safety section must match it.]</p>
 <div style="padding: 20px 24px; background-color: #FBF3E0; border: 1px solid #8A5A00; display: flex; align-items: flex-start; gap: 16px">
 <img src="/assets/orn/seal-red.svg" alt="" width="72" height="72" style="display: block; flex: none; width: 44px; height: 44px">
-<p style="margin: 0"><strong>In short:</strong> we don't require an account, your save stays on your device, and we only receive what you send us through the support form. [CONFIRM ANALYTICS AND CRASH REPORTING BEFORE PUBLISHING]</p>
+<p style="margin: 0"><strong>In short:</strong> we don't require an account, the game collects no analytics and shows no ads, your save stays on your device, and we only receive what you choose to send us.</p>
 </div>
 <nav class="noprint" aria-label="Contents" style="padding: 20px 24px; border: 1px solid #B8A27E; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #8A5A00">CONTENTS</span>
@@ -40,38 +40,41 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy'
 </nav>
 <section id="s1" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">1. Who we are</h2>
-<p style="margin: 0">[LEGAL ENTITY NAME], [ADDRESS], {SITE.contactEmail}. We make Na Tra: Defy Fate.</p>
+<p style="margin: 0">Na Tra: Defy Fate is made by {SITE.developer}, an independent developer based in Vietnam. You can reach us at <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
 </section>
 <section id="s2" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">2. Data we collect</h2>
 <p style="margin: 0">The game does not ask you to create an account. Your progress is saved on your device.</p>
-<p style="margin: 0">If you write to us through the support form, we receive what you enter there: your email address, your device details and your description.</p>
-<p style="margin: 0">[IF UNITY ANALYTICS OR CRASH REPORTING IS ENABLED: list the data types, the purpose and the provider, Unity Technologies]</p>
+<p style="margin: 0">The game sends nothing to us: it has no analytics, no crash reporting, no ads, no in-app purchases and no online features.</p>
+<p style="margin: 0">If you write to us by email or through the support form (which opens your own email app), we receive what you send: your email address and any device details, description and screenshots you include.</p>
 </section>
 <section id="s3" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">3. How we use it</h2>
-<p style="margin: 0">To answer your message and to fix the problem you reported. [ADD ANALYTICS PURPOSES IF ENABLED]</p>
+<p style="margin: 0">Only to answer your message and to fix the problem you reported. We do not sell your data and do not use it for advertising.</p>
 </section>
 <section id="s4" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">4. Sharing with third parties</h2>
-<p style="margin: 0">Apple and Google distribute the game and apply their own privacy policies. [ADD UNITY IF ENABLED] [LINKS TO EACH POLICY]</p>
+<p style="margin: 0">Apple and Google distribute the game and handle downloads under their own privacy policies (<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a>).</p>
+<p style="margin: 0">Our mailbox is hosted by Google (Gmail). This website is hosted by Vercel, which processes standard request data such as your IP address to deliver the pages (<a href="https://vercel.com/legal/privacy-policy" rel="noopener">Vercel privacy policy</a>).</p>
+<p style="margin: 0">If you press play on a trailer, the video loads from YouTube in privacy-enhanced mode, under Google's privacy policy. We share your data with no one else.</p>
 </section>
 <section id="s5" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">5. Storage and retention</h2>
-<p style="margin: 0">[WHERE SUPPORT MESSAGES ARE STORED AND FOR HOW LONG]</p>
+<p style="margin: 0">Your game save stays on your device; uninstalling the game deletes it.</p>
+<p style="margin: 0">Support emails stay in our mailbox for as long as we need them to resolve your request, and no longer than 12 months after the last message, unless you ask us to delete them sooner.</p>
 </section>
 <section id="s6" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">6. Your rights</h2>
 <p style="margin: 0">You can ask us for a copy of the data we hold about you, or ask us to delete it.</p>
-<p style="margin: 0">[GDPR, CCPA AND VIETNAM'S DECREE 13/2023/ND-CP: WORDING TO BE CONFIRMED BY COUNSEL]</p>
+<p style="margin: 0">Depending on where you live (for example under the GDPR in the EU, the CCPA in California or Decree 13/2023/ND-CP in Vietnam), you may also have the right to correct your data, to object to or restrict its use, and to complain to your data protection authority. Write to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> and we will reply within 30 days.</p>
 </section>
 <section id="s7" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">7. Children</h2>
-<p style="margin: 0">The game may appeal to players under 13. We do not knowingly collect personal data from children. [COPPA WORDING TO BE CONFIRMED BY COUNSEL]</p>
+<p style="margin: 0">The game may appeal to players under 13. It collects no personal data from anyone. If a child has written to us, a parent or guardian can ask us to delete that message at <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
 </section>
 <section id="s8" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">8. Cookies on this website</h2>
-<p style="margin: 0">[WEB ANALYTICS AND COOKIES, IF ANY]</p>
+<p style="margin: 0">This website sets no cookies and uses no analytics or tracking. The YouTube trailer player loads only when you press play.</p>
 </section>
 <section id="s9" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">9. Changes to this policy</h2>
@@ -79,7 +82,7 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy'
 </section>
 <section id="s10" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">10. Contact</h2>
-<p style="margin: 0">{SITE.contactEmail}</p>
+<p style="margin: 0"><a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
 </section>
 </div>
 </article>

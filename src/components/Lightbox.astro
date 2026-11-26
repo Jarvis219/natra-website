@@ -1,0 +1,124 @@
+---
+/**
+ * Click-to-enlarge viewer for the images of a gallery. Every <img> inside a <figure> under one of `groups`
+ * (CSS selectors of the sections, e.g. "#screenshots") opens here at full size with its figcaption;
+ * the arrows (buttons, ← →, swipe) step through that section only. Esc, the close button or a click on the
+ * dark backdrop closes it and gives focus back to the picture. Without JavaScript the gallery is unchanged.
+ */
+interface Props {
+  groups: string[];
+}
+const { groups } = Astro.props;
+---
+<dialog id="lightbox" class="lb" aria-label="Image viewer" tabindex="-1" autofocus data-groups={groups.join(',')}>
+<div class="lb-stage">
+<img class="lb-img" src="data:," alt="" decoding="async">
+<p class="lb-cap"><span class="lb-text"></span><span class="lb-count" aria-hidden="true"></span></p>
+</div>
+<button type="button" class="lb-btn lb-close" aria-label="Close"><img class="px" src="/assets/img/kit-close.png" alt="" width="42" height="40"></button>
+<button type="button" class="lb-btn lb-prev" aria-label="Previous image"><img class="px" src="/assets/img/kit-arrow-left.png" alt="" width="41" height="39"></button>
+<button type="button" class="lb-btn lb-next" aria-label="Next image"><img class="px" src="/assets/img/kit-arrow-right.png" alt="" width="41" height="39"></button>
+</dialog>
+
+<script>
+  const dlg = document.getElementById('lightbox') as HTMLDialogElement | null;
+  if (dlg && typeof dlg.showModal === 'function') {
+    const big = dlg.querySelector<HTMLImageElement>('.lb-img')!;
+    const text = dlg.querySelector<HTMLElement>('.lb-text')!;
+    const count = dlg.querySelector<HTMLElement>('.lb-count')!;
+    let list: HTMLImageElement[] = [];
+    let at = 0;
+    let opener: HTMLElement | null = null;
+
+    const show = (i: number) => {
+      at = (i + list.length) % list.length;
+      const img = list[at];
+      big.src = img.src;   // the full-size file (the tile may show its 960 px srcset copy)
+      big.alt = img.alt;
+      big.width = Number(img.getAttribute('width')) || 0;
+      big.height = Number(img.getAttribute('height')) || 0;
+      text.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent?.trim() ?? '';
+      count.textContent = `${at + 1} / ${list.length}`;
+      dlg.classList.toggle('lb-single', list.length < 2);
+      // warm the neighbours so stepping is instant
+      for (const d of [-1, 1]) {
+        const n = list[(at + d + list.length) % list.length];
+        if (n && n.loading === 'lazy') n.loading = 'eager';
+      }
+    };
+
+    for (const sel of (dlg.dataset.groups ?? '').split(',').filter(Boolean)) {
+      const imgs = [...document.querySelectorAll<HTMLImageElement>(`${sel} figure > img`)];
+      imgs.forEach((img, i) => {
+        img.classList.add('lb-thumb');
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        img.setAttribute('aria-haspopup', 'dialog');
+        const open = () => {
+          list = imgs;
+          opener = img;
+          show(i);
+          dlg.showModal();
+        };
+        img.addEventListener('click', open);
+        img.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+        });
+      });
+    }
+
+    dlg.querySelector('.lb-prev')!.addEventListener('click', () => show(at - 1));
+    dlg.querySelector('.lb-next')!.addEventListener('click', () => show(at + 1));
+    dlg.querySelector('.lb-close')!.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); show(at - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); show(at + 1); }
+    });
+    // a click on the backdrop (the dialog itself or the empty stage), not on the picture or a button, closes
+    dlg.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === dlg || t.classList.contains('lb-stage')) dlg.close();
+    });
+    let x0 = 0, y0 = 0;
+    dlg.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    dlg.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(at + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+    dlg.addEventListener('close', () => {
+      document.documentElement.classList.remove('lb-open');
+      opener?.focus();
+    });
+    new MutationObserver(() => document.documentElement.classList.toggle('lb-open', dlg.open)).observe(dlg, { attributes: true, attributeFilter: ['open'] });
+  }
+</script>
+
+<style is:global>
+.lb-thumb{cursor:zoom-in;transition:filter .18s ease,outline-color .18s ease;outline:2px solid transparent;outline-offset:3px}
+.lb-thumb:hover{filter:brightness(1.08)}
+.lb-thumb:focus-visible{outline-color:#E8B23A}
+html.lb-open{overflow:hidden}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#F3E6CC}
+.lb::backdrop{background-color:rgba(12,9,8,.97)}
+.lb:focus{outline:none}
+.lb[open]{display:flex;align-items:center;justify-content:center;animation:lbIn .18s ease-out}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lb-stage{box-sizing:border-box;width:100%;height:100%;padding:72px 88px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.lb-img{display:block;max-width:100%;max-height:calc(100% - 56px);width:auto;height:auto;object-fit:contain;border:2px solid #4A382E;background-color:#120E0C;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lb-cap{margin:0;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:6px 16px;text-align:center;font-size:16px;color:#F3E6CC}
+.lb-count{font-family:'Silkscreen',monospace;font-size:12px;color:#E8B23A}
+.lb-btn{position:absolute;display:flex;align-items:center;justify-content:center;width:56px;height:56px;padding:0;border:0;background:transparent;cursor:pointer;transition:transform .15s ease,filter .15s ease}
+.lb-btn:hover{transform:scale(1.08);filter:brightness(1.15)}
+.lb-btn:focus-visible{outline:2px solid #E8B23A;outline-offset:2px}
+.lb-close{top:14px;right:16px}
+.lb-prev{left:16px;top:50%;translate:0 -50%}
+.lb-next{right:16px;top:50%;translate:0 -50%}
+.lb-single .lb-prev,.lb-single .lb-next,.lb-single .lb-count{display:none}
+@media (max-width:700px){
+.lb-stage{padding:64px 12px 84px}
+.lb-prev,.lb-next{top:auto;bottom:16px;translate:none}
+.lb-prev{left:calc(50% - 72px)}
+.lb-next{right:calc(50% - 72px)}
+}
+@media (prefers-reduced-motion:reduce){.lb[open]{animation:none}.lb-btn,.lb-thumb{transition:none}}
+</style>

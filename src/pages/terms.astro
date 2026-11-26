@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { webPage } from '../lib/schema';
 const meta0 = { title: 'Terms of Use — Na Tra: Defy Fate', description: 'The terms for playing Na Tra: Defy Fate: your licence to play, fair play, purchases, fan-game status, disclaimers, liability and how to contact us.' };
-// Kept out of search results until the reviewed final text replaces the [DRAFT] placeholders.
+// Written from what the game and the site actually do (no account, analytics, ads or purchases).
+// Kept out of search results until a lawyer or privacy service has reviewed it: then set FINAL = true.
 const FINAL = false;
 const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', path: '/terms/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/terms/')] };
 ---
@@ -11,17 +12,16 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', 
 <main id="main" class="paper tex-paper" style="flex: none">
 <article style="padding: 40px 24px 96px">
 <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Terms of Use</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Terms of Use</span></nav>
 <div class="enter" style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
 <span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #8A5A00">LEGAL</span>
 <h1 style="margin: 0; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.1; font-weight: 800; color: #1A1412">Terms of Use</h1>
 <img class="brush" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
-<p style="margin: 6px 0 0; color: #6B5E55">Last updated: [DATE]</p>
+<p style="margin: 6px 0 0; color: #6B5E55">Last updated: 26 November 2026</p>
 </div>
-<p style="margin: 0; align-self: flex-start; font-family: 'Silkscreen', monospace; font-size: 11px; padding: 3px 8px; border: 1px dashed #6B5E55; color: #6B5E55">[DRAFT. This page shows the layout and the section list only. The terms themselves need a lawyer.]</p>
 <div style="padding: 20px 24px; background-color: #FBF3E0; border: 1px solid #8A5A00; display: flex; align-items: flex-start; gap: 16px">
 <img src="/assets/orn/seal-red.svg" alt="" width="72" height="72" style="display: block; flex: none; width: 44px; height: 44px">
-<p style="margin: 0"><strong>In short:</strong> [ONE-SENTENCE SUMMARY, TO BE WRITTEN ONCE THE TERMS ARE FINAL]</p>
+<p style="margin: 0"><strong>In short:</strong> play and enjoy the game yourself, don't copy, resell or tamper with it, and remember it is an independent fan game provided as it is.</p>
 </div>
 <nav class="noprint" aria-label="Contents" style="padding: 20px 24px; border: 1px solid #B8A27E; display: flex; flex-direction: column; gap: 6px">
 <span style="font-family: 'Silkscreen', monospace; font-size: 11px; color: #8A5A00">CONTENTS</span>
@@ -40,31 +40,35 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', 
 </nav>
 <section id="s1" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">1. Agreeing to these terms</h2>
-<p style="margin: 0">By installing or playing Na Tra: Defy Fate you agree to these terms. [WORDING TO BE CONFIRMED BY COUNSEL]</p>
+<p style="margin: 0">By installing or playing Na Tra: Defy Fate you agree to these terms. If you do not agree, please do not install or play the game.</p>
+<p style="margin: 0">The terms of the App Store or Google Play, wherever you got the game, also apply.</p>
 </section>
 <section id="s2" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">2. Your licence to play</h2>
-<p style="margin: 0">[PERSONAL, NON-COMMERCIAL LICENCE WORDING]</p>
+<p style="margin: 0">We give you a personal, non-exclusive, non-transferable and revocable licence to install and play the game on devices you own or control, for your own non-commercial entertainment.</p>
+<p style="margin: 0">You may not copy, modify, decompile, resell, rent or redistribute the game or its art, music and text, except where the law allows it. Streaming your play and sharing videos and screenshots of it is welcome.</p>
 </section>
 <section id="s3" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">3. Fair play</h2>
-<p style="margin: 0">[RULES OF CONDUCT, IF ANY]</p>
+<p style="margin: 0">The game is single-player and works offline. Please don't use it to break the law, and don't try to extract, alter or redistribute its code or assets.</p>
 </section>
 <section id="s4" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">4. Ownership and fan-game status</h2>
-<p style="margin: 0">[TO BE WRITTEN WITH COUNSEL. The game is an independent fan game and its rights position is not settled yet.]</p>
+<p style="margin: 0">Na Tra: Defy Fate is an independent fan game inspired by the Chinese legend of Nezha. The legend is traditional folklore; the game's code, pixel art, music and text are original work by {SITE.developer}.</p>
+<p style="margin: 0">The game is not affiliated with, endorsed by or sponsored by any film studio or rights holder. If you believe something in the game infringes your rights, write to <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a> and we will look into it promptly.</p>
 </section>
 <section id="s5" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">5. Purchases</h2>
-<p style="margin: 0">The game currently has no ads and no in-app purchases. [UPDATE IF THAT CHANGES]</p>
+<p style="margin: 0">The game currently has no ads and no in-app purchases. Any payment for the game itself is handled by Apple or Google under their terms, including refunds. If we add purchases later, we will update these terms first.</p>
 </section>
 <section id="s6" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">6. Disclaimers</h2>
-<p style="margin: 0">[DISCLAIMER WORDING]</p>
+<p style="margin: 0">The game is provided "as is" and "as available". We work to keep it fun and free of bugs, but we cannot promise that it will run without errors or on every device, or that a save will never be lost.</p>
 </section>
 <section id="s7" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">7. Limits of liability</h2>
-<p style="margin: 0">[LIABILITY WORDING]</p>
+<p style="margin: 0">To the fullest extent the law allows, we are not liable for indirect or consequential losses arising from the game, and our total liability is limited to the amount you paid for it.</p>
+<p style="margin: 0">Nothing in these terms limits the rights you have as a consumer that the law does not allow to be limited.</p>
 </section>
 <section id="s8" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">8. Changes to these terms</h2>
@@ -72,11 +76,11 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', 
 </section>
 <section id="s9" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">9. Governing law</h2>
-<p style="margin: 0">[JURISDICTION]</p>
+<p style="margin: 0">These terms are governed by the laws of Vietnam. Disputes go to the competent courts of Vietnam, unless the consumer law of your country lets you bring a claim where you live.</p>
 </section>
 <section id="s10" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">10. Contact</h2>
-<p style="margin: 0">{SITE.contactEmail}</p>
+<p style="margin: 0"><a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p>
 </section>
 </div>
 </article>

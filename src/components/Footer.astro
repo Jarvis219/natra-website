@@ -1,5 +1,5 @@
 ---
-import { SITE, SOCIALS, TRAILER } from '../config';
+import { SITE, LIVE_SOCIALS, TRAILER } from '../config';
 
 const col = "flex: 1 1 140px; display: flex; flex-direction: column; gap: 4px";
 const head = "font-family: 'Silkscreen', monospace; font-size: 11px; color: #E8B23A; margin-bottom: 6px";
@@ -50,12 +50,12 @@ const isMail = (s: string) => s.includes('@');
   ? <a class="footlink" href={`mailto:${SITE.supportEmail}`} style={row}>{SITE.supportEmail}</a>
   : <span style={row}>{SITE.supportEmail}</span>}
 </nav>
+{LIVE_SOCIALS.length > 0 && (
 <nav aria-label="Social" style={col}>
 <span style={head}>FOLLOW</span>
-{SOCIALS.map((s) => s.url
-  ? <a class="footlink" href={s.url} rel="me noopener" target="_blank" style={row}>{s.label}</a>
-  : <span style={row}>{s.label}</span>)}
+{LIVE_SOCIALS.map((s) => <a class="footlink" href={s.url} rel="me noopener" target="_blank" style={row}>{s.label}</a>)}
 </nav>
+)}
 </div>
 <div style="padding-top: 24px; border-top: 1px solid #4A382E; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 13px">
 <p style="margin: 0; flex: 2 1 420px; max-width: 720px">Na Tra: Defy Fate is an independent fan game inspired by Chinese mythology. It is not affiliated with, endorsed by or sponsored by any film studio or rights holder.</p>

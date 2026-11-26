@@ -15,11 +15,11 @@ export const SITE = {
   locale: 'en_US',
   lang: 'en',
   themeColor: '#1A1412',
-  developer: '[DEVELOPER NAME]',
-  year: '[YEAR]',
-  supportEmail: '[SUPPORT EMAIL]',
-  contactEmail: '[CONTACT EMAIL]',
-  pressEmail: '[PRESS EMAIL]',
+  developer: 'Jarvis Studio',
+  year: '2026',
+  supportEmail: 'jarvis.219.studio@gmail.com',
+  contactEmail: 'jarvis.219.studio@gmail.com',
+  pressEmail: 'jarvis.219.studio@gmail.com',
   responseTime: '[RESPONSE TIME]',
   /** Default social image (1200x630), relative to the site root. */
   ogImage: '/og/default.jpg',
@@ -52,7 +52,8 @@ export const STORES = {
   googlePlay: '',
 };
 
-/** Social profiles. The label is shown as is while the URL is '' (a reminder to fill it). */
+/** Social profiles. Only the ones with a URL are shown (footer column, Social rows, schema sameAs);
+ *  with none, those blocks are hidden. */
 export const SOCIALS: { label: string; url: string; schema: boolean }[] = [
   { label: '[YOUTUBE]', url: '', schema: true },
   { label: '[TIKTOK]', url: '', schema: true },
@@ -83,3 +84,6 @@ export const NAV = [
 ];
 
 export const abs = (path: string) => new URL(path, SITE_URL + '/').href;
+
+/** The social profiles that are live (have a URL). */
+export const LIVE_SOCIALS = SOCIALS.filter((s) => s.url);

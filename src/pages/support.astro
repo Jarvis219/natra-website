@@ -1,5 +1,6 @@
 ---
 import SocialInline from '../components/SocialInline.astro';
+import { LIVE_SOCIALS } from '../config';
 import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import Faq from '../components/Faq.astro';
@@ -76,7 +77,7 @@ const faqs = [
  },
  {
   "q": "What data do you collect?",
-  "a": "See the <a href=\"/privacy/\">Privacy Policy</a>. [CONFIRM ANALYTICS AND CRASH REPORTING]",
+  "a": "None from the game: it has no analytics, no crash reporting and no ads, and your save stays on your device. We only receive what you send us. See the <a href=\"/privacy/\">Privacy Policy</a>.",
   "open": false
  },
  {
@@ -94,7 +95,7 @@ const meta = { ...meta0, active: 'support', breadcrumbs: [{ name: 'Support', pat
 <section class="tex-paper" style="position: relative; overflow: hidden; padding: 40px 24px 48px">
 
 <div class="enter" style="position: relative; max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
-<nav aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Support</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb" style="font-size: 15px"><a href="/">Home</a><span aria-hidden="true" style="color: #6B5E55"> / </span><span aria-current="page" style="color: #6B5E55">Support</span></nav>
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; max-width: 820px">
 <span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; color: #8A5A00">SUPPORT</span>
 <h1 style="margin: 0; font-size: clamp(30px, 3.4vw, 44px); line-height: 1.15; font-weight: 800; color: #1A1412">Help &amp; Support</h1>
@@ -224,7 +225,7 @@ const meta = { ...meta0, active: 'support', breadcrumbs: [{ name: 'Support', pat
 <dl style="margin: 0; display: flex; flex-direction: column">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-top: 1px solid #B8A27E"><dt style="color: #6B5E55">Email</dt><dd style="margin: 0; font-weight: 700">{SITE.supportEmail}</dd></div>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-top: 1px solid #B8A27E"><dt style="color: #6B5E55">We usually reply within</dt><dd style="margin: 0; font-weight: 700">{SITE.responseTime}</dd></div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-top: 1px solid #B8A27E"><dt style="color: #6B5E55">Social</dt><dd style="margin: 0; font-weight: 700"><SocialInline /></dd></div>
+{LIVE_SOCIALS.length > 0 && (<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; padding: 12px 0; border-top: 1px solid #B8A27E"><dt style="color: #6B5E55">Social</dt><dd style="margin: 0; font-weight: 700"><SocialInline /></dd></div>)}
 </dl>
 </div>
 </div>

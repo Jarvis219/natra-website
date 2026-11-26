@@ -5,12 +5,17 @@
 import sharp from 'sharp';
 import opentype from 'opentype.js';
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, rmSync, copyFileSync, statSync, writeFileSync, readFileSync } from 'node:fs';
+import { mkdirSync, rmSync, copyFileSync, statSync, writeFileSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const PUB = 'public';
 const IMG = join(PUB, 'assets/img');
 const BRAND = join(PUB, 'assets/brand');
+
+// counts from the chapter data, so the chapters card never drifts from the site
+const CH = JSON.parse(readFileSync('src/data/chapters.json', 'utf8'));
+const CHAPTERS = CH.filter((c) => /^C\d+$/.test(c.id)).length;
+const BOSSES = CH.filter((c) => (typeof c.boss === 'string' ? c.boss : c.boss?.en ?? '').trim()).length;
 
 // ---------- social cards ----------
 // default: the key art with the wordmark. Sections: the wordmark, the section's name and one line, on the left;
@@ -22,7 +27,7 @@ const OG = {
   default: { src: 'og-default-art.webp', dir: 'assets-src' },
   story: { src: 'paint-pearls.webp', theme: 'paper', title: 'STORY', line: 'Two swapped pearls. One child the town fears.' },
   characters: { src: 'cover-1920x1080.png', dir: 'assets-src', crop: [700, 0, 1220], dim: 0.55, hero: true, title: 'CHARACTERS', line: 'Heroes, rivals and immortals of the myth.' },
-  chapters: { src: 'og-chapters-art.webp', dir: 'assets-src', title: '20 CHAPTERS', line: '18 bosses, from the sea to the Heavenly Tribulation.' },
+  chapters: { src: 'og-chapters-art.webp', dir: 'assets-src', title: `${CHAPTERS} CHAPTERS`, line: `${BOSSES} bosses, from the sea to the Heavenly Tribulation.` },
   media: { src: 'og-media-art.webp', dir: 'assets-src', crop: [0, 150, 1700], title: 'MEDIA', line: 'Screenshots, trailer and art.' },
   news: { src: 'cover-1920x1080.png', dir: 'assets-src', crop: [0, 0, 1700], title: 'NEWS', line: 'Devlogs, updates and launch news.' },
   guide: { src: 'og-guide-art.webp', dir: 'assets-src', crop: [0, 300, 1400], title: 'GUIDE', line: 'Controls, combos, skills and Demon Form.' },
@@ -108,6 +113,21 @@ async function ogCard(name, { src, dir = IMG, crop, theme = 'dark', title, line,
 mkdirSync(join(PUB, 'og'), { recursive: true });
 for (const [name, cfg] of Object.entries(OG)) await ogCard(name, cfg);
 console.log('og cards:', Object.keys(OG).length);
+
+// ---------- responsive copies ----------
+// public/assets/img/w960/*.webp: a 960 px wide copy of every large picture, for srcset on the galleries
+// (a gallery tile is ~400 px; phones and the grid load these, the lightbox opens the full file).
+// 1920 px game captures are the 960x540 game at 2x, so halving them with nearest keeps every pixel crisp.
+mkdirSync(join(IMG, 'w960'), { recursive: true });
+let w960 = 0;
+for (const f of readdirSync(IMG)) {
+  if (!f.endsWith('.webp') || f.startsWith('hero-')) continue;   // hero-* are the landing's parallax strips
+  const { width } = await sharp(join(IMG, f)).metadata();
+  if (width < 1500) continue;
+  await sharp(join(IMG, f)).resize({ width: 960, kernel: width === 1920 ? 'nearest' : 'lanczos3' }).webp({ quality: 82 }).toFile(join(IMG, 'w960', f));
+  w960++;
+}
+console.log('w960 copies:', w960);
 
 // ---------- press kit ----------
 const KIT = join(PUB, 'press-kit');

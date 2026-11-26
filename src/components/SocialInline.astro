@@ -1,7 +1,7 @@
 ---
-import { SOCIALS } from '../config';
-// "YouTube · TikTok · Facebook" with links once SOCIALS has URLs.
+import { LIVE_SOCIALS } from '../config';
+// "YouTube · TikTok · Facebook": the live profiles, linked (callers hide their row while there are none).
 ---
-{SOCIALS.map((s, i) => (
-  <>{i > 0 && ' · '}{s.url ? <a href={s.url} rel="me noopener" target="_blank">{s.label}</a> : s.label}</>
+{LIVE_SOCIALS.map((s, i) => (
+  <>{i > 0 && ' · '}<a href={s.url} rel="me noopener" target="_blank">{s.label}</a></>
 ))}
