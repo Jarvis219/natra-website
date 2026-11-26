@@ -25,8 +25,11 @@ const p = Astro.props;
 const noindex = p.noindex || process.env.NOINDEX === '1';
 const path = Astro.url.pathname.replace(/^\/(vi|zh|ko|es|ru)(?=\/)/, '');
 const canonical = abs(path);
-const image = abs(p.image ?? SITE.ogImage);
-const imageAlt = p.imageAlt ?? 'Na Tra rides his fire wheels over the sea toward a cliffside city at sunset';
+const imagePath = p.image ?? SITE.ogImage;
+const image = abs(imagePath);
+const imageAlt = p.imageAlt ?? (imagePath === SITE.ogImage
+  ? 'Na Tra lunges with his fire spear as a blue dragon rises from the waves'
+  : p.title);
 const ready = LANGUAGES.filter((l) => l.ready);
 const alt = (code: string) => abs(code === 'en' ? path : `/${code}${path}`);
 
