@@ -1,7 +1,7 @@
 // Generates the derived images the site links to, so they stay in step with the art:
 //   public/og/*.jpg           1200x630 social cards (art + wordmark), one per section
 //   public/press-kit/...      logo PNGs, icon, key art and screenshots, plus one ZIP of everything
-// Run after changing the art or the wordmark: `npm run assets`. The output is committed.
+// Run after changing the art or the wordmark: `pnpm assets`. The output is committed.
 import sharp from 'sharp';
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, rmSync, copyFileSync, statSync, writeFileSync } from 'node:fs';

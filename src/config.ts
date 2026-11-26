@@ -1,5 +1,5 @@
 // Site-wide facts. Fill the "[...]" values before launch: they are printed on the pages as they are,
-// and `npm run build` lists every bracket placeholder still left in the output (scripts/check-dist.mjs).
+// and `pnpm build` lists every bracket placeholder still left in the output (scripts/check-dist.mjs).
 
 /** Production origin, no trailing slash. Set SITE_URL in the deploy environment, or change the fallback here. */
 export const SITE_URL = (import.meta.env.SITE_URL ?? process.env.SITE_URL ?? 'https://natra.example').replace(/\/$/, '');

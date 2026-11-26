@@ -56,7 +56,7 @@ for (const lang of ['vi', 'zh', 'ko', 'es', 'ru']) {
   try {
     const d = JSON.parse(readFileSync(`src/i18n/${lang}.json`, 'utf8'));
     const todo = Object.values(d).filter((v) => !v).length;
-    if (todo) warns.push(`${lang}: ${todo} of ${Object.keys(d).length} strings untranslated (npm run i18n, then fill src/i18n/${lang}.json)`);
+    if (todo) warns.push(`${lang}: ${todo} of ${Object.keys(d).length} strings untranslated (pnpm i18n, then fill src/i18n/${lang}.json)`);
   } catch { warns.push(`${lang}: src/i18n/${lang}.json missing`); }
 }
 if (site.endsWith('.example')) warns.unshift(`site URL is still the placeholder ${site}: build with SITE_URL=https://your-domain`);
