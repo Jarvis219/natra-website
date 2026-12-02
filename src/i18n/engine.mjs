@@ -131,6 +131,7 @@ export function translate(html, lang, dict, path) {
   root.querySelector('meta[property="og:locale"]')?.setAttribute('content', OG_LOCALE[lang] ?? lang);
   if (lang === 'vi') {
     for (const img of root.querySelectorAll('img[src="/assets/brand/wordmark-en.svg"]')) img.setAttribute('src', '/assets/brand/wordmark-vi.svg');
+    for (const img of root.querySelectorAll('img[src="/assets/brand/wordmark-compact.svg"]')) img.setAttribute('src', '/assets/brand/wordmark-compact-vi.svg');
   }
   return { html: '<!DOCTYPE html>' + root.toString().replace(/^<!DOCTYPE html>/i, ''), missing };
 }

@@ -87,7 +87,7 @@ const faqs = [
  }
 ];
 import { webPage, faqPage } from '../lib/schema';
-const meta0 = { title: 'Help & Support — Na Tra: Defy Fate', description: 'Help for Na Tra: Defy Fate: answers about saves, controls, languages, purchases and battery, how to report a bug and how to delete your data.' };
+const meta0 = { title: 'Help & Support — Nezha: Defy Fate', description: 'Help for Nezha: Defy Fate: answers about saves, controls, languages, purchases and battery, how to report a bug and how to delete your data.' };
 const meta = { ...meta0, active: 'support', breadcrumbs: [{ name: 'Support', path: '/support/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/support/'), ...faqPage(faqs)] };
 ---
 <Base {...meta}>
@@ -294,7 +294,7 @@ const meta = { ...meta0, active: 'support', breadcrumbs: [{ name: 'Support', pat
     }
     const lines = ['bug-platform', 'bug-device', 'bug-os', 'bug-version', 'bug-cat'].map((k) => `${k.replace('bug-', '')}: ${data.get(k) ?? ''}`);
     const body = `${data.get('bug-desc') ?? ''}\n\n${lines.join('\n')}\n\nReply to: ${data.get('bug-email') ?? ''}`;
-    location.href = `mailto:${to}?subject=${encodeURIComponent('Na Tra bug report: ' + (data.get('bug-cat') ?? ''))}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:${to}?subject=${encodeURIComponent('Nezha bug report: ' + (data.get('bug-cat') ?? ''))}&body=${encodeURIComponent(body)}`;
   });
 </script>
 </Base>

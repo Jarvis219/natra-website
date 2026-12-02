@@ -1,16 +1,16 @@
 ---
-title: 'Announcing Na Tra: Defy Fate'
-description: 'Na Tra: Defy Fate is a 2D pixel-art action adventure based on the Nezha myth, coming to iOS and Android. Here is what we are making and why.'
+title: 'Announcing Nezha: Defy Fate'
+description: 'Nezha: Defy Fate is a 2D pixel-art action adventure based on the Nezha myth, coming to iOS and Android. Here is what we are making and why.'
 date: 2026-11-25
 category: devlog
 cover: /assets/img/keyart-cover.webp
-coverAlt: 'Key art: Na Tra on a rooftop with his spear, a sea dragon behind him at sunset'
+coverAlt: 'Key art: Nezha on a rooftop with his spear, a sea dragon behind him at sunset'
 draft: true
 ---
 
 <!-- DRAFT: check every line before setting draft: false. -->
 
-**Na Tra: Defy Fate** is a 2D pixel-art action adventure inspired by the Chinese myth of Nezha, the child born with a demon's fire who decides his own fate.
+**Nezha: Defy Fate** is a 2D pixel-art action adventure inspired by the Chinese myth of Nezha, the child born with a demon's fire who decides his own fate.
 
 ## What you will play
 

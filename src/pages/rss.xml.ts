@@ -7,7 +7,7 @@ export async function GET(context: APIContext) {
   const all = await posts();
   return rss({
     title: `${SITE.name} — News`,
-    description: 'News, devlogs and updates for Na Tra: Defy Fate.',
+    description: 'News, devlogs and updates for Nezha: Defy Fate.',
     site: context.site!,
     items: all.map((p) => ({
       title: p.data.title,

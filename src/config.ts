@@ -5,10 +5,10 @@
 export const SITE_URL = (import.meta.env.SITE_URL ?? process.env.SITE_URL ?? 'https://natra.example').replace(/\/$/, '');
 
 export const SITE = {
-  name: 'Na Tra: Defy Fate',
+  name: 'Nezha: Defy Fate',
   /** Vietnamese title of the game, used as alternateName in structured data. */
   nameVi: 'Na Tra: Nghịch Mệnh',
-  shortName: 'Na Tra',
+  shortName: 'Nezha',
   tagline: 'Pixel-Art Mythic Action Adventure',
   description:
     'A 2D pixel-art action adventure based on the Chinese myth of Nezha. Fight sea demons with spear, sash and fire wheels across 20 chapters on iOS and Android.',
@@ -40,7 +40,7 @@ export const SITE = {
  */
 export const TRAILER = {
   youtubeId: '',
-  title: 'Na Tra: Defy Fate — Gameplay Trailer',
+  title: 'Nezha: Defy Fate — Gameplay Trailer',
   length: '',
   duration: '',
   uploadDate: '',

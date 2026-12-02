@@ -14,8 +14,8 @@ const news = defineCollection({
     category: z.enum(['update', 'devlog', 'event']),
     /** Cover image under public/, 16:9 works best. Also the social image for the post. */
     cover: z.string().default('/assets/img/keyart-cover.webp'),
-    coverAlt: z.string().default('Na Tra on a rooftop with his spear, a sea dragon behind him at sunset'),
-    author: z.string().default('The Na Tra team'),
+    coverAlt: z.string().default('Nezha on a rooftop with his spear, a sea dragon behind him at sunset'),
+    author: z.string().default('The Nezha team'),
     /** Version number for patch notes, e.g. "1.0.2". */
     version: z.string().optional(),
     /** Drafts are built in `astro dev` only. */

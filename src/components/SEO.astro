@@ -28,7 +28,7 @@ const canonical = abs(path);
 const imagePath = p.image ?? SITE.ogImage;
 const image = abs(imagePath);
 const imageAlt = p.imageAlt ?? (imagePath === SITE.ogImage
-  ? 'Na Tra lunges with his fire spear as a blue dragon rises from the waves'
+  ? 'Nezha lunges with his fire spear as a blue dragon rises from the waves'
   : p.title);
 const ready = LANGUAGES.filter((l) => l.ready);
 const alt = (code: string) => abs(code === 'en' ? path : `/${code}${path}`);
