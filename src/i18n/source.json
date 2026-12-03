@@ -796,7 +796,7 @@
  "Show or hide the boss of Chapter 12": [
   "/chapters/"
  ],
- "Boss: Heavenly Tribulation — Ninefold Thunder Formation": [
+ "Boss: the Thunder Warden, then the Heavenly Tribulation — Ninefold Thunder Formation": [
   "/chapters/"
  ],
  "EPILOGUE": [
@@ -828,6 +828,12 @@
   "/chapters/"
  ],
  "“The old man has not closed the book yet. Half the story remains — the half that begins with a lotus.”": [
+  "/chapters/"
+ ],
+ "Show or hide the boss of Chapter 13": [
+  "/chapters/"
+ ],
+ "Boss: Admiral Hammerjaw": [
   "/chapters/"
  ],
  "A caped figure on a cliff looks toward a mountain gate": [
@@ -1323,7 +1329,7 @@
  "How to Play: Controls, Combos &amp; Tips — Nezha: Defy Fate": [
   "/guide/"
  ],
- "How to play Nezha: Defy Fate: touch and keyboard controls, combos, flying on the fire wheels, the 6 skills, Demon Form, Cultivation and boss tips.": [
+ "How to play Nezha: Defy Fate: touch and keyboard controls, combos, flying on the fire wheels, the 7 skills, Demon Form, Cultivation and boss tips.": [
   "/guide/"
  ],
  "How to Play: Controls, Combos & Tips — Nezha: Defy Fate": [
@@ -1356,7 +1362,7 @@
  "Flying with the fire wheels": [
   "/guide/"
  ],
- "The 6 skills and their 5 levels": [
+ "The 7 skills and their 5 levels": [
   "/guide/"
  ],
  "Spirit jade and Cultivation": [
@@ -1386,7 +1392,7 @@
  "The big button, bottom right.": [
   "/guide/"
  ],
- "Dash, Parry, Jump.": [
+ "Dash, Jump, Team Strike.": [
   "/guide/"
  ],
  "The three buttons beside it.": [
@@ -1452,7 +1458,7 @@
  "Dash": [
   "/guide/"
  ],
- "Parry": [
+ "Team Strike": [
   "/guide/"
  ],
  "Interact": [
@@ -1503,10 +1509,10 @@
  "STEP 4": [
   "/guide/"
  ],
- "Parry to refill": [
+ "Fire and ice together": [
   "/guide/"
  ],
- "Parry at the right moment. Landed hits and parries fill the flame bar under your health.": [
+ "From Chapter 7, press I and Ao Bing appears at your side: his ice wave freezes the foes in front, then your fire blast hits all around. Landed hits fill the flame bar under your health.": [
   "/guide/"
  ],
  "Nezha skims over the sea on two flaming wheels, spear levelled": [
@@ -1527,7 +1533,7 @@
  "The wheels unlock as the story goes on. Until then the button is dim, with a padlock.": [
   "/guide/"
  ],
- "Six moves can be trained from level 0 to level 5 under Training ▸ Moves. Each level costs spirit jade and coins.": [
+ "Seven moves can be trained from level 0 to level 5 under Training ▸ Moves. Each level costs spirit jade and coins.": [
   "/guide/"
  ],
  "Each level adds": [
@@ -1573,6 +1579,12 @@
   "/guide/"
  ],
  "Lasts 2 seconds longer": [
+  "/guide/"
+ ],
+ "+10% damage, +10% reach": [
+  "/guide/"
+ ],
+ "The freeze lasts half as long again": [
   "/guide/"
  ],
  "In the Guide and on the HUD, the R skill is listed as Fire-Tipped Spear. In Training it is called Fire palm.": [
@@ -1647,10 +1659,16 @@
  "+15% energy gained": [
   "/guide/"
  ],
- "Five levels each, 25 in total. The panel on the left shows your realm, which starts at Mortal Body, and your total level.": [
+ "Lifesteal": [
   "/guide/"
  ],
- "Training screen: Nezha on a lotus pedestal beside five upgradable stats": [
+ "Heals 2% of the damage you deal": [
+  "/guide/"
+ ],
+ "Five levels each, 30 in total. The panel on the left shows your realm, which starts at Mortal Body, and your total level.": [
+  "/guide/"
+ ],
+ "Training screen: Nezha on a lotus pedestal beside six upgradable stats": [
   "/guide/"
  ],
  "Training ▸ Body, from the English build.": [
@@ -1662,13 +1680,16 @@
  "Shielded bosses shrug off basic attacks. Open them with a heavy strike or down + attack.": [
   "/guide/"
  ],
- "Land hits and parries to fill the flame bar, then spend it on Demon Form once you have it.": [
+ "Land hits to fill the flame bar, then spend it on Demon Form once you have it.": [
   "/guide/"
  ],
  "The stronger a skill, the longer its cooldown. Raise Mastery in Training to shorten Q, E and R.": [
   "/guide/"
  ],
  "Every boss has a second phase. Do not spend everything on the first.": [
+  "/guide/"
+ ],
+ "Boss fights are long. Train Lifesteal and every hit heals you a little.": [
   "/guide/"
  ],
  "Nezha: Defy Fate — Pixel-Art Nezha Action Game for Mobile": [
@@ -1747,10 +1768,10 @@
  "03 · BOSSES": [
   "/"
  ],
- "18 legendary bosses": [
+ "19 legendary bosses": [
   "/"
  ],
- "18 bosses stand in your way. Each one has a second phase and its own dialogue.": [
+ "19 bosses stand in your way. Each one has a second phase and its own dialogue.": [
   "/"
  ],
  "Animated: Nezha unleashes a three-headed, six-armed ultimate skill": [
@@ -2029,7 +2050,7 @@
  "Touch controls on a phone, 19.5:9 (Vietnamese build)": [
   "/media/"
  ],
- "Training screen: Nezha beside five upgradable stats": [
+ "Training screen: Nezha beside six upgradable stats": [
   "/media/"
  ],
  "Training: five body stats, five levels each": [
@@ -2292,7 +2313,7 @@
  "Glide, strike while flying and cross each zone your own way.": [
   "/press/"
  ],
- "18 bosses.": [
+ "19 bosses.": [
   "/press/"
  ],
  "Each has a second phase and its own dialogue.": [
