@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { webPage } from '../lib/schema';
 const meta0 = { title: 'Terms of Use — Nezha: Defy Fate', description: 'The terms for playing Nezha: Defy Fate: your licence to play, fair play, purchases, fan-game status, disclaimers, liability and how to contact us.' };
-// Written from what the game and the site actually do (no account, analytics, ads or purchases).
+// Written from what the game and the site actually do (no account, analytics or ads; one in-app purchase, handled by the store).
 // Kept out of search results until a lawyer or privacy service has reviewed it: then set FINAL = true.
 const FINAL = false;
 const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', path: '/terms/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/terms/')] };
@@ -59,7 +59,8 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Terms of Use', 
 </section>
 <section id="s5" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">5. Purchases</h2>
-<p style="margin: 0">The game currently has no ads and no in-app purchases. Any payment for the game itself is handled by Apple or Google under their terms, including refunds. If we add purchases later, we will update these terms first.</p>
+<p style="margin: 0">The prologue and chapters 1 to 3 are free. One in-app purchase, Full Game, unlocks chapters 4 to 20 for good on the account that bought it; it is a one-time purchase, with no subscription. The game has no ads.</p>
+<p style="margin: 0">Apple or Google takes the payment under its own terms, and handles refunds. If a purchase does not show up, use Restore Purchase on the offer screen, or write to us.</p>
 </section>
 <section id="s6" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">6. Disclaimers</h2>

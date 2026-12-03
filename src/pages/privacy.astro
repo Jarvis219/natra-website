@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { webPage } from '../lib/schema';
 const meta0 = { title: 'Privacy Policy — Nezha: Defy Fate', description: 'How Nezha: Defy Fate handles your data: what is collected, how it is used and shared, how long it is kept, your rights, children and how to contact us.' };
-// Written from what the game and the site actually do (no account, analytics, ads or purchases).
+// Written from what the game and the site actually do (no account, analytics or ads; one in-app purchase, handled by the store).
 // Kept out of search results until a lawyer or privacy service has reviewed it: then set FINAL = true.
 const FINAL = false;
 const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy', path: '/privacy/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/privacy/')] };
@@ -45,7 +45,8 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy'
 <section id="s2" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">2. Data we collect</h2>
 <p style="margin: 0">The game does not ask you to create an account. Your progress is saved on your device.</p>
-<p style="margin: 0">The game sends nothing to us: it has no analytics, no crash reporting, no ads, no in-app purchases and no online features.</p>
+<p style="margin: 0">The game sends nothing to us: it has no analytics, no crash reporting, no ads and no online features.</p>
+<p style="margin: 0">The game has one in-app purchase, Full Game. Apple or Google takes the payment; we never receive your name, card or payment details. The game only asks the store whether this device's account owns Full Game, and remembers the answer on your device.</p>
 <p style="margin: 0">If you write to us by email or through the support form (which opens your own email app), we receive what you send: your email address and any device details, description and screenshots you include.</p>
 </section>
 <section id="s3" class="sec" style="display: flex; flex-direction: column; gap: 12px">

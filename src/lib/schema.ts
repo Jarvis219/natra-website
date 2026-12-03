@@ -57,7 +57,8 @@ export function videoGame(screenshots: string[]) {
     author: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
     ...(stores.length ? { sameAs: stores } : {}),
-    // Add `offers` (price, priceCurrency) here once the price is final: Google needs it for rich results.
+    // free to download; the full game is one in-app purchase (US$3.99), which schema.org has no field for
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: stores.length ? 'https://schema.org/InStock' : 'https://schema.org/PreOrder' },
   };
 }
 
