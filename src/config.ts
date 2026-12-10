@@ -48,7 +48,7 @@ export const TRAILER = {
 
 /** Store pages. Leave '' until the listing is live: the badge then points at the download section. */
 export const STORES = {
-  appStore: '',
+  appStore: 'https://apps.apple.com/us/app/nezha-defy-fate/id6844444262',
   googlePlay: '',
 };
 
