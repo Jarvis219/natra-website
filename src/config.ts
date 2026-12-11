@@ -20,7 +20,7 @@ export const SITE = {
   supportEmail: 'jarvis.219.studio@gmail.com',
   contactEmail: 'jarvis.219.studio@gmail.com',
   pressEmail: 'jarvis.219.studio@gmail.com',
-  responseTime: '[RESPONSE TIME]',
+  responseTime: '2 business days',
   /** Default social image (1200x630), relative to the site root. */
   ogImage: '/og/default.jpg',
   /** X/Twitter handle without @, or '' if none. */

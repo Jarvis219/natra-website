@@ -15,7 +15,7 @@ const news = defineCollection({
     /** Cover image under public/, 16:9 works best. Also the social image for the post. */
     cover: z.string().default('/assets/img/keyart-cover.webp'),
     coverAlt: z.string().default('Nezha on a rooftop with his spear, a sea dragon behind him at sunset'),
-    author: z.string().default('The Nezha team'),
+    author: z.string().default('Jarvis Studio team'),
     /** Version number for patch notes, e.g. "1.0.2". */
     version: z.string().optional(),
     /** Drafts are built in `astro dev` only. */
