@@ -3,6 +3,7 @@ import SEO, { type Props as SeoProps } from '../components/SEO.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import PixelSnap from '../components/PixelSnap.astro';
+import Analytics from '@vercel/analytics/astro';
 import { SITE } from '../config';
 import '../styles/global.css';
 
@@ -47,5 +48,6 @@ const { active, preload = [], bare = false, ...seo } = Astro.props;
 </div>
 )}
 <PixelSnap />
+<Analytics />
 </body>
 </html>

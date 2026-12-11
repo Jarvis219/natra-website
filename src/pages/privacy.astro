@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { webPage } from '../lib/schema';
 const meta0 = { title: 'Privacy Policy — Nezha: Defy Fate', description: 'How Nezha: Defy Fate handles your data: what is collected, how it is used and shared, how long it is kept, your rights, children and how to contact us.' };
-// Written from what the game and the site actually do (no account, analytics or ads; one in-app purchase, handled by the store).
+// Written from what the game and the site actually do (no account, analytics or ads in the game; cookieless Vercel Web Analytics on the site; one in-app purchase, handled by the store).
 // Kept out of search results until a lawyer or privacy service has reviewed it: then set FINAL = true.
 const FINAL = false;
 const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy', path: '/privacy/' }], jsonld: [webPage('WebPage', meta0.title, meta0.description, '/privacy/')] };
@@ -75,7 +75,7 @@ const meta = { ...meta0, noindex: !FINAL, breadcrumbs: [{ name: 'Privacy Policy'
 </section>
 <section id="s8" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">8. Cookies on this website</h2>
-<p style="margin: 0">This website sets no cookies and uses no analytics or tracking. The YouTube trailer player loads only when you press play.</p>
+<p style="margin: 0">This website sets no cookies. It uses Vercel Web Analytics, which counts page visits without cookies and without identifying you. The YouTube trailer player loads only when you press play.</p>
 </section>
 <section id="s9" class="sec" style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 24px; line-height: 1.25; font-weight: 800; color: #1A1412">9. Changes to this policy</h2>

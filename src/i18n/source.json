@@ -2567,7 +2567,7 @@
  "8. Cookies on this website": [
   "/privacy/"
  ],
- "This website sets no cookies and uses no analytics or tracking. The YouTube trailer player loads only when you press play.": [
+ "This website sets no cookies. It uses Vercel Web Analytics, which counts page visits without cookies and without identifying you. The YouTube trailer player loads only when you press play.": [
   "/privacy/"
  ],
  "9. Changes to this policy": [

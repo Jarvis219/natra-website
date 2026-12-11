@@ -681,7 +681,7 @@
  "7. Children": "7. 儿童",
  "The game may appeal to players under 13. It collects no personal data from anyone. If a child has written to us, a parent or guardian can ask us to delete that message at <0>jarvis.219.studio@gmail.com</0>.": "本游戏可能吸引 13 岁以下的玩家。游戏不会收集任何人的个人数据。如果有儿童给我们写过信，其父母或监护人可以通过 <0>jarvis.219.studio@gmail.com</0> 要求我们删除该消息。",
  "8. Cookies on this website": "8. 本网站的 Cookie",
- "This website sets no cookies and uses no analytics or tracking. The YouTube trailer player loads only when you press play.": "本网站不设置 Cookie，也不使用任何分析或跟踪工具。YouTube 预告片播放器只会在你点击播放时加载。",
+ "This website sets no cookies. It uses Vercel Web Analytics, which counts page visits without cookies and without identifying you. The YouTube trailer player loads only when you press play.": "本网站不设置 Cookie。网站使用 Vercel Web Analytics 统计页面访问量，不使用 Cookie，也不会识别你的身份。YouTube 预告片播放器只会在你点击播放时加载。",
  "9. Changes to this policy": "9. 本政策的变更",
  "We will post any change on this page and update the date at the top.": "如有任何变更，我们将在本页面公布，并更新页首的日期。",
  "10. Contact": "10. 联系方式",
