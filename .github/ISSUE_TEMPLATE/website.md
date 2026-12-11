@@ -1,6 +1,6 @@
 ---
 name: Lỗi website / Website issue
-about: Trang hỏng, chữ sai, bản dịch lỗi trên natra-defy-fate.vercel.app
+about: Trang hỏng, chữ sai, bản dịch lỗi trên nezhadefyfate.com
 labels: website
 ---
 
