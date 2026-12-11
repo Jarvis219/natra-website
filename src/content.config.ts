@@ -9,9 +9,10 @@ const news = defineCollection({
     title: z.string().max(90),
     /** Shown on cards and used as the meta description (aim for 120-160 characters). */
     description: z.string().max(200),
+    /** Publish date. A future date schedules the post: it goes live on the first daily build on or after that day (UTC). */
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
-    category: z.enum(['update', 'devlog', 'event']),
+    category: z.enum(['update', 'devlog', 'guide', 'lore', 'event']),
     /** Cover image under public/, 16:9 works best. Also the social image for the post. */
     cover: z.string().default('/assets/img/keyart-cover.webp'),
     /** Social share image, 1200×630 JPG or PNG under public/ (WebP covers do not show on Facebook, Zalo or iMessage). Falls back to /og/news.jpg when the cover is not a JPG or PNG. */

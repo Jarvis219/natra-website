@@ -9,7 +9,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "assets": "node scripts/build-assets.mjs",
-    "i18n": "astro build && node scripts/i18n-extract.mjs"
+    "i18n": "NEWS_ALL=1 astro build && node scripts/i18n-extract.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

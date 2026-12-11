@@ -111,6 +111,26 @@ async function ogCard(name, { src, dir = IMG, crop, theme = 'dark', title, line,
 }
 
 mkdirSync(join(PUB, 'og'), { recursive: true });
+
+// News cards: every post whose front matter sets `ogImage: /og/news-<slug>.jpg` and whose card does not exist
+// yet gets one: its cover on the right, the category and the post title on the left.
+// `pnpm assets news` makes only these (quick, for a new post); a full run also makes the section cards below.
+const NEWS = 'src/content/news';
+const front = (f) => Object.fromEntries([...readFileSync(join(NEWS, f), 'utf8').split('---')[1].matchAll(/^(\w+):\s*(.*)$/gm)]
+  .map(([, k, v]) => [k, v.trim().replace(/^(['"])(.*)\1$/, '$2').replace(/''/g, "'")]));
+let newsCards = 0;
+for (const f of readdirSync(NEWS).filter((x) => x.endsWith('.md'))) {
+  const d = front(f);
+  const m = d.ogImage?.match(/^\/og\/(news-[\w-]+)\.jpg$/);
+  if (!m || !d.cover?.startsWith('/assets/img/')) continue;
+  try { statSync(join(PUB, 'og', `${m[1]}.jpg`)); continue; } catch {}
+  const label = { update: 'UPDATE', devlog: 'DEVLOG', guide: 'GUIDE', lore: 'LORE', event: 'EVENT' }[d.category] ?? 'NEWS';
+  await ogCard(m[1], { src: d.cover.replace('/assets/img/', ''), title: label, line: d.title });
+  newsCards++;
+}
+console.log('news cards:', newsCards);
+if (process.argv[2] === 'news') process.exit(0);
+
 for (const [name, cfg] of Object.entries(OG)) await ogCard(name, cfg);
 console.log('og cards:', Object.keys(OG).length);
 
