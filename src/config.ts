@@ -11,7 +11,7 @@ export const SITE = {
   shortName: 'Nezha',
   tagline: 'Pixel-Art Mythic Action Adventure',
   description:
-    'A 2D pixel-art action adventure based on the Chinese myth of Nezha. Fight sea demons with spear, sash and fire wheels across 20 chapters on iOS and Android.',
+    'A 2D pixel-art action adventure based on the Chinese myth of Nezha. Fight sea demons with spear, sash and fire wheels across 20 chapters. Out now on iPhone and iPad.',
   locale: 'en_US',
   lang: 'en',
   themeColor: '#1A1412',

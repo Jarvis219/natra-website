@@ -9,7 +9,7 @@ const all = await posts();
 const [f, ...rest] = all;
 const meta0 = {
   title: 'News, Devlogs & Updates — Nezha: Defy Fate',
-  description: 'News, devlogs, patch notes and events for Nezha: Defy Fate, the pixel-art Nezha action adventure for iOS and Android. Newest first.',
+  description: 'News, devlogs, patch notes and events for Nezha: Defy Fate, the pixel-art Nezha action adventure for iPhone, iPad and soon Android. Newest first.',
 };
 const list = all.length ? [{ '@type': 'ItemList', itemListElement: all.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(postUrl(p)), name: p.data.title })) }] : [];
 const meta = { ...meta0, active: 'news', image: '/og/news.jpg', noindex: all.length === 0, breadcrumbs: [{ name: 'News', path: '/news/' }], jsonld: [webPage('CollectionPage', meta0.title, meta0.description, '/news/'), ...list] };

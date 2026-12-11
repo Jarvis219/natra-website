@@ -268,7 +268,7 @@
   "/press/",
   "/support/"
  ],
- "A 2D pixel-art action adventure inspired by Chinese mythology, for iOS and Android.": [
+ "A 2D pixel-art action adventure inspired by Chinese mythology, for iPhone and iPad, with Android coming soon.": [
   "/404.html",
   "/chapters/",
   "/characters/",
@@ -1014,7 +1014,7 @@
   "/news/out-now-on-the-app-store/",
   "/story/"
  ],
- "On iOS and Android. No account, no connection needed.": [
+ "Out now on iPhone and iPad, Android coming soon. No account, no connection needed.": [
   "/chapters/",
   "/characters/",
   "/characters/na-tra/",
@@ -1051,7 +1051,8 @@
   "/",
   "/media/",
   "/news/out-now-on-the-app-store/",
-  "/story/"
+  "/story/",
+  "/support/"
  ],
  "Characters: Nezha, Ao Bing, Li Jing — Nezha: Defy Fate": [
   "/characters/"
@@ -1755,7 +1756,7 @@
  "Nezha: Defy Fate — Pixel-Art Nezha Action Game for Mobile": [
   "/"
  ],
- "A 2D pixel-art action adventure based on the Chinese myth of Nezha. Fight sea demons with spear, sash and fire wheels across 20 chapters on iOS and Android.": [
+ "A 2D pixel-art action adventure based on the Chinese myth of Nezha. Fight sea demons with spear, sash and fire wheels across 20 chapters. Out now on iPhone and iPad.": [
   "/"
  ],
  "Nezha: Defy Fate — Pixel-Art Mythic Action Adventure": [
@@ -2053,7 +2054,7 @@
  "Which platforms is it on?": [
   "/"
  ],
- "iOS and Android, played in landscape. A browser version on CrazyGames will follow later.": [
+ "iPhone and iPad, played in landscape. Android is coming soon, and a browser version on CrazyGames will follow later.": [
   "/"
  ],
  "Can I play offline?": [
@@ -2111,7 +2112,7 @@
   "/news/",
   "/news/out-now-on-the-app-store/"
  ],
- "Download free on iOS and Android. No account, no connection needed.": [
+ "Download free on iPhone and iPad, Android coming soon. No account, no connection needed.": [
   "/"
  ],
  "Key art: Nezha leaps over the sea on blazing fire wheels, spear raised toward the cliffside city": [
@@ -2120,7 +2121,7 @@
  "Screenshots, Trailer &amp; Artwork — Nezha: Defy Fate": [
   "/media/"
  ],
- "Screenshots, trailer, paintings and chapter art from Nezha: Defy Fate, a pixel-art action adventure based on the Nezha myth, for iOS and Android.": [
+ "Screenshots, trailer, paintings and chapter art from Nezha: Defy Fate, a pixel-art action adventure based on the Nezha myth, out now on iPhone and iPad.": [
   "/media/"
  ],
  "Screenshots, Trailer & Artwork — Nezha: Defy Fate": [
@@ -2271,7 +2272,7 @@
  "News, Devlogs &amp; Updates — Nezha: Defy Fate": [
   "/news/"
  ],
- "News, devlogs, patch notes and events for Nezha: Defy Fate, the pixel-art Nezha action adventure for iOS and Android. Newest first.": [
+ "News, devlogs, patch notes and events for Nezha: Defy Fate, the pixel-art Nezha action adventure for iPhone, iPad and soon Android. Newest first.": [
   "/news/"
  ],
  "News, Devlogs & Updates — Nezha: Defy Fate": [
@@ -2403,7 +2404,7 @@
  "Platforms": [
   "/press/"
  ],
- "iOS, Android. Web (CrazyGames) to follow.": [
+ "iOS (iPhone, iPad). Android coming soon; web (CrazyGames) to follow.": [
   "/press/"
  ],
  "Price": [
@@ -2442,7 +2443,7 @@
  "SHORT · 53 WORDS": [
   "/press/"
  ],
- "Nezha: Defy Fate is a 2D pixel-art action adventure for iOS and Android, inspired by Chinese mythology. Born carrying the Demon Orb and feared by his whole town, a rebellious boy-god takes up a flame-tipped spear and wheels of fire to fight demons, dragons and the heavens, and decide who he is.": [
+ "Nezha: Defy Fate is a 2D pixel-art action adventure for iPhone and iPad (Android coming soon), inspired by Chinese mythology. Born carrying the Demon Orb and feared by his whole town, a rebellious boy-god takes up a flame-tipped spear and wheels of fire to fight demons, dragons and the heavens, and decide who he is.": [
   "/press/"
  ],
  "LONG · 201 WORDS": [
@@ -2460,7 +2461,7 @@
  "At its heart is a friendship between the feared child and Ao Bing, a prince of the dragon clan, and one question: who decides what you are?": [
   "/press/"
  ],
- "It plays offline with no account, in six languages, on iOS and Android. A browser version on CrazyGames will follow.": [
+ "It plays offline with no account, in six languages, on iPhone and iPad. Android is coming soon, and a browser version on CrazyGames will follow.": [
   "/press/"
  ],
  "Features": [
@@ -2865,7 +2866,7 @@
  "Which devices can I play on?": [
   "/support/"
  ],
- "iOS and Android, in landscape. A browser version on CrazyGames will follow later.": [
+ "iPhone and iPad (iOS 15 or later), in landscape. Android is coming soon, and a browser version on CrazyGames will follow later.": [
   "/support/"
  ],
  "How long is the story?": [
@@ -3097,9 +3098,6 @@
   "/support/"
  ],
  "iOS 15 or later": [
-  "/support/"
- ],
- "[MIN ANDROID VERSION] or later": [
   "/support/"
  ],
  "Memory": [
