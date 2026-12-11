@@ -24,7 +24,7 @@ const related = all.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data
 const meta = {
   title: `${d.title} — ${SITE.name}`,
   description: d.description,
-  image: d.cover,
+  image: d.ogImage ?? (/\.(jpe?g|png)$/i.test(d.cover) ? d.cover : '/og/news.jpg'),
   imageAlt: d.coverAlt,
   type: 'article' as const,
   noindex: d.draft,

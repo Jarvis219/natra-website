@@ -4,6 +4,7 @@ description: 'Nezha: Defy Fate is out on the App Store. The prologue and the fir
 date: 2026-12-11
 category: update
 cover: /assets/img/keyart-cover.webp
+ogImage: /og/news-out-now.jpg
 coverAlt: 'Key art: Nezha on a rooftop with his spear, a sea dragon behind him at sunset'
 version: '1.0'
 ---

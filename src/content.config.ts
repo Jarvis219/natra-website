@@ -14,6 +14,8 @@ const news = defineCollection({
     category: z.enum(['update', 'devlog', 'event']),
     /** Cover image under public/, 16:9 works best. Also the social image for the post. */
     cover: z.string().default('/assets/img/keyart-cover.webp'),
+    /** Social share image, 1200×630 JPG or PNG under public/ (WebP covers do not show on Facebook, Zalo or iMessage). Falls back to /og/news.jpg when the cover is not a JPG or PNG. */
+    ogImage: z.string().optional(),
     coverAlt: z.string().default('Nezha on a rooftop with his spear, a sea dragon behind him at sunset'),
     author: z.string().default('Jarvis Studio team'),
     /** Version number for patch notes, e.g. "1.0.2". */
