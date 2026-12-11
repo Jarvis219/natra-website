@@ -31,6 +31,11 @@ const faqs = [
   "open": false
  },
  {
+  "q": "Can I turn off the beginner tips, or see them again?",
+  "a": "From version 1.0.1, yes: under Settings ▸ Gameplay ▸ Beginner hints. Turn it off and on again and every tip shows again from the start.",
+  "open": false
+ },
+ {
   "q": "Where is my save stored?",
   "a": "On your own device, in one of three save slots. There is no account.",
   "open": false
@@ -139,32 +144,35 @@ const meta = { ...meta0, active: 'support', breadcrumbs: [{ name: 'Support', pat
 <h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">CONTROLS</h3>
 <Faq {...faqs[3]} variant="paper" />
 <Faq {...faqs[4]} variant="paper" />
+<Faq {...faqs[5]} variant="paper" />
 </section>
 <section class="rv" style="display: flex; flex-direction: column; gap: 8px">
 <h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">SAVE &amp; PROGRESS</h3>
-<Faq {...faqs[5]} variant="paper" />
 <Faq {...faqs[6]} variant="paper" />
 <Faq {...faqs[7]} variant="paper" />
+<Faq {...faqs[8]} variant="paper" />
 </section>
 <section class="rv" style="display: flex; flex-direction: column; gap: 8px">
 <h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">PERFORMANCE &amp; BATTERY</h3>
-<Faq {...faqs[8]} variant="paper" />
 <Faq {...faqs[9]} variant="paper" />
+<Faq {...faqs[10]} variant="paper" />
 </section>
 <section class="rv" style="display: flex; flex-direction: column; gap: 8px">
 <h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">LANGUAGES</h3>
-<Faq {...faqs[10]} variant="paper" />
 <Faq {...faqs[11]} variant="paper" />
-</section>
-<section class="rv" style="display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">PURCHASES</h3>
 <Faq {...faqs[12]} variant="paper" />
 </section>
 <section class="rv" style="display: flex; flex-direction: column; gap: 8px">
-<h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">ACCOUNT &amp; DATA</h3>
+<h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">PURCHASES</h3>
 <Faq {...faqs[13]} variant="paper" />
 <Faq {...faqs[14]} variant="paper" />
 <Faq {...faqs[15]} variant="paper" />
+</section>
+<section class="rv" style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; padding-bottom: 10px; border-bottom: 2px solid #1A1412; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: .08em; font-weight: 400; color: #8A5A00">ACCOUNT &amp; DATA</h3>
+<Faq {...faqs[16]} variant="paper" />
+<Faq {...faqs[17]} variant="paper" />
+<Faq {...faqs[18]} variant="paper" />
 </section>
 </div>
 </div>
@@ -194,8 +202,8 @@ const meta = { ...meta0, active: 'support', breadcrumbs: [{ name: 'Support', pat
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="bug-version" style="font-weight: 700">Game version</label>
-<input id="bug-version" type="text" name="bug-version" placeholder="e.g. 1.0.0" style="width: 100%; min-height: 48px; padding: 0 14px; background-color: #FFFBF0; color: #1A1412; border: 1px solid #6B5E55; border-radius: 3px; font: inherit">
-<span style="font-size: 14px; color: #6B5E55">Find it in Settings ▸ About.</span>
+<input id="bug-version" type="text" name="bug-version" placeholder="e.g. 1.0.1" style="width: 100%; min-height: 48px; padding: 0 14px; background-color: #FFFBF0; color: #1A1412; border: 1px solid #6B5E55; border-radius: 3px; font: inherit">
+<span style="font-size: 14px; color: #6B5E55">Bottom right of the Settings screen (in 1.0: on the title screen).</span>
 </div>
 <div style="display: flex; flex-direction: column; gap: 6px">
 <label for="bug-cat" style="font-weight: 700">Category</label>
