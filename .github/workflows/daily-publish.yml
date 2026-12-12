@@ -4,6 +4,7 @@ name: Daily publish
 on:
   schedule:
     - cron: '5 0 * * *' # 00:05 UTC = 07:05 in Vietnam
+    - cron: '17 3 * * *' # 10:17 in Vietnam: a second run, GitHub sometimes delays or drops a scheduled run
   workflow_dispatch:
 jobs:
   redeploy:
