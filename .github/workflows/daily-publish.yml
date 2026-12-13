@@ -1,16 +1,39 @@
-# Rebuilds the site on Vercel every morning so scheduled news posts (a date in the future) go live on their day.
+# Rebuilds the site on Vercel so scheduled news posts (a date in the future) go live on their day.
 # The deploy hook URL is the repository secret VERCEL_DEPLOY_HOOK (Vercel project natra → Settings → Git → Deploy Hooks).
+#
+# GitHub runs scheduled workflows best effort: a run can be hours late or dropped (13 Dec 2026: both daily runs dropped).
+# So the schedule fires every hour, and each run only rebuilds when the newest post that is due is not live yet.
+# A post is due from 00:00 UTC on its date (07:00 in Vietnam), the same rule as isLive in src/lib/news.ts.
 name: Daily publish
 on:
   schedule:
-    - cron: '5 0 * * *' # 00:05 UTC = 07:05 in Vietnam
-    - cron: '17 3 * * *' # 10:17 in Vietnam: a second run, GitHub sometimes delays or drops a scheduled run
+    - cron: '7 * * * *' # every hour at :07 (off the top of the hour, when GitHub drops the most runs)
   workflow_dispatch:
+    inputs:
+      force:
+        description: 'Rebuild even if the newest due post is already live'
+        type: boolean
+        default: true
 jobs:
   redeploy:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Vercel production build
-        run: curl -fsS -X POST "$HOOK" > /dev/null
+      - uses: actions/checkout@v4
+      - name: Rebuild if the newest due post is missing
         env:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
+        run: |
+          today=$(date -u +%F)
+          slug=$(grep -H '^date:' src/content/news/*.md \
+            | sed -E 's#^src/content/news/(.*)\.md:date: *([0-9-]+).*#\2 \1#' \
+            | awk -v t="$today" '$1 <= t' | sort | tail -1 | cut -d' ' -f2)
+          url="https://nezhadefyfate.com/news/$slug/"
+          code=$(curl -s -o /dev/null -w '%{http_code}' "$url")
+          echo "newest due post: $slug -> $code"
+          if [ "$FORCE" = "true" ] || [ "$code" != "200" ]; then
+            curl -fsS -X POST "$HOOK" > /dev/null
+            echo "Vercel rebuild triggered"
+          else
+            echo "already live, nothing to do"
+          fi
