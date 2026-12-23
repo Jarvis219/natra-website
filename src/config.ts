@@ -39,12 +39,25 @@ export const SITE = {
  * duration is ISO 8601 (PT1M30S) for the VideoObject schema; length is what the page shows ("1:30").
  */
 export const TRAILER = {
-  youtubeId: '',
-  title: 'Nezha: Defy Fate — Gameplay Trailer',
-  length: '',
-  duration: '',
-  uploadDate: '',
+  youtubeId: 'pRFFMIvHkfM',
+  title: 'Nezha: Defy Fate — Official Trailer',
+  length: '0:50',
+  duration: 'PT50S',
+  uploadDate: '2026-12-23',
 };
+
+/**
+ * More videos on the Media page (under the trailer). Each loads its YouTube player only on click; the poster is a
+ * frame of the video kept in public/assets/img (no request to YouTube before that).
+ */
+export const VIDEOS: { youtubeId: string; kind: string; name: string; length: string; poster: string; alt: string }[] = [
+  { youtubeId: 'ot16ZRvsA_A', kind: 'The journey', name: '20 chapters', length: '0:30', poster: 'video-chapters', alt: 'Nezha fights through a chapter of the game, its title on screen' },
+  { youtubeId: 'jFcBL0kRCD4', kind: 'Story', name: 'Nezha and Ao Bing', length: '0:24', poster: 'video-rivals', alt: 'Nezha in fire and Ao Bing in ice face each other on a frozen sea' },
+  { youtubeId: '9qd8bN-EJ84', kind: 'Boss', name: 'Stone Guardian of the Sea Shrine', length: '0:15', poster: 'video-boss-c01', alt: 'The Stone Guardian of the Sea Shrine stands in a storm' },
+  { youtubeId: 'VRvXRWEQRLs', kind: 'Boss', name: 'Vengeful Ancient Tree', length: '0:15', poster: 'video-boss-c02', alt: 'The Vengeful Ancient Tree stands in a storm' },
+  { youtubeId: 'vztRkrGIe4c', kind: 'Boss', name: 'Sea Yaksha', length: '0:15', poster: 'video-boss-c03', alt: 'The Sea Yaksha stands in a storm with its trident' },
+  { youtubeId: 'j-O1CVwTVMA', kind: 'Boss', name: 'Warden Beast of the Sea Prison', length: '0:15', poster: 'video-boss-c06', alt: 'The Warden Beast of the Sea Prison stands in a storm' },
+];
 
 /** Store pages. Leave '' until the listing is live: the badge then points at the download section. */
 export const STORES = {

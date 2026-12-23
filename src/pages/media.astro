@@ -2,7 +2,7 @@
 import Lightbox from '../components/Lightbox.astro';
 import StoreBadge from '../components/StoreBadge.astro';
 import Base from '../layouts/Base.astro';
-import { TRAILER } from '../config';
+import { TRAILER, VIDEOS } from '../config';
 import { trailerVideo } from '../lib/schema';
 import { webPage } from '../lib/schema';
 // Turn on once the phone/desktop wallpaper art exists (and point the two download links at it).
@@ -62,6 +62,29 @@ const meta = { ...meta0, active: 'media', breadcrumbs: [{ name: 'Media', path: '
 <img class="px" src="/assets/img/kit-corner-br.png" alt="" width="42" height="45" style="position: absolute; right: -10px; bottom: -10px">
 </div>
 <p style="margin: 0; font-size: 15px; color: #C4B5A2">Gameplay trailer{TRAILER.length && ` · ${TRAILER.length}`} · The video loads only when you press play.</p>
+{VIDEOS.length > 0 && (
+<div class="rv" style="display: flex; flex-direction: column; gap: 20px; margin-top: 24px">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 800">More videos</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 24px">
+{VIDEOS.map((v) => (
+<li style="display: flex; flex-direction: column; gap: 10px">
+<button type="button" class="facade" aria-label={`Play: ${v.name}`} data-yt={v.youtubeId} style="position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #8A6A1E; overflow: hidden; cursor: pointer; background-color: #0E0A09">
+<img src={`/assets/img/${v.poster}.webp`} alt={v.alt} width="960" height="540" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(26,20,18,.22)"></span>
+<span class="play" aria-hidden="true" style="position: absolute; left: calc(50% - 28px); top: calc(50% - 28px); width: 56px; height: 56px; border-radius: 50%; background-color: #C8231E; border: 2px solid #E8B23A; display: flex; align-items: center; justify-content: center">
+<svg viewBox="0 0 24 24" width="22" height="22" style="fill: #FFF8EA; margin-left: 3px"><path d="M7 4.5v15l13-7.5z"></path></svg>
+</span>
+<span aria-hidden="true" style="position: absolute; right: 8px; bottom: 8px; padding: 2px 7px; font-size: 13px; font-weight: 700; color: #FFF8EA; background-color: rgba(14,10,9,.82)">{v.length}</span>
+</button>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: .06em; color: #E8B23A; text-transform: uppercase">{v.kind}</span>
+<span style="font-size: 17px; font-weight: 700; line-height: 1.3">{v.name}</span>
+</div>
+</li>
+))}
+</ul>
+</div>
+)}
 </div>
 </section>
 )}
