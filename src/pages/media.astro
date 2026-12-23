@@ -49,6 +49,7 @@ const meta = { ...meta0, active: 'media', breadcrumbs: [{ name: 'Media', path: '
 <img class="brush late" src="/assets/orn/brush-red.svg" alt="" width="240" height="18" style="display: block; width: 170px; height: 14px">
 </div>
 <div style="position: relative; width: 100%; padding: 10px; border: 2px solid #E8B23A; background-color: #120E0C">
+<div id="player-main" style="scroll-margin-top: 140px">
 <button type="button" class="facade" aria-label="Play the trailer" data-yt={TRAILER.youtubeId} style="position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #8A6A1E; overflow: hidden; cursor: pointer; background-color: #0E0A09">
 <img src="/assets/img/shot-mahoa-burst.webp" srcset="/assets/img/w960/shot-mahoa-burst.webp 960w, /assets/img/shot-mahoa-burst.webp 1920w" sizes="(max-width: 1248px) 100vw, 1200px" alt="Nezha bursts into Demon Form in a blaze of fire at the harbour" width="1920" height="1080" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
 <span aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(26,20,18,.32)"></span>
@@ -56,6 +57,7 @@ const meta = { ...meta0, active: 'media', breadcrumbs: [{ name: 'Media', path: '
 <svg viewBox="0 0 24 24" width="34" height="34" style="fill: #FFF8EA; margin-left: 4px"><path d="M7 4.5v15l13-7.5z"></path></svg>
 </span>
 </button>
+</div>
 <img class="px" src="/assets/img/kit-corner-tl.png" alt="" width="46" height="43" style="position: absolute; left: -10px; top: -10px">
 <img class="px" src="/assets/img/kit-corner-tr.png" alt="" width="46" height="44" style="position: absolute; right: -10px; top: -10px">
 <img class="px" src="/assets/img/kit-corner-bl.png" alt="" width="42" height="45" style="position: absolute; left: -10px; bottom: -10px">
@@ -68,7 +70,7 @@ const meta = { ...meta0, active: 'media', breadcrumbs: [{ name: 'Media', path: '
 <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 24px">
 {VIDEOS.map((v) => (
 <li style="display: flex; flex-direction: column; gap: 10px">
-<button type="button" class="facade" aria-label={`Play: ${v.name}`} data-yt={v.youtubeId} style="position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #8A6A1E; overflow: hidden; cursor: pointer; background-color: #0E0A09">
+<button type="button" class="facade" aria-label={`Play: ${v.name}`} data-yt={v.youtubeId} data-into="player-main" style="position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; padding: 0; border: 1px solid #8A6A1E; overflow: hidden; cursor: pointer; background-color: #0E0A09">
 <img src={`/assets/img/${v.poster}.webp`} alt={v.alt} width="960" height="540" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
 <span aria-hidden="true" style="position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(26,20,18,.22)"></span>
 <span class="play" aria-hidden="true" style="position: absolute; left: calc(50% - 28px); top: calc(50% - 28px); width: 56px; height: 56px; border-radius: 50%; background-color: #C8231E; border: 2px solid #E8B23A; display: flex; align-items: center; justify-content: center">
@@ -295,6 +297,7 @@ to{background-position:-1024px 0}
 .enter > *:nth-child(4){animation-delay:.24s}
 .drift{animation:inkDrift 90s linear infinite}
 .spark{position:absolute;bottom:-10px;width:6px;height:6px;opacity:0;animation:emberUp 8s linear infinite}
+.facade[aria-current="true"]{outline:3px solid #E8B23A;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){
 .enter > *,.rv,.brush,.brush.late,.drift,.facade .play,.faq[open] > p{animation:none}
 .spark{display:none}
