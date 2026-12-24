@@ -40,7 +40,7 @@ Our post on [caves, chests and ink paintings](/news/secrets-caves-chests-ink-pai
 
 - **Quests**: every quest you have started, marked Main or Side and by chapter. Pick one to see its description, its status (In progress or Done) and its reward.
 - **Painting**: the painting of each chapter and how many pieces you have found.
-- **Progress**: one row per chapter with quests done, painting pieces, areas found and a percentage, plus your coins, lore finds, play time, Good Name and total Completion.
+- **Progress**: one row per chapter with quests done, painting pieces, areas found and a percentage, plus your coins, play time, Good Name and total Completion.
 
 ## Chapter progress and Completion
 
@@ -56,7 +56,6 @@ Your total **Completion** is the average of all chapters. At the end of Part 1, 
 - **Lost Paintings:** +2 each.
 - **Chapter bosses:** +3 for each one you defeat.
 - **Jade chests:** the hardest chests to reach, behind walls only the Heavy strike breaks, give +2 along with spirit jade.
-- **Lore finds:** seashells, lore scrolls and notebook pages placed around the world add +1 the first time you find them.
 - **Rebuild Chentang Pass:** every place you rebuild adds more, from +3 to +8. The Rebuild screen calls it Renown. See [how to rebuild Chentang Pass](/news/rebuild-chentang-pass/).
 
 You can see your Good Name in the pause menu, on each save slot, in the Journal's Progress tab and in the summary at the end of every chapter, which shows how much you gained in that chapter.
@@ -65,7 +64,7 @@ You can see your Good Name in the pause menu, on each save slot, in the Journal'
 
 Good Name is not a currency. You do not spend it, and it does not lock any chapter, skill or ending. It is a record of how the town's view of Nezha changes as you play. For things you can spend, look at spirit jade and coins: our [Training guide](/news/training-guide-spirit-jade/) covers how to use them.
 
-That makes Good Name a quiet goal for players who like to finish things. Raise it by playing thoroughly: open the jade chests, pick up the lore, finish each painting.
+That makes Good Name a quiet goal for players who like to finish things. Raise it by playing thoroughly: open the jade chests, beat every boss, finish each painting.
 
 ## Quick tips
 

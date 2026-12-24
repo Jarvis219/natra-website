@@ -13977,9 +13977,6 @@
  "chests, jars and crates,": [
   "/news/completion-guide-100-percent/"
  ],
- "lore finds: seashells, scrolls and notebook pages,": [
-  "/news/completion-guide-100-percent/"
- ],
  "Good Name,": [
   "/news/completion-guide-100-percent/"
  ],
@@ -13992,7 +13989,7 @@
  "your difficulty, your time and your falls.": [
   "/news/completion-guide-100-percent/"
  ],
- "Bosses count only through the main quest, whose one objective is to defeat the chapter’s boss. The recap screens show chests, lore and Good Name as lines of their own, so they are recorded. They are just not part of the percentage.": [
+ "Bosses count only through the main quest, whose one objective is to defeat the chapter’s boss. The recap screens show chests and Good Name as lines of their own, so they are recorded. They are just not part of the percentage.": [
   "/news/completion-guide-100-percent/"
  ],
  "Chapters that count differently": [
@@ -24812,7 +24809,7 @@
  "<0>Painting</0>: the painting of each chapter and how many pieces you have found.": [
   "/news/quests-and-reputation-guide/"
  ],
- "<0>Progress</0>: one row per chapter with quests done, painting pieces, areas found and a percentage, plus your coins, lore finds, play time, Good Name and total Completion.": [
+ "<0>Progress</0>: one row per chapter with quests done, painting pieces, areas found and a percentage, plus your coins, play time, Good Name and total Completion.": [
   "/news/quests-and-reputation-guide/"
  ],
  "Chapter progress and Completion": [
@@ -24842,9 +24839,6 @@
  "<0>Jade chests:</0> the hardest chests to reach, behind walls only the Heavy strike breaks, give +2 along with spirit jade.": [
   "/news/quests-and-reputation-guide/"
  ],
- "<0>Lore finds:</0> seashells, lore scrolls and notebook pages placed around the world add +1 the first time you find them.": [
-  "/news/quests-and-reputation-guide/"
- ],
  "<0>Rebuild Chentang Pass:</0> every place you rebuild adds more, from +3 to +8. The Rebuild screen calls it Renown. See <1>how to rebuild Chentang Pass</1>.": [
   "/news/quests-and-reputation-guide/"
  ],
@@ -24857,7 +24851,7 @@
  "Good Name is not a currency. You do not spend it, and it does not lock any chapter, skill or ending. It is a record of how the town’s view of Nezha changes as you play. For things you can spend, look at spirit jade and coins: our <0>Training guide</0> covers how to use them.": [
   "/news/quests-and-reputation-guide/"
  ],
- "That makes Good Name a quiet goal for players who like to finish things. Raise it by playing thoroughly: open the jade chests, pick up the lore, finish each painting.": [
+ "That makes Good Name a quiet goal for players who like to finish things. Raise it by playing thoroughly: open the jade chests, beat every boss, finish each painting.": [
   "/news/quests-and-reputation-guide/"
  ],
  "Quick tips": [

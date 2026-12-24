@@ -33,13 +33,12 @@ The average is 66%. Notice how much the missing pieces cost: they lower the piec
 None of these change your Completion:
 
 - chests, jars and crates,
-- lore finds: seashells, scrolls and notebook pages,
 - Good Name,
 - Training levels and skill levels,
 - rebuilding Chentang Pass,
 - your difficulty, your time and your falls.
 
-Bosses count only through the main quest, whose one objective is to defeat the chapter's boss. The recap screens show chests, lore and Good Name as lines of their own, so they are recorded. They are just not part of the percentage.
+Bosses count only through the main quest, whose one objective is to defeat the chapter's boss. The recap screens show chests and Good Name as lines of their own, so they are recorded. They are just not part of the percentage.
 
 ## Chapters that count differently
 
