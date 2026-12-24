@@ -40,7 +40,7 @@ The novel goes much further than this. We will stop here, because the game tells
 Four of Nezha's treasures appear in almost every telling, and all four are in the game:
 
 - **Qiankun Ring**: the gold ring he is born with. In the game, it is a thrown ring (key Q).
-- **Huntian Sash**: the red silk sash. In the game, it lashes out and binds an enemy; press again to pull it in (key E).
+- **Huntian Sash**: the red silk sash. In the game, it lashes out and binds an enemy for a moment (key E).
 - **Fire-Tipped Spear**: in the novel, a later gift from Taiyi. In the game, it unlocks when you finish Chapter 3 (key R).
 - **Wind Fire Wheels**: also a later gift from Taiyi. In the game, you take off and fight in the sky, and the flame bar powers the flight (key G).
 

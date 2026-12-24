@@ -79,7 +79,7 @@ Two other buttons cancel a basic attack:
 
 - **Guard breaker.** Down + attack, then the full chain. Use it on tile imps and shield puppets.
 - **Launch and dive.** Up + attack, three taps in the air, a fourth to slam back down.
-- **Bind, pull, punish.** Lash the Huntian Sash, press it again to pull the bound enemy in, run the chain, and buffer the Heavy strike during the slam.
+- **Bind, close in, punish.** Lash the Huntian Sash, dash to the bound enemy, run the chain, and buffer the Heavy strike during the slam.
 - **Hit and leave.** Sweep, flurry, dash out. Often this is all a boss's recovery gives you. See [boss fight tips](/news/boss-fight-tips/).
 
 ## What Training adds

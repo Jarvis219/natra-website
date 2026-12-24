@@ -29,7 +29,7 @@ The game follows the same idea in its own way. Nezha starts with the ring and th
 
 **In the myth.** The Huntian Sash is a long band of red silk. Its most famous scene is a quiet one: on a hot day the young Nezha washes it in a river where it meets the sea, and the water shakes all the way down to the Dragon King's palace. That small act starts the whole conflict with the dragons.
 
-**In the game.** The sash is your binding tool (key E). It lashes far out and holds what it hits for a moment. Press again while the enemy is bound and Nezha pulls it in, straight into your next combo. After Chapter 10, the sash also learns to pull heavy objects. From Chapter 11, some hidden caves are sealed by heavy stones, and the sash is the only way to drag them out.
+**In the game.** The sash is your binding tool (key E). It lashes far out and holds what it hits for a moment. Dash in while the enemy is bound: there is just enough time for a full combo. After Chapter 10, the sash also learns to pull heavy objects. From Chapter 11, some hidden caves are sealed by heavy stones, and the sash is the only way to drag them out.
 
 ## Fire-Tipped Spear
 
@@ -50,11 +50,11 @@ The **Heavy strike** is also a fire-spear blow. It breaks shield guards, knocks 
 Each treasure covers a different job, and the game is built so you switch between them:
 
 - **Ring**: damage from range, and guard breaks up close.
-- **Sash**: control. Bind, pull, then strike.
+- **Sash**: control. Bind, close in, then strike.
 - **Spear**: your combos, your heavy blows and your strongest skill.
 - **Wheels**: movement. Reach high places and fight in the sky.
 
-A simple pattern for crowded fights: throw the ring at a group, bind the most dangerous enemy with the sash and pull it in, finish it with a combo, then save the Fire-Tipped Spear for a boss's weak moment.
+A simple pattern for crowded fights: throw the ring at a group, bind the most dangerous enemy with the sash, dash in and finish it with a combo, then save the Fire-Tipped Spear for a boss's weak moment.
 
 ## Nezha weapons at a glance
 

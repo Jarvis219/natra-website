@@ -21,8 +21,11 @@ const mins = readMinutes(post.body);
 const url = abs(postUrl(post));
 const enc = encodeURIComponent(url);
 const related = all.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.category === d.category) - Number(a.data.category === d.category)).slice(0, 3);
+// Search results cut titles after about 65 characters: use a short suffix, or none, when the full one does not fit.
+const full = `${d.title} — ${SITE.name}`;
+const pageTitle = full.length <= 66 ? full : d.title.includes('Nezha') ? d.title : `${d.title} — Nezha`;
 const meta = {
-  title: `${d.title} — ${SITE.name}`,
+  title: pageTitle,
   description: d.description,
   image: d.ogImage ?? (/\.(jpe?g|png)$/i.test(d.cover) ? d.cover : '/og/news.jpg'),
   imageAlt: d.coverAlt,

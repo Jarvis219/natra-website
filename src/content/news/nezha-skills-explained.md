@@ -49,7 +49,7 @@ Nezha throws the ring straight out and it returns to his hand. It hits on the wa
 
 ### Huntian Sash
 
-The sash lashes far out and binds what it hits. Press again while an enemy is bound to pull it in. You have it from the start.
+The sash lashes far out and binds what it hits. Dash in while an enemy is bound and strike. You have it from the start.
 
 - Each level: +10% damage, a longer sash.
 - Level 3: binds twice as long.

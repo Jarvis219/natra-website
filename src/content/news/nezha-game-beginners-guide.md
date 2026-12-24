@@ -54,7 +54,7 @@ Keep tapping attack for a 4-hit combo. The last hit is the finisher. Then add a 
 
 Some enemies carry shields and block basic attacks. Break their guard with the Heavy strike or with down + attack.
 
-The Huntian Sash binds an enemy for a moment. Press it again while the enemy is bound to pull it in, then hit it. The [skills guide](/news/nezha-skills-explained/) explains every skill in more detail.
+The Huntian Sash binds an enemy for a moment. Dash in while the enemy is bound, then hit it. The [skills guide](/news/nezha-skills-explained/) explains every skill in more detail.
 
 ## Dodging
 
