@@ -18,7 +18,7 @@ pnpm assets     # tạo lại ảnh OG và press kit (sau khi đổi art / logo)
 
 | Ở đâu | Điền gì |
 |---|---|
-| `SITE_URL` (biến môi trường khi build) | domain thật, vd `SITE_URL=https://natra.game pnpm build`. Canonical, sitemap, OG đều dựa vào nó |
+| `SITE_URL` (biến môi trường khi build) | domain thật, hiện là `https://nezhadefyfate.com`. Canonical, sitemap, OG đều dựa vào nó |
 | `src/config.ts` → `SITE` | developer, year, email hỗ trợ / liên hệ / báo chí, response time, `newsletterAction`, `supportFormAction` |
 | `src/config.ts` → `STORES` | link App Store / Google Play — nút tự đổi từ "Coming soon" sang link thật |
 | `src/config.ts` → `SOCIALS` | YouTube, TikTok, Facebook (đưa luôn vào `sameAs` của schema) |
@@ -58,10 +58,33 @@ rồi dịch các giá trị còn trống. `pnpm build` báo số chuỗi chưa 
 ## Nội dung
 
 - **Tin tức:** mỗi bài là một file `src/content/news/<slug>.md` (frontmatter xem `src/content.config.ts`).
-  `draft: true` chỉ hiện ở `pnpm dev`. Trang `/news/` để `noindex` khi chưa có bài nào.
-  Bài mẫu `announcing-na-tra-defy-fate.md` đang là draft — sửa rồi bỏ draft.
+  `draft: true` chỉ hiện ở `pnpm dev`. Cách viết và hẹn ngày: xem mục "Bài tin tức" bên dưới.
 - **Chương & trùm:** `src/data/chapters.json`, lấy từ `ChapterCatalog.cs` + `strings.txt` của repo game (tiếng Anh + Việt).
 - **Asset:** `public/assets/` (từ bản thiết kế), `assets-src/` (ảnh gốc cho press kit), `public/press-kit/` và `public/og/` do `pnpm assets` tạo.
+
+## Bài tin tức: viết, dịch, hẹn ngày
+
+**Hẹn ngày:** đặt `date` ở tương lai là bài tự lên từ 00:00 UTC ngày đó (07:00 giờ Việt Nam). Trước ngày đó bài không có trong
+bản build (URL trả 404), và link từ bài khác trỏ tới nó hiện thành chữ thường, tới ngày thì tự thành link.
+Web được build lại mỗi ngày bằng hai đường: Vercel Schedule (`vercel.json` + `api/publish.js`, 00:05 UTC, biến `DEPLOY_HOOK_URL`)
+và GitHub Actions (`.github/workflows/daily-publish.yml`, chạy mỗi giờ, secret `VERCEL_DEPLOY_HOOK`, chỉ build khi bài tới hạn chưa lên).
+
+**Thêm bài mới:**
+
+1. Viết `src/content/news/<slug>.md` bằng tiếng Anh, ảnh bìa để ở `public/assets/img/blog/`, `ogImage: /og/news-<slug>.jpg`.
+2. `pnpm assets news` tạo ảnh chia sẻ còn thiếu.
+3. `pnpm i18n` thêm chuỗi mới, rồi dịch các giá trị `""` trong 5 file `src/i18n/<lang>.json`.
+   Sửa một câu tiếng Anh là đổi key: phải dịch lại câu đó.
+4. Kiểm tra: `NEWS_ALL=1 pnpm build` (gồm cả bài chưa tới ngày) và `NEWS_NOW=2027-03-01 pnpm build` (web đúng như ngày đó).
+
+**SEO của bài:** mô tả khoảng 120–160 ký tự; `<title>` nên tối đa 65 ký tự (chữ Trung, Hàn tính là 2), `pnpm build` cảnh báo khi dài hơn.
+Trang tiếng Anh tự đổi đuôi `— Nezha: Defy Fate` thành `— Nezha`, hoặc bỏ đuôi, khi tiêu đề quá dài; ở bản dịch thì tự rút gọn trong file `<lang>.json`.
+
+**Nội dung phải khớp game:** đối chiếu code và `strings.txt` của repo game trước khi viết. Hỗn Thiên Lăng chỉ **trói** địch, không kéo địch lại
+(chữ trong game hiện còn ghi là kéo); nó chỉ kéo được khối đá, từ Chương 11.
+
+**Lịch hiện có:** 135 bài, bài cuối ngày 06/10/2027. Từ 01/03 đến 30/06/2027 mỗi tuần 3 bài (thứ 2, 4, 6),
+sau đó chỉ còn bài Trung thu (13/09) và sinh nhật Na Tra (06/10).
 
 ## Cấu trúc
 
@@ -72,7 +95,8 @@ src/components/            SEO, Header, Footer, Faq, NewsCard, CategoryTag, Soci
 src/lib/                   schema.ts (JSON-LD), news.ts, trailer.ts
 src/pages/                 các trang; CSS riêng của trang nằm cuối file (<style is:global>)
 integrations/              sitemap-noindex
-scripts/                   check-dist.mjs (audit sau build), build-assets.mjs (OG + press kit)
+api/publish.js             hàm Vercel Schedule gọi build lại mỗi ngày
+scripts/                   check-dist.mjs (audit sau build), build-assets.mjs (OG + press kit), i18n-extract.mjs
 ```
 
 ## Deploy
